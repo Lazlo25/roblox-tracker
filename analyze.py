@@ -256,6 +256,10 @@ def build_queue(date, ctx, profiles, groups, n):
         res = subprocess.run(cmd, capture_output=True, text=True)
         if res.returncode != 0:
             print('warning: contact sheet failed:', res.stderr.strip()[:200])
+        # Keep the committed spec free of this computer's folder names (the repo is public): paths relative to the day folder.
+        rel = lambda x: os.path.relpath(x, wd) if x else x
+        json.dump([dict(r, icon=rel(r['icon']), thumbs=[rel(t) for t in r['thumbs']]) for r in spec],
+                  open(sp, 'w', encoding='utf-8'), ensure_ascii=False)
     for s in range(0, len(items), 15):
         lines = []
         for it in items[s:s + 15]:
@@ -1146,8 +1150,10 @@ def cmd_finalize(a):
                            'evidence': {k: v for k, v in (h.get('evidence') or {}).items() if k in ('effect', 'n', 'days', 'consistency', 'creator_robust', 'counterexamples', 'rationale', 'retired_because', 'note')},
                            'history': [[e['date'], e['conf']] for e in h.get('history', [])[-30:]]} for h in hs]}
     body = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
-    if len(body.encode()) > 240_000:
-        sys.exit('ANALYSIS DOC TOO LARGE: %d bytes; shorten the narrative' % len(body.encode()))
+    # The doc carries every hypothesis, so it grows each day; 240 KB was the old artifact store's limit (no longer used).
+    # The hosted page just serves this file, so the cap is only a guard against runaway output.
+    if len(body.encode()) > 1_000_000:
+        sys.exit('ANALYSIS DOC TOO LARGE: %d bytes (cap 1,000,000); retire stale hypotheses or shorten the narrative' % len(body.encode()))
     open(os.path.join(wd, 'analysis.json'), 'w', encoding='utf-8').write(body)
     os.makedirs(os.path.join(ANA, 'archive'), exist_ok=True)
     open(os.path.join(ANA, 'archive', date + '.json'), 'w', encoding='utf-8').write(body)
