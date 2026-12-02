@@ -1,0 +1,58 @@
+{
+ "new": [
+  {
+   "chart": "tt",
+   "statement": "Young games built around weapons hold higher Top Trending positions than games of similar age without them",
+   "action": "Give players weapons to use",
+   "test": {
+    "feature": "mech_weapons",
+    "metric": "tt_pos",
+    "type": "binary",
+    "direction": "+"
+   }
+  },
+  {
+   "chart": "tt",
+   "statement": "Young games with a leaderboard climb Top Trending faster than games of similar age without one",
+   "action": "Add a leaderboard at launch",
+   "test": {
+    "feature": "mech_leaderboard",
+    "metric": "tt_mom",
+    "type": "binary",
+    "direction": "+"
+   }
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 28,
+   "statement": "Gorilla Tag-style arm locomotion fused with a backrooms monster chase is a new horror wave: untitled monkey game holds Most Popular #10 and Top Earning #309 within 14 days, and Paranoid Monkeys follows on Top Trending",
+   "rationale": "Two 14-day-old monkey-arms horror games (untitled monkey game, Paranoid Monkeys) are on the breakout charts at once; confirm if more arm-locomotion games enter and the lead title keeps a Most Popular slot beyond week 4, refute if it drops out like earlier meme waves.",
+   "action": "Pair a novel movement style with a chase"
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Soft-body crash simulators reach the monetization charts, not only Up-and-Coming: Crash Engine holds Most Popular #15 and Top Earning #311 at 14 days old, and Realistic Plane Crashing reaches Top Earning #217 at 21 days",
+   "rationale": "H-x-040 (soft-body showcases reach Up-and-Coming) was retired; today's data suggests the winners convert on Top Earning through cash, object-limit and pack passes. Confirm if both stay on Top Earning for 3 more weeks; refute if they fall off with the ragdoll wave."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "A real-world role simulated with an authority twist (lifeguard rescues, exam proctor, barber shop) is a repeatable breakout template: Lifeguard Sim holds Most Popular #19 and Up-and-Coming #3, Barber Empire Most Popular #21 and Top Earning #238, CSAT Proctor rises 48 places on Top Trending",
+   "rationale": "Three job-style simulations with an interactive core verb are climbing together; confirm if their Most Popular slots hold into week 6, refute if they fade as the Anomaly job sims did.",
+   "action": "Build a job sim around one rescue or check verb"
+  }
+ ],
+ "qualitative_updates": [
+  {
+   "id": "H-x-045",
+   "confidence": 32,
+   "note": "Snipe For Animals (Top Trending +89, Up-and-Coming #1), Wake Up An Animal, Throw An Egg Into Space (UC +76) and Throw a Friend for Monsters (Top Earning #175) copy the throw/aim-for-luck template with a new verb"
+  }
+ ],
+ "actions": [],
+ "retire": []
+}

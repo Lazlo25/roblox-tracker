@@ -1,0 +1,705 @@
+[
+ {
+  "label": "Q01",
+  "loop": "play as a legless ape that swings on arms to run/climb/hide from a monster in backrooms; stun it with weapons or play as the monster",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive as long as possible, save friends, or catch every monkey",
+  "progression": "coins for cosmetics/weapons, monster chance",
+  "instructions": "survive, run, climb, hide, stun monster with weapons",
+  "mechanics": [
+   "arm-locomotion physics",
+   "chase",
+   "weapons stun",
+   "asymmetric monster role"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "gorilla-tag style arm movement in a backrooms horror chase"
+  ],
+  "themes": [
+   "horror",
+   "backrooms",
+   "monkey",
+   "gorilla tag"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "gorilla-tag",
+   "backrooms",
+   "escape-the-monster"
+  ],
+  "monetization_signals": [
+   "2x coins",
+   "VIP",
+   "2x monster chance",
+   "coin packs",
+   "revive"
+  ],
+  "update_signals": [
+   "updated daily"
+  ],
+  "thumbnails": "cute red monkey vs scary monster, cleaver/gun, backrooms corridors; characters in peril",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "custom arm-based locomotion, monster AI, backrooms map, multiple weapons",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q02",
+  "loop": "drive cars, crash into obstacles and watch soft-body damage; grab/throw cars, place objects, rewind replays",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "wreck cars in realistic crashes, collect coins to unlock cars/objects",
+  "progression": "coins, new cars, styles, objects, pads",
+  "instructions": "drive and crash, grab and throw, place obstacles, rewind",
+  "mechanics": [
+   "soft-body damage",
+   "driving",
+   "object placement",
+   "replay rewind",
+   "private servers"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "beam-style soft-body deformation in Roblox"
+  ],
+  "themes": [
+   "cars",
+   "crash",
+   "softbody",
+   "destruction"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "beamng-like",
+   "crash-sim"
+  ],
+  "monetization_signals": [
+   "big packs",
+   "admin panel",
+   "more objects",
+   "double coins",
+   "many gift products"
+  ],
+  "update_signals": [
+   "daily updates"
+  ],
+  "thumbnails": "clean game-logo thumbnails showing deformed cars and blue soft-body node dots",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 5,
+  "complexity_notes": "custom soft-body physics engine, many car models, destruction, sound design",
+  "novelty": 3,
+  "confidence": 80
+ },
+ {
+  "label": "Q03",
+  "loop": "break your block for loot and 90+ guns, shoot horror monsters through the night",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "survive the night against monsters",
+  "progression": "guns, pickaxes, loot",
+  "instructions": "break block, loot, shoot monsters",
+  "mechanics": [
+   "one-block survival",
+   "shooting",
+   "night waves",
+   "90+ guns"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "gun variant of One Block Horror"
+  ],
+  "themes": [
+   "minecraft-like",
+   "horror",
+   "siren head",
+   "guns"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "one-block",
+   "horror-but-x"
+  ],
+  "monetization_signals": [
+   "OP gun",
+   "jetpack",
+   "revive products",
+   "gun products",
+   "x2 drops",
+   "VIP"
+  ],
+  "update_signals": [
+   "updated recently"
+  ],
+  "thumbnails": "blocky horror monsters (Siren Head) being shot by a player on a single block",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 2,
+  "complexity_notes": "simple block island, reused monster models, gun assets",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q04",
+  "loop": "cut hair for customers, film viral videos to gain followers, grow shop and hire barbers",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "earn cash and followers, expand to a big salon, 5-star ratings",
+  "progression": "shop size, tools, barbers, followers",
+  "instructions": "give haircuts matching orders, go viral, build shop",
+  "mechanics": [
+   "haircut minigame",
+   "tycoon",
+   "hired barbers",
+   "followers",
+   "special customers",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "strand-by-strand haircutting minigame combined with tycoon"
+  ],
+  "themes": [
+   "barber",
+   "salon",
+   "viral videos"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "job-sim-tycoon"
+  ],
+  "monetization_signals": [
+   "everything pass",
+   "barber pass",
+   "2x cash",
+   "offline cash",
+   "many cash packs"
+  ],
+  "update_signals": [
+   "recently updated",
+   "NEW tag"
+  ],
+  "thumbnails": "smiling barber icon with cash, 1-star angry customer with clippers/stars",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "hair-cutting tool interaction, shop building, customer AI",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q05",
+  "loop": "ride dirt bikes off jumps, do flips for cash, shoot other riders off their bikes",
+  "loop_archetype": "combat_pvp",
+  "objectives": "earn cash from flips and kills, collect bikes and guns from crates",
+  "progression": "bikes, guns, crates rarity up to godly",
+  "instructions": "ride, flip, shoot, open crates",
+  "mechanics": [
+   "bike physics",
+   "ragdoll",
+   "shooting",
+   "crates",
+   "replays"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "bikes with guns and ragdoll crashes"
+  ],
+  "themes": [
+   "bikes",
+   "guns",
+   "ragdoll",
+   "motocross"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "x-but-with-guns"
+  ],
+  "monetization_signals": [
+   "bike crates",
+   "weapon crates",
+   "cash multipliers"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "riders shooting mid-air on dirt bikes, muzzle flashes, ragdoll",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "vehicle physics, ragdoll, guns, multiple bikes",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "climb building walls with realistic hand/claw grip, earn cash for height, buy claws and skins",
+  "loop_archetype": "simulation_job",
+  "objectives": "climb higher",
+  "progression": "cash, claws, skins, chalk, bandages",
+  "instructions": "climb walls",
+  "mechanics": [
+   "wall climbing physics",
+   "cash",
+   "claw skins",
+   "crates"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "realistic grip climbing"
+  ],
+  "themes": [
+   "climbing",
+   "skyscraper",
+   "realistic"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "realistic-x"
+  ],
+  "monetization_signals": [
+   "classic bundle",
+   "claw bundle",
+   "2x cash",
+   "cash bundles",
+   "skin crates"
+  ],
+  "update_signals": [
+   "testing/recent update"
+  ],
+  "thumbnails": "climbers clinging to glass towers and brick walls, falling out of windows",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "custom climbing mechanic, building maps",
+  "novelty": 2,
+  "confidence": 65
+ },
+ {
+  "label": "Q07",
+  "loop": "draw a cart with limited ink, then fight enemy carts to knock riders off; every 10th win is a boss",
+  "loop_archetype": "party_minigames",
+  "objectives": "win fights and boss fights, earn coins for ink upgrades",
+  "progression": "ink level, armor, attack, skins, quests",
+  "instructions": "draw cart, FIGHT, swipe to drive, duel",
+  "mechanics": [
+   "drawing",
+   "vehicle combat",
+   "bosses",
+   "1v1 duel",
+   "upgrades"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "draw-your-own physics cart fight"
+  ],
+  "themes": [
+   "drawing",
+   "carts",
+   "boss",
+   "draw to fight"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "draw-to-x"
+  ],
+  "monetization_signals": [
+   "double ink",
+   "2x coins",
+   "level products",
+   "coin packs"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "blue bead-drawn carts with riders jousting; ink bar UI shown",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "drawing tool to physics body, fight arena, bosses",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q08",
+  "loop": "patrol a beach as a lifeguard, spot drowning swimmers, rescue them, rank up to jet skis and boats",
+  "loop_archetype": "simulation_job",
+  "objectives": "rank up from trainee to head lifeguard, unlock vehicles",
+  "progression": "10 ranks, vehicles, skins, uniforms",
+  "instructions": "scan water with binoculars, rescue, CPR, answer HQ calls",
+  "mechanics": [
+   "rescue jobs",
+   "vehicles",
+   "CPR/AED",
+   "weather events",
+   "big incidents",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "lifeguard job sim with incidents and storms"
+  ],
+  "themes": [
+   "lifeguard",
+   "beach",
+   "christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "job-sim"
+  ],
+  "monetization_signals": [
+   "boats",
+   "private server",
+   "permanent double XP",
+   "early vehicle skips"
+  ],
+  "update_signals": [
+   "Christmas Update 1"
+  ],
+  "thumbnails": "Santa and lifeguard on jet ski, drowning swimmer, binocular view",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "beach map, vehicles, multiple rescue scenarios, weather, many skins",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q09",
+  "loop": "hired as hitman, assassinate targets with silenced weapons across nights, earn cash",
+  "loop_archetype": "combat_pvp",
+  "objectives": "complete contracts, survive nights, unlock weapons",
+  "progression": "cash, weapons, nights",
+  "instructions": "assassinate specific individuals",
+  "mechanics": [
+   "hitman missions",
+   "shooting",
+   "stealth",
+   "nights"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "hitman sim with many weapon passes"
+  ],
+  "themes": [
+   "hitman",
+   "assassin",
+   "silenced pistol"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "simulator"
+  ],
+  "monetization_signals": [
+   "50 passes",
+   "god mode",
+   "airstrike",
+   "cash packs",
+   "continue"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "silenced pistol in hand with soldier character, white backgrounds and a night street scene",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "city map, targets AI, many weapons",
+  "novelty": 1,
+  "confidence": 55
+ },
+ {
+  "label": "Q10",
+  "loop": "ride a night train, watch passengers and shoot the one that is not human; clear wagons to reach cabin",
+  "loop_archetype": "horror_escape",
+  "objectives": "find anomaly, clear all wagons, discover 60+ anomalies, 4 endings",
+  "progression": "anomaly file, titles, quests, coins",
+  "instructions": "observe passengers, scan, shoot the anomaly",
+  "mechanics": [
+   "spot-the-difference",
+   "observation",
+   "shooting",
+   "endings",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "spot-the-anomaly horror on a train"
+  ],
+  "themes": [
+   "train",
+   "anomaly",
+   "horror",
+   "not human"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "find-the-anomaly"
+  ],
+  "monetization_signals": [
+   "revive",
+   "scanner packs",
+   "coin packs",
+   "starter pack"
+  ],
+  "update_signals": [
+   "new anomalies each update"
+  ],
+  "thumbnails": "red-lit horror train, masked passengers, anomaly detector device, scared player",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "train interior, 60+ anomaly variations, scanner UI",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q11",
+  "loop": "play a superhero with powers and wreck ragdoll people on maps",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "use powers, climb hero leagues, earn trophies",
+  "progression": "hero pass 60 levels, new heroes and powers",
+  "instructions": "use powers on ragdolls, complete quests",
+  "mechanics": [
+   "ragdoll physics",
+   "superpowers",
+   "4 maps",
+   "hero pass",
+   "leagues"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "ragdoll engine with superhero themes"
+  ],
+  "themes": [
+   "superhero",
+   "ragdoll",
+   "spider-bot"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "ragdoll-engine"
+  ],
+  "monetization_signals": [
+   "VIP god mode",
+   "tank",
+   "all heroes",
+   "power packs",
+   "hero pass"
+  ],
+  "update_signals": [
+   "UPD trophy leagues"
+  ],
+  "thumbnails": "white ragdoll with tentacle arms, fire fists, hammer hero",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 3,
+  "complexity_notes": "ragdoll physics, many powers, 4 maps",
+  "novelty": 1,
+  "confidence": 65
+ },
+ {
+  "label": "Q12",
+  "loop": "Roblox-run event: add a gratitude message block to a giant shared tower",
+  "loop_archetype": "party_minigames",
+  "objectives": "add blocks to tower, unlock free UGC via milestones",
+  "progression": "tower milestones, UGC",
+  "instructions": "grab hourly block, pick message, send it up",
+  "mechanics": [
+   "community event",
+   "hourly blocks",
+   "shared tower",
+   "UGC rewards"
+  ],
+  "social": "social_hub",
+  "competitive": "none",
+  "unique": [
+   "official Roblox community event"
+  ],
+  "themes": [
+   "gratitude",
+   "tower",
+   "thanksgiving"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "roblox-event"
+  ],
+  "monetization_signals": [],
+  "update_signals": [
+   "event Nov 25-30"
+  ],
+  "thumbnails": "moonlit giant tower in clouds with THE GREAT BUILD logo",
+  "thumbnail_style": "event_banner",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "large shared tower, event infra",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q13",
+  "loop": "sneak answers from your phone during exams without teacher catching you",
+  "loop_archetype": "simulation_job",
+  "objectives": "get perfect scores, avoid detention",
+  "progression": "gold stars, phone upgrades, XP",
+  "instructions": "cheat smart and stay quiet",
+  "mechanics": [
+   "stealth",
+   "exam",
+   "teacher awareness",
+   "phone upgrades",
+   "leaderboards"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "classroom cheating stealth sim"
+  ],
+  "themes": [
+   "school",
+   "exam",
+   "cheating"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "cheat-in-school"
+  ],
+  "monetization_signals": [
+   "auto answer",
+   "phones",
+   "snitch",
+   "2x stars",
+   "star packs"
+  ],
+  "update_signals": [
+   "updated recently"
+  ],
+  "thumbnails": "nervous students and strict teacher in classroom, sparkles on answers",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 2,
+  "complexity_notes": "classroom map, teacher AI, exam UI",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q14",
+  "loop": "throw your friend far to lure and catch monsters, earn offline money, train and reach new zones",
+  "loop_archetype": "hatch_collect_pets",
+  "objectives": "collect rarest monsters, earn money, clan points",
+  "progression": "zones, ropes, throw power, luck",
+  "instructions": "throw friend, collect monsters, train",
+  "mechanics": [
+   "throw mechanic",
+   "monster collection",
+   "luck",
+   "offline cash",
+   "clans",
+   "codes"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "throwing a friend as the loop"
+  ],
+  "themes": [
+   "throw a friend",
+   "monsters",
+   "skeleton"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "throw-a-friend",
+   "brainrot-like collect"
+  ],
+  "monetization_signals": [
+   "x4 monsters/luck/cash",
+   "throw packs",
+   "server luck",
+   "offline cash"
+  ],
+  "update_signals": [
+   "World 2 update",
+   "codes"
+  ],
+  "thumbnails": "player flying through air, silhouettes of mystery monsters, WORLD 2 banner",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 3,
+  "complexity_notes": "throw physics, many monsters, zones",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "fly different planes and crash them for cash with soft-body deformation",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "crash planes in destructive maps, earn cash",
+  "progression": "cash, planes",
+  "instructions": "fly and crash planes",
+  "mechanics": [
+   "soft-body plane damage",
+   "destructible buildings",
+   "multiple maps",
+   "slow-mo"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "plane crash sandbox"
+  ],
+  "themes": [
+   "plane crash",
+   "realistic physics",
+   "soft-body"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "realistic-crash-sim"
+  ],
+  "monetization_signals": [
+   "VIP",
+   "slow-mo",
+   "cash packs up to 2999",
+   "starter pack"
+  ],
+  "update_signals": [
+   "UPD 3.5"
+  ],
+  "thumbnails": "plane crashing into building, wrecking ball and hydraulic press renders",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "plane models, soft-body damage, destructible maps",
+  "novelty": 1,
+  "confidence": 70
+ }
+]

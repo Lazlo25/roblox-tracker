@@ -1,0 +1,29 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Young games selling server-wide boosts (global luck, server cash events) climb Top Trending faster than games of similar age",
+     "action": "Sell server-wide boosts from launch",
+     "test": {"feature": "prod_server_wide", "metric": "tt_mom", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 30,
+     "statement": "Single-effect realism showcases reach three charts within two weeks: Crash Engine (soft-body car crashes, 11 days old) holds Up-and-Coming #1, Top Trending #4 and Most Popular #19 at once, and plane and bike variants follow",
+     "action": "Build around one standout physics effect",
+     "rationale": "Day-to-day counts of games on three charts by age (11-day-old Crash Engine, 18-day Illegal Bikes #24 MP, 18-day Realistic Plane Crashing entering Top Earning). Confirm if more single-effect realism games reach Most Popular inside 3 weeks; refute if they stall on Up-and-Coming."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Official Roblox events pull huge visit counts quickly: The Great Build (Roblox Presents, 4 days old) reached 28.6M visits and holds Most Popular #18, Top Trending #8 and Up-and-Coming #7",
+     "rationale": "One game, a confounder of platform promotion. Confirm with the next official event (does it appear on three charts within a week, and fall off after the event ends on Nov 30?)."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "AI-driven characters (a baby that answers by chat or voice, AI fashion judges) are a new hook on young breakouts: Raise a Baby holds Top Earning #197 and Slay or Nay Top Trending #57 within 5 weeks of launch",
+     "rationale": "Two games only, one with an unusually strong Top Earning rank. Confirm if more AI-reply games reach Top Earning or Top Trending, refute if they sit below #60 on every chart."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 30,
+     "statement": "Seasonal worm-tower clones fade quickly: Climb Scary Santa Tower fell 43 places on Top Trending and 32 on Up-and-Coming on one day, while two other Santa/snowman tower clones sit lower on Top Trending",
+     "rationale": "Three near-identical Christmas tower games from different groups (Climb Santa Claus, Climb Scary Santa, Mini Mini.exe) share one template. Confirm if their positions keep falling over the next week; refute if they stabilise into December."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-021", "confidence": 83, "note": "Ragdoll Factory +46, SCP Ragdoll +31, Realistic Stupid Ragdolls +23 and Animal Ragdoll +22 all rose on Up-and-Coming today; Superpower Ragdoll Physics fell 23 on Most Popular and Ragdoll Samurai fell 19."},
+    {"id": "H-x-045", "confidence": 34, "note": "Throw Food For Clowns, Throw Food for Chiikawas, Throw a Friend for Monsters (W2, Top Trending #37) and Cast For Fish (Top Trending #28) all entered or held the breakout charts with 91-98% like ratios."},
+    {"id": "H-x-011", "confidence": 50, "note": "Steal with Spider Arms (15 days, 97% likes) entered Up-and-Coming #41 while Break and Steal an Egg fell 25 on Most Popular; the original Steal An Egg still leads Most Popular."},
+    {"id": "H-x-040", "confidence": 44, "note": "Crash Engine (soft-body car crashes) reached Up-and-Coming #1 and Realistic Plane Crashing entered Top Earning on day 18, matching the single-effect showcase branch."},
+    {"id": "H-x-048", "confidence": 22, "note": "The Great Build, a Roblox Thanksgiving event running Nov 25-30, entered the top 20 of Most Popular; its end date will test how long seasonal content holds."}
+  ],
+  "actions": [],
+  "retire": []
+}

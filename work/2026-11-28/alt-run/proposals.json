@@ -1,0 +1,24 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Young games selling server-wide boosts (server luck, server strength, nukes) climb Top Trending faster than games of similar age without them",
+     "action": "Sell server-wide boosts",
+     "test": {"feature": "prod_server_wide", "metric": "tt_mom", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "mp", "statement": "Games left more than about six weeks without an update stay on Most Popular for fewer days",
+     "action": "Update at least every six weeks",
+     "test": {"feature": "days_since_update", "metric": "mp_days", "type": "threshold", "cut": 43, "direction": "-"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Soft-body vehicle crash games (Crash Engine, Realistic Plane Crashing, Illegal Bikes) are a third branch of the physics wave and take the top Up-and-Coming slots in their first two to three weeks",
+     "rationale": "Crash Engine (11 days, #1 Up-and-Coming, 86% likes), Illegal Bikes (18 days, +42 on Most Popular) and Realistic Plane Crashing (18 days, Top Earning entry) all sell one signature crash effect. Confirm if three or more further vehicle-crash games reach Up-and-Coming within 3 weeks of launch; refute if they fall off within a week like the retired soft-body showcase idea (H-x-040)."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Titles that open with 'Realistic' mark physics showcases (Climbing, Hair, Plane Crashing, Stupid Ragdolls, Hunting) and reach Up-and-Coming quickly but hold Top Trending only briefly",
+     "rationale": "Four to five 'Realistic ...' games appeared on Up-and-Coming today, two of them (Climbing +32 on Up-and-Coming, Hunting -31) moving sharply in opposite directions. The title keyword 'Realistic' is 7% of Up-and-Coming titles with a small positive association; more days and a tt_mom comparison would confirm."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-045", "confidence": 36, "note": "Throw-for-luck family is now at least five profiled games on the breakout charts (Throw a Friend for Monsters, Throw Food For Clowns, Throw Food for Chiikawas, Cast For Fish, Wake Up An Animal); Throw a Friend for Monsters and Cast For Fish lead Top Trending momentum; Throw a Friend for Monsters is already on Top Earning."},
+    {"id": "H-x-039", "confidence": 45, "note": "Ragdoll Factory (+46), SCP Ragdoll (+31), Stupid Ragdolls (+23) and Animal Ragdoll (+22) climbed Up-and-Coming while the older Ragdoll Samurai (-19) and Superpower Ragdoll Physics (-23 on Most Popular) fell: newest entrants replace older clones again."},
+    {"id": "H-tt-083", "confidence": 36, "note": "Climb Scary Santa Tower fell 43 on Top Trending and 32 on Up-and-Coming; Climb Santa Claus Christmas Tower entered Top Trending only at #55 at 45 days old."},
+    {"id": "H-x-020", "confidence": 40, "note": "Roblox Presents' The Great Build (Nov 25-30, 28.6M visits in 4 days, #18 on Most Popular, #8 Top Trending, #7 Up-and-Coming) is a second Roblox-run event reaching all breakout charts; its end date (Nov 30) will show how fast the lift decays."}
+  ],
+  "actions": [],
+  "retire": []
+}

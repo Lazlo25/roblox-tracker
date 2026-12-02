@@ -1,0 +1,81 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "Steal An Egg, Brookhaven, Throw Food For Animals, 99 Nights in the Forest, RIVALS and Murder Mystery 2 lead; the top of the chart barely moved.",
+        "untitled monkey game rose 22 at only 13 days old, the biggest riser; Forsaken rose 21 after an update and Cast For Fish! rose 18 at 20 days.",
+        "Seven games entered, including Find The Anomaly, Throw a Friend for Monsters and Realistic Climbing Game: Testing, all under 31 days old; six fell off.",
+        "Games aged 15-84 days have a median pillar percentile of 32-42 while games over a year old sit at 69, so the middle-aged trough tends to hold."
+      ],
+      "patterns": [
+        "Visits and favorites track Most Popular position and days present, but they are outcome-linked, so they describe success rather than explain it.",
+        "Days since update is negatively associated with days present (rho -0.35), so long-neglected games tend to leave.",
+        "Ragdoll titles remain weakly placed (r=-0.48), consistent with new entrants replacing older clones.",
+        "Video observations of long-running hits show fast pacing with low HUD for shooters and social roleplay, and dense HUDs for progression games; only a few games, so this stays speculative."
+      ],
+      "outliers": [
+        {"name": "untitled monkey game", "note": "Rose 22 places at 13 days old, against the age pattern; gorilla-tag arm movement in a backrooms chase is the likely draw."},
+        {"name": "Brookhaven", "note": "A slow social roleplay with almost no HUD still ranks second, showing that sustained dominance does not need progression systems."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "Era Of Witches, Summer Donations, Simply DONATIONS, Dinosaur Simulator and Bloodlines are the most efficient; donation games remain over-represented.",
+        "Arm Wrestle Simulator rose 117, Throw Key to Escape Prison 115 and Barber Empire 111, so big jumps come from both old and 12-30 day old games.",
+        "Fifteen games entered, including Wings Fight [BOSS] and Raise a Baby; 17 fell off, many of them Halloween or Christmas event games."
+      ],
+      "patterns": [
+        "Median developer product price above 79 R$ is the strongest page-level association (rho=+0.35); games with 63-220 products (Throw a Friend, Basketball Duels) price spins and packs in many steps.",
+        "Sandbox physics (r=-0.58), Survival (r=-0.37) and pet and egg games tend to earn less for their CCU, matching the ragdoll and crash games weakest on the chart today.",
+        "Story and RPG loops earn the most for their CCU, and games with more than 40 players tend to do better."
+      ],
+      "outliers": [
+        {"name": "Barber Empire", "note": "A tycoon at 30 days old with a 73% like ratio still rose 111, probably because its 18 passes and 56 products cover many price points."},
+        {"name": "Wings Fight [BOSS]", "note": "Has no game passes at all and relies on coin packs, yet entered Top Earning with a 96% like ratio over 85K votes."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "Superhero Ragdoll rose 28 at 11 days and leads; Realistic Climbing Game, Lifeguard Sim, Find The Anomaly and Throw a Friend for Monsters follow.",
+        "Seven games entered and seven fell off, including Animal Ragdoll and Toilet Tower Defense; Crocodile Playground and CSAT Proctor both lost 11.",
+        "Games updated in the last day had a median move of +2 against 0 for the rest, an early sign that fresh updates help here."
+      ],
+      "patterns": [
+        "Job simulations (lifeguard, climbing, tornado chasing) have the highest loop median percentile (85, n=9), while horror and escape sit at 32 (n=7).",
+        "Within age, server-wide product games (+0.40), leaderboards (+0.55) and PvP (+0.49) tend to gain more momentum; the leaderboard association has only 10 games.",
+        "Collection-index and clans mechanics are negatively associated with momentum within age, but with q around 0.3-0.5 these may be noise."
+      ],
+      "outliers": [
+        {"name": "Superhero Ragdoll", "note": "An 80% like ratio and a single-player cap of 1 did not stop it rising 28, probably because the update added a hero pass and new maps."},
+        {"name": "Realistic Hair", "note": "A deep strand-physics showcase sits at the bottom, perhaps because the high device cost it warns about limits sessions."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "One Block Horrors But Gun leads, then untitled monkey game, Lifeguard Sim, Crash Engine and Superhero Ragdoll; four of the top five are 11-18 days old.",
+        "Gummy Playground rose 49, Dangerous Roads 41, +1 Speed Doodle Escape 39 and Relaxing Nature Obby 37; 16 games entered and 16 left.",
+        "The Great Build, an official Roblox event, fell 28 as its Thanksgiving window ended on Nov 30."
+      ],
+      "patterns": [
+        "Sandbox physics games are the most common loop (17 games, median percentile 69) and horror and escape games the strongest (82, n=5).",
+        "Survival mechanics are positively associated with position within age (+0.30), while clans, build and codes mechanics are negatively associated; each rests on 9-18 games.",
+        "Many entrants combine a single physics effect with a known fantasy (soft-body crashes, strand hair, gummy bears, crocodile), which fits the physics-showcase idea."
+      ],
+      "outliers": [
+        {"name": "+1 Speed Doodle Escape", "note": "A 47% like ratio did not prevent a 39-place rise; 151 products and a codes boost suggest paid reach rather than quality."},
+        {"name": "Cheat During The Test", "note": "A school role-reversal game with 14 passes and a 84% like ratio is on Top Trending #28, supporting the school theme."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Gorilla-tag arm-locomotion horror (untitled monkey game, Paranoid Monkeys) is the day's new template, added as a qualitative idea at 30%.",
+      "Famous-IP +1 evolution clones, AI-character games, regional-identity games and Christmas-as-an-update were added as speculative ideas below 30%.",
+      "No new research files; analysis/research/ingested.txt is unchanged. No video frames were available for the four frames_ready games, so no video labels were written. 60 games profiled today."
+    ],
+    "progressions": [
+      "uc->tt rose to 387 entries (median 2 days later) and tt->mp to 268, so the Up-and-Coming to Top Trending to Most Popular route still dominates.",
+      "uc->te is 231 (5 days) and tt->te 210 (4 days); te->tt is 117 at 9 days, the slowest route."
+    ]
+  }
+}

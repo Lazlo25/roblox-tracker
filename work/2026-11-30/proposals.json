@@ -1,0 +1,42 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Job-simulation games (lifeguard, tornado chaser, barber, taxi driver) climb Top Trending faster than other young games",
+     "action": "Build a job simulation with rescue-style calls",
+     "test": {"feature": "loop=simulation_job", "metric": "tt_mom", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Young horror games gain Top Trending momentum more slowly than other young games",
+     "test": {"feature": "mech_horror", "metric": "tt_mom", "type": "binary", "direction": "-", "strata": "age"}},
+    {"chart": "uc", "statement": "Young games with survival mechanics hold higher Up-and-Coming positions among games of the same age",
+     "action": "Lead with a survive-the-round hook",
+     "test": {"feature": "mech_survival", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Young games built around building hold lower Up-and-Coming positions among games of the same age",
+     "test": {"feature": "mech_build", "metric": "uc_pos", "type": "binary", "direction": "-", "strata": "age"}},
+    {"chart": "tt", "statement": "Young games with PvP social pressure gain more Top Trending momentum than co-op games of similar age",
+     "action": "Add player-versus-player pressure early",
+     "test": {"feature": "social=pvp", "metric": "tt_mom", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 30,
+     "statement": "Gorilla-tag arm-locomotion horror (walk on your hands, escape a monster in the backrooms) is a new breakout template: untitled monkey game is Top Trending #1 and Up-and-Coming #2 at 13 days with 21M visits, and Paranoid Monkeys entered Up-and-Coming at 13 days",
+     "action": "Pair gorilla-tag movement with a monster chase",
+     "rationale": "Two profiled games (untitled monkey game, Paranoid Monkeys) share the arms-only movement, backrooms setting and a play-as-the-monster option; the first also rose 22 on Most Popular. Confirm if a third arm-locomotion game enters within two weeks, or refute if the second fades to the lower half of Up-and-Coming within a month."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Famous-IP +1 evolution clones (Sonic, Naruto, Iron Man) enter Up-and-Coming and Top Trending quickly but earn little for their CCU, extending the +1 template with licensed characters",
+     "action": "Skin a +1 template with a famous character",
+     "rationale": "+1 Hedgehog Evolve (Top Trending #57, fell 24 on Up-and-Coming), +1 Jutsu Evolution (#85) and +1 Iron Man Evolution (new on Up-and-Coming #51, 96% likes) all use the same loop with IP art; none is on Top Earning today and H-te-004 already ties +1 titles to weak earning. Confirm if none reaches Top Earning within a month and Iron Man's 96% like ratio keeps it on Up-and-Coming."},
+    {"chart": "x", "kind": "qualitative", "confidence": 18,
+     "statement": "Games that put an AI character in the core loop (AI fashion judges, a baby that answers in voice and chat) hold Top Trending and Top Earning positions beyond their age group",
+     "action": "Add an AI character that reacts to players",
+     "rationale": "Slay or Nay AI Fashion Judges (39 days) is still on Top Trending #42 and Raise a Baby TALKS BACK (29 days) is Top Earning #104 with a 78% like ratio. Two games only; confirm if more AI-NPC games appear and persist, refute if both fall off within three weeks."},
+    {"chart": "x", "kind": "qualitative", "confidence": 18,
+     "statement": "Regional-identity games in a local language or setting (Thai village fishing and farming, Korean exam supervisor) break out on Up-and-Coming with unusually high like ratios",
+     "action": "Build for one local setting and language",
+     "rationale": "Native Southerner (Thai, 98% likes) entered Up-and-Coming #60 and CSAT Proctor (Korean exam theme, 12 days) reached Top Trending #88; both have low like-vote counts, so the evidence is thin. Confirm if either holds a chart place for two weeks."},
+    {"chart": "tt", "kind": "qualitative", "confidence": 25,
+     "statement": "Christmas content works as an update to an existing young hit rather than as a new launch: Lifeguard Sim's Christmas update rose 14 on Top Trending while the new Climb Scary Santa Tower fell off Most Popular",
+     "action": "Ship Christmas as an update to a live hit",
+     "rationale": "Lifeguard Sim (18 days, Santa update) is third on Top Trending and Up-and-Coming; Climb Scary Santa Tower (15 days, new launch) is in the bottom half. Confirm with other seasonal updates in December."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-tt-083", "confidence": 36, "note": "Climb Scary Santa Tower, a November Christmas launch, sits in the lower half of Top Trending and fell off Most Popular; Christmas updates to established games are doing better."}
+  ],
+  "actions": [],
+  "retire": []
+}
