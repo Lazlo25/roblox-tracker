@@ -1,0 +1,42 @@
+{
+  "charts": {
+    "mp": {
+      "observations": ["Most Popular is led by Steal An Egg, Brookhaven and 99 Nights in the Forest; the top of the chart barely moved today.",
+        "Visits and days since update remain the strongest associations with days on the chart; visits are partly a result of success.",
+        "Older games (366+ days) have a median pillar percentile of 70 against 38-48 for every younger age band."],
+      "patterns": ["Video observations of long-running hits show low HUD density and a social or roleplay focus for the top evergreen games, while the fast-paced shooters rely on weapon skins as their visible monetization.",
+        "Pet-collection and idle-tycoon loops sit lowest among profiled games (median percentile 15 and 20), steal and job loops highest."],
+      "outliers": [{"name": "Snipe For Animals", "note": "At 18 days old it sits at the bottom of Most Popular yet leads the other young-game charts, so its popularity is recent rather than sustained."}]
+    },
+    "te": {
+      "observations": ["A median dev product price above 79 R$ and age above 43 days remain the strongest tested associations with monetization efficiency.",
+        "RPG and story-adventure loops lead Top Earning efficiency, while sandbox-physics, Steal and Ragdoll titles trail.",
+        "Today's new Top Earning games mostly came from update-driven risers (Blade Odyssey, Dungeon Quest Reborn, Iron Soul)."],
+      "patterns": ["Roll and +1 loops (Roll Army to Fight, Roll Your Heroes, Roll to Looksmax, +1 Shadow Army) all show big-number thumbnails and 'server luck' or luck-bundle products; the roll games are priced up to 25,299 R$.",
+        "Today's 15 newly profiled Top Earning entries are mostly combat or roll games with premium bundles."],
+      "outliers": [{"name": "Anime Champions X", "note": "Top Earning #45 at 12 days with 7.3M visits, driven by 2,499 R$ luck passes and gem hoards; far above the age median."}]
+    },
+    "tt": {
+      "observations": ["Fish For Sea Animals (2 days old) climbed 30 places and the GTA-themed steal game 28; very young games dominate the gains.",
+        "The 0-14 day band has a median pillar percentile of 91 against about 49 for older bands.",
+        "Fifteen new entries today included Skiing, Rideout Gang, Shadow Legends and Make Cards!."],
+      "patterns": ["Ragdoll and +1 titles are associated with weaker momentum (r=-0.32 each), though they are common in the chart.",
+        "Fish and animal-collection reskins with big-number reward thumbnails are the fastest climbers, but these are speculative links."],
+      "outliers": [{"name": "Build a Bakery", "note": "337 days old yet climbed 26 places, so age alone does not explain it; likely a seasonal update."}]
+    },
+    "uc": {
+      "observations": ["Obby but you get tinier every stage rose 54 places and +1 Heat a Knife 40, both riding frequent updates.",
+        "Sixteen games entered and sixteen fell off; the chart turns over almost completely every couple of weeks.",
+        "Cash-tycoon loops rank lower among games of the same age (confidence 84), though 2 Player Army Tycoon rose 35."],
+      "patterns": ["Glass-bridge variants (Math, TROLL Hug) and slap towers are the template of the day, with troll mechanics and admin passes.",
+        "Pets and eggs trend positive (r=+0.34), while luck passes and grow-a-garden themes trend negative; neither passes the significance filter yet."],
+      "outliers": [{"name": "Math Glass Bridge", "note": "Only 28% likes but holds Up-and-Coming, so ranking here does not need strong sentiment; its text-over-glass thumbnails show math prompts."}]
+    }
+  },
+  "cross": {
+    "summary": ["Outside research file 2026-10-29-survival-and-monetization.md was already ingested earlier; nothing new today.",
+      "60 games profiled today. Many are creator-IP or genre-mashup games (Unstable SMP, Make Cards!, Fish For Sea Animals), proposed as speculative cross-chart hypotheses.",
+      "Video frames are not available for the four queued long-running hits, so no new video observations today."],
+    "progressions": ["uc→tt 408 (2d median), tt→mp 275 (2d), uc→te 241 (5d), tt→te 220 (4d)."]
+  }
+}

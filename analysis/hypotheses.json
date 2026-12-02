@@ -209,6 +209,10 @@
    {
     "date": "2026-12-01",
     "conf": 83
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 83
    }
   ],
   "test": {
@@ -219,12 +223,12 @@
    "direction": "+"
   },
   "confidence": 83,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
    "effect": 0.308,
    "p": 0.0252,
    "n": 83,
-   "days": 57,
+   "days": 58,
    "consistency": 0.98,
    "creator_robust": true,
    "counterexamples": [
@@ -445,6 +449,10 @@
    {
     "date": "2026-12-01",
     "conf": 55
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "test": {
@@ -454,13 +462,13 @@
    "direction": "-"
   },
   "confidence": 55,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
    "effect": -0.053,
    "p": 0.8053,
    "n": 98,
-   "days": 31,
-   "consistency": 0.48,
+   "days": 32,
+   "consistency": 0.5,
    "creator_robust": true,
    "counterexamples": [
     "RIVALS",
@@ -679,6 +687,10 @@
    {
     "date": "2026-12-01",
     "conf": 74
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 74
    }
   ],
   "test": {
@@ -688,12 +700,12 @@
    "direction": "-"
   },
   "confidence": 74,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
    "effect": -0.158,
    "p": 0.3594,
    "n": 98,
-   "days": 57,
+   "days": 58,
    "consistency": 0.79,
    "creator_robust": true,
    "counterexamples": [
@@ -913,6 +925,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 65
+   },
+   {
+    "date": "2026-12-02",
     "conf": 65
    }
   ],
@@ -1145,6 +1161,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "test": {
@@ -1156,8 +1176,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.138,
-   "p": 0.0059,
+   "effect": 0.14,
+   "p": 0.0052,
    "n": 400,
    "days": 0,
    "consistency": 1.0,
@@ -1607,6 +1627,10 @@
    {
     "date": "2026-12-01",
     "conf": 75
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 75
    }
   ],
   "test": {
@@ -1616,12 +1640,12 @@
    "direction": "+"
   },
   "confidence": 75,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
    "effect": 0.096,
    "p": 0.3465,
    "n": 98,
-   "days": 57,
+   "days": 58,
    "consistency": 0.86,
    "creator_robust": true,
    "counterexamples": []
@@ -1837,6 +1861,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 45
+   },
+   {
+    "date": "2026-12-02",
     "conf": 45
    }
   ],
@@ -2055,6 +2083,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 50
+   },
+   {
+    "date": "2026-12-02",
     "conf": 50
    }
   ],
@@ -2275,6 +2307,10 @@
    {
     "date": "2026-12-01",
     "conf": 83
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 83
    }
   ],
   "test": {
@@ -2287,9 +2323,9 @@
   "confidence": 83,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.419,
+   "effect": 0.406,
    "p": 0.0,
-   "n": 479,
+   "n": 478,
    "days": 23,
    "consistency": 1.0,
    "creator_robust": true,
@@ -2511,6 +2547,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -2522,10 +2562,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.149,
-   "p": 0.0764,
-   "n": 479,
-   "days": 58,
+   "effect": -0.151,
+   "p": 0.0721,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -2921,6 +2961,10 @@
    {
     "date": "2026-12-01",
     "conf": 71
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 68
    }
   ],
   "test": {
@@ -2929,14 +2973,14 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 71,
+  "confidence": 68,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.094,
-   "p": 0.55,
-   "n": 479,
-   "days": 58,
-   "consistency": 0.81,
+   "effect": -0.082,
+   "p": 0.6,
+   "n": 478,
+   "days": 59,
+   "consistency": 0.8,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -3152,6 +3196,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -3164,10 +3212,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.527,
+   "effect": 0.489,
    "p": 0.0,
-   "n": 474,
-   "days": 58,
+   "n": 473,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -3388,6 +3436,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -3400,10 +3452,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.122,
-   "p": 0.0482,
-   "n": 429,
-   "days": 58,
+   "effect": 0.136,
+   "p": 0.0271,
+   "n": 430,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -3624,6 +3676,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -3636,10 +3692,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.194,
-   "p": 0.0007,
-   "n": 479,
-   "days": 58,
+   "effect": 0.185,
+   "p": 0.0012,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -3860,6 +3916,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -3871,16 +3931,16 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.147,
-   "p": 0.0058,
-   "n": 479,
-   "days": 58,
+   "effect": 0.109,
+   "p": 0.0404,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "Turbo Soccer ⚽ [Season 1]",
-    "[💈] Barber Empire",
-    "[UPD] Lethal Ape Experience"
+    "[UPD] Lethal Ape Experience",
+    "[💈] Barber Empire"
    ]
   },
   "action": "Tag updates and events in the title"
@@ -4095,6 +4155,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -4106,10 +4170,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.149,
-   "p": 0.0216,
-   "n": 479,
-   "days": 58,
+   "effect": 0.151,
+   "p": 0.0201,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -4330,6 +4394,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 69
    }
   ],
   "test": {
@@ -4342,7 +4410,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 478,
+   "n": 477,
    "days": 0,
    "note": "not enough comparable games yet"
   },
@@ -4558,6 +4626,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -4569,10 +4641,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.598,
+   "effect": 0.597,
    "p": 0.0,
-   "n": 478,
-   "days": 58,
+   "n": 477,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -4916,6 +4988,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -4927,10 +5003,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.273,
+   "effect": 0.267,
    "p": 0.0,
-   "n": 444,
-   "days": 58,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -5147,6 +5223,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -5158,10 +5238,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.163,
+   "effect": 0.162,
    "p": 0.0004,
-   "n": 479,
-   "days": 58,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -5915,6 +5995,10 @@
    {
     "date": "2026-12-01",
     "conf": 55
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "confidence": 55,
@@ -6132,6 +6216,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 45
+   },
+   {
+    "date": "2026-12-02",
     "conf": 45
    }
   ],
@@ -6351,6 +6439,10 @@
    {
     "date": "2026-12-01",
     "conf": 61
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 64
    }
   ],
   "test": {
@@ -6360,18 +6452,16 @@
    "cut": 42,
    "direction": "-"
   },
-  "confidence": 61,
+  "confidence": 64,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.232,
-   "p": 0.2899,
-   "n": 65,
+   "effect": -0.234,
+   "p": 0.2568,
+   "n": 77,
    "days": 25,
    "consistency": 0.56,
    "creator_robust": true,
-   "counterexamples": [
-    "Sling Sled"
-   ]
+   "counterexamples": []
   },
   "action": "Push hardest in the first 6 weeks"
  },
@@ -6585,6 +6675,10 @@
    {
     "date": "2026-12-01",
     "conf": 39
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 38
    }
   ],
   "test": {
@@ -6593,14 +6687,14 @@
    "type": "corr",
    "direction": "-"
   },
-  "confidence": 39,
-  "status": "Weakened",
+  "confidence": 38,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.084,
-   "p": 0.5028,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.46,
+   "effect": 0.076,
+   "p": 0.5078,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -6816,6 +6910,10 @@
    {
     "date": "2026-12-01",
     "conf": 63
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 77
    }
   ],
   "test": {
@@ -6825,14 +6923,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 63,
-  "status": "Unchanged",
+  "confidence": 77,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.073,
-   "p": 0.5621,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.63,
+   "effect": -0.147,
+   "p": 0.1298,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.64,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -7048,6 +7146,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 58
    }
   ],
   "test": {
@@ -7058,14 +7160,14 @@
    "strata": "age"
   },
   "confidence": 58,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.114,
-   "p": 0.6064,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.41,
-   "creator_robust": true,
+   "effect": 0.031,
+   "p": 0.5465,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.42,
+   "creator_robust": false,
    "counterexamples": []
   },
   "action": "Aim for a high like ratio"
@@ -7280,6 +7382,10 @@
    {
     "date": "2026-12-01",
     "conf": 72
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 75
    }
   ],
   "test": {
@@ -7289,14 +7395,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 72,
+  "confidence": 75,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.057,
-   "p": 0.126,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.86,
+   "effect": -0.125,
+   "p": 0.1896,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.89,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -7512,6 +7618,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 71
    }
   ],
   "test": {
@@ -7520,16 +7630,18 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 67,
+  "confidence": 71,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.26,
-   "p": 0.2134,
-   "n": 65,
-   "days": 54,
-   "consistency": 0.54,
+   "effect": 0.217,
+   "p": 0.2071,
+   "n": 77,
+   "days": 55,
+   "consistency": 0.55,
    "creator_robust": true,
-   "counterexamples": []
+   "counterexamples": [
+    "[⚔️UPD] +1 Iron Man Evolution"
+   ]
   },
   "action": "Use big-number reward thumbnails"
  },
@@ -7743,6 +7855,10 @@
    {
     "date": "2026-12-01",
     "conf": 60
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 69
    }
   ],
   "test": {
@@ -7752,19 +7868,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 60,
+  "confidence": 69,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.085,
-   "p": 0.5626,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.55,
+   "effect": -0.267,
+   "p": 0.3,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.56,
    "creator_robust": true,
    "counterexamples": [
-    "[🧊] Clean The Stadium",
-    "[🏆UPD] Superhero Ragdoll",
-    "RO-CAM [MOBILE & CONSOLE FIXES]"
+    "[W3💧] Fish For Sea Animals",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "[Update]🔍CSAT Proctor: Finding AI Devices"
    ]
   },
   "action": "Skip bracket tags on a new game"
@@ -8522,6 +8638,10 @@
    {
     "date": "2026-12-01",
     "conf": 63
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 73
    }
   ],
   "test": {
@@ -8530,18 +8650,18 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 63,
+  "confidence": 73,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.101,
-   "p": 0.6195,
-   "n": 96,
-   "days": 53,
-   "consistency": 0.58,
+   "effect": -0.193,
+   "p": 0.32,
+   "n": 95,
+   "days": 54,
+   "consistency": 0.59,
    "creator_robust": true,
    "counterexamples": [
     "untitled monkey game",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "Shadow Legends [Beta]"
    ]
   },
   "action": "Avoid '+1' incrementals"
@@ -8756,6 +8876,10 @@
    {
     "date": "2026-12-01",
     "conf": 31
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "test": {
@@ -8765,18 +8889,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 31,
-  "status": "Weakened",
+  "confidence": 51,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.031,
-   "p": 0.4424,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.61,
-   "creator_robust": true,
+   "effect": -0.125,
+   "p": 0.9461,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.64,
+   "creator_robust": false,
    "counterexamples": [
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
     "[UPD🎄] Lifeguard Sim🌊",
-    "[🏆UPD] Superhero Ragdoll",
     "[🔨] Block Building Sandbox [PLOTS]"
    ]
   },
@@ -8992,6 +9116,10 @@
    {
     "date": "2026-12-01",
     "conf": 64
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "test": {
@@ -9001,18 +9129,18 @@
    "cut": 14,
    "direction": "-"
   },
-  "confidence": 64,
-  "status": "Strengthened",
+  "confidence": 55,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.397,
-   "p": 0.0125,
-   "n": 96,
-   "days": 3,
+   "effect": -0.074,
+   "p": 0.6402,
+   "n": 95,
+   "days": 2,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "Snipe For Animals",
-    "[UPD🎄] Lifeguard Sim🌊",
+    "One Block Horrors But Gun",
     "Realistic Ragdoll Traps"
    ]
   }
@@ -9227,6 +9355,10 @@
    {
     "date": "2026-12-01",
     "conf": 56
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "test": {
@@ -9236,14 +9368,14 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 56,
-  "status": "Weakened",
+  "confidence": 55,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.009,
-   "p": 0.8346,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.65,
+   "effect": 0.008,
+   "p": 0.8392,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.66,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -9459,6 +9591,10 @@
    {
     "date": "2026-12-01",
     "conf": 47
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 59
    }
   ],
   "test": {
@@ -9468,19 +9604,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 47,
-  "status": "Unchanged",
+  "confidence": 59,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.026,
-   "p": 0.843,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.49,
+   "effect": -0.061,
+   "p": 0.6981,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.48,
    "creator_robust": true,
    "counterexamples": [
     "Snipe For Animals",
-    "Realistic Ragdoll Traps",
-    "[🏆UPD] Superhero Ragdoll"
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Realistic Ragdoll Traps"
    ]
   },
   "action": "Make it multiplayer, not solo"
@@ -9695,6 +9831,10 @@
    {
     "date": "2026-12-01",
     "conf": 76
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 58
    }
   ],
   "test": {
@@ -9704,14 +9844,14 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 76,
+  "confidence": 58,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.111,
-   "p": 0.2854,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.74,
+   "effect": 0.035,
+   "p": 0.7599,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.76,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -9927,6 +10067,10 @@
    {
     "date": "2026-12-01",
     "conf": 46
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 46
    }
   ],
   "test": {
@@ -9939,7 +10083,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 67,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   },
@@ -10155,6 +10299,10 @@
    {
     "date": "2026-12-01",
     "conf": 52
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 49
    }
   ],
   "test": {
@@ -10164,17 +10312,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 52,
-  "status": "Strengthened",
+  "confidence": 49,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.032,
-   "p": 0.8959,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.33,
-   "creator_robust": true,
+   "effect": -0.108,
+   "p": 0.9683,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.34,
+   "creator_robust": false,
    "counterexamples": [
     "[🌍W4] +1 Jutsu Evolution",
+    "Throw a Seed",
     "[RACES🏁]  +1 Hedgehog Evolve"
    ]
   },
@@ -10389,6 +10538,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 55
+   },
+   {
+    "date": "2026-12-02",
     "conf": 55
    }
   ],
@@ -10607,6 +10760,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 55
+   },
+   {
+    "date": "2026-12-02",
     "conf": 55
    }
   ],
@@ -10827,6 +10984,10 @@
    {
     "date": "2026-12-01",
     "conf": 52
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 52
    }
   ],
   "confidence": 52,
@@ -11045,6 +11206,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 35
+   },
+   {
+    "date": "2026-12-02",
     "conf": 35
    }
   ],
@@ -11265,6 +11430,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 35
    }
   ],
   "confidence": 35,
@@ -11484,6 +11653,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 58
    }
   ],
   "confidence": 58,
@@ -11699,6 +11872,10 @@
    {
     "date": "2026-12-01",
     "conf": 43
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 69
    }
   ],
   "test": {
@@ -11708,19 +11885,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 43,
-  "status": "Weakened",
+  "confidence": 69,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.013,
-   "p": 0.5685,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.54,
-   "creator_robust": false,
+   "effect": 0.157,
+   "p": 0.4172,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.55,
+   "creator_robust": true,
    "counterexamples": [
-    "Adopt and Raise a Baby!",
-    "My Little Pony Card Opening",
-    "RUN FROM THE DOGS!!"
+    "[🕷️] Ragdoll Superpowers",
+    "Survive an Abandoned Mall! 🏪",
+    "Realistic Ragdoll MMA 🥊"
    ]
   },
   "action": "Use character art over screenshots"
@@ -11931,6 +12108,10 @@
    {
     "date": "2026-12-01",
     "conf": 77
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 27
    }
   ],
   "test": {
@@ -11940,14 +12121,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 77,
-  "status": "Strengthened",
+  "confidence": 27,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.095,
-   "p": 0.3165,
-   "n": 96,
-   "days": 57,
-   "consistency": 1.0,
+   "effect": 0.102,
+   "p": 0.4054,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.98,
    "creator_robust": true,
    "counterexamples": []
   },
@@ -12239,6 +12420,10 @@
    {
     "date": "2026-12-01",
     "conf": 88
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 93
    }
   ],
   "test": {
@@ -12247,13 +12432,13 @@
    "type": "corr",
    "direction": "+"
   },
-  "confidence": 88,
-  "status": "Unchanged",
+  "confidence": 93,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.053,
-   "p": 0.2495,
-   "n": 479,
-   "days": 58,
+   "effect": 0.069,
+   "p": 0.1326,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -12466,6 +12651,10 @@
    {
     "date": "2026-12-01",
     "conf": 91
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 91
    }
   ],
   "test": {
@@ -12477,10 +12666,10 @@
   "confidence": 91,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.274,
-   "p": 0.007,
+   "effect": -0.271,
+   "p": 0.0076,
    "n": 98,
-   "days": 57,
+   "days": 58,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -12691,6 +12880,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -12903,6 +13096,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -12914,14 +13111,14 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.368,
+   "effect": -0.366,
    "p": 0.0,
-   "n": 478,
-   "days": 58,
+   "n": 477,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
-    "[MAINE] Survive a Psycho",
+    "Survive a Psycho",
     "🦃 10 Player Flee"
    ]
   },
@@ -13129,6 +13326,10 @@
    {
     "date": "2026-12-01",
     "conf": 70
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 69
    }
   ],
   "action": "Sell currency packs from launch",
@@ -13138,19 +13339,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 70,
+  "confidence": 69,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.354,
-   "p": 0.0571,
-   "n": 65,
+   "effect": 0.181,
+   "p": 0.2478,
+   "n": 77,
    "days": 50,
-   "consistency": 0.5,
+   "consistency": 0.48,
    "creator_robust": true,
    "counterexamples": [
-    "[UPD] Superpower Ragdoll Physics 🩸",
     "Peppa's House (Anomaly)",
-    "[❄️] Ragdoll Destruction"
+    "🏛️ President Simulator 🌍",
+    "[UPD] Superpower Ragdoll Physics 🩸"
    ]
   }
  },
@@ -13356,6 +13557,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 42
    }
   ],
   "action": "Launch co-op or party, not PvP",
@@ -13365,16 +13570,18 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 35,
+  "confidence": 42,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.229,
-   "p": 0.252,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.41,
+   "effect": 0.071,
+   "p": 0.6712,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.4,
    "creator_robust": true,
    "counterexamples": [
+    "Block PVP",
+    "[🎄] Fake a Player",
     "RO-CAM [MOBILE & CONSOLE FIXES]"
    ]
   }
@@ -13581,6 +13788,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Price most dev products above 79 R$",
@@ -13594,7 +13805,7 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.226,
+   "effect": 0.229,
    "p": 0.0002,
    "n": 397,
    "days": 0,
@@ -13809,6 +14020,10 @@
    {
     "date": "2026-12-01",
     "conf": 27
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 27
    }
   ],
   "confidence": 27,
@@ -14015,6 +14230,10 @@
    {
     "date": "2026-12-01",
     "conf": 34
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Avoid plain screenshots as thumbnails",
@@ -14024,17 +14243,17 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 34,
-  "status": "Weakened",
+  "confidence": 51,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.165,
-   "p": 0.2606,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.48,
+   "effect": -0.01,
+   "p": 0.942,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.49,
    "creator_robust": true,
    "counterexamples": [
-    "[🧊] Clean The Stadium",
+    "[Update]🔍CSAT Proctor: Finding AI Devices",
     "FIGHT 999999 NOOBS",
     "[🏆UPD] Superhero Ragdoll"
    ]
@@ -14238,6 +14457,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Build around PvP combat for revenue",
@@ -14250,16 +14473,16 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.287,
-   "p": 0.0,
-   "n": 444,
-   "days": 58,
+   "effect": 0.268,
+   "p": 0.0001,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "Silent Killer Simulator",
     "Illegal Bikes",
-    "[⚔️] Kit PVP FFA"
+    "[UPDATE] fight in a town"
    ]
   }
  },
@@ -14461,6 +14684,10 @@
    {
     "date": "2026-12-01",
     "conf": 31
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 33
    }
   ],
   "test": {
@@ -14469,19 +14696,19 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 31,
-  "status": "Weakened",
+  "confidence": 33,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.121,
-   "p": 0.4158,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.51,
+   "effect": 0.107,
+   "p": 0.448,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.5,
    "creator_robust": true,
    "counterexamples": [
     "[🔨] Block Building Sandbox [PLOTS]",
     "Hyper Realistic Ragdoll",
-    "Crash Engine"
+    "Build Your Pixel World!🔨"
    ]
   }
  },
@@ -15130,6 +15357,10 @@
    {
     "date": "2026-12-01",
     "conf": 57
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 56
    }
   ],
   "action": "Avoid plain screenshots as thumbnails",
@@ -15139,17 +15370,17 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 57,
-  "status": "Strengthened",
+  "confidence": 56,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.035,
-   "p": 0.5565,
+   "effect": -0.033,
+   "p": 0.5825,
    "n": 400,
    "days": 0,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
-    "+1 Speed Keyboard Escape | Candy & Chocolate",
+    "🎅 +1 Speed Keyboard Escape | Candy & Chocolate",
     "RIVALS",
     "Huss Valley [TEAMS]"
    ]
@@ -15481,6 +15712,10 @@
    {
     "date": "2026-12-01",
     "conf": 72
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 37
    }
   ],
   "action": "Ship several updates a week",
@@ -15491,19 +15726,19 @@
    "cut": 3.5,
    "direction": "+"
   },
-  "confidence": 72,
-  "status": "Unchanged",
+  "confidence": 37,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.319,
-   "p": 0.0901,
-   "n": 59,
-   "days": 57,
-   "consistency": 0.91,
+   "effect": -0.14,
+   "p": 0.4468,
+   "n": 57,
+   "days": 58,
+   "consistency": 0.9,
    "creator_robust": true,
    "counterexamples": [
+    "[🔥🥊] Tumble Dash",
     "[🌍W4] +1 Jutsu Evolution",
-    "My Little Pony Card Opening",
-    "💣 Ragdoll Destruction Playground"
+    "Throw a Seed"
    ]
   }
  },
@@ -15701,6 +15936,10 @@
    {
     "date": "2026-12-01",
     "conf": 49
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 84
    }
   ],
   "action": "Skip cash-tycoon loops for breakout",
@@ -15711,19 +15950,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 49,
+  "confidence": 84,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.055,
-   "p": 0.9821,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.82,
-   "creator_robust": false,
+   "effect": -0.309,
+   "p": 0.0706,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.83,
+   "creator_robust": true,
    "counterexamples": [
     "Snipe For Animals",
-    "[🏆UPD] Superhero Ragdoll",
-    "Steal with Spider Arms🕷️"
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -15921,6 +16160,10 @@
    {
     "date": "2026-12-01",
     "conf": 66
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 70
    }
   ],
   "action": "Add a VIP pass at launch",
@@ -15930,19 +16173,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 66,
-  "status": "Weakened",
+  "confidence": 70,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.162,
-   "p": 0.2614,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.46,
+   "effect": 0.161,
+   "p": 0.2253,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": [
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
     "Crocodile Playground [BEHEMOTH 🐊]",
-    "[❄️] Ragdoll Destruction",
-    "[UPD] Defeat Ragdolls for Powers!"
+    "[UPD] Candy Elimination 🍬"
    ]
   }
  },
@@ -16140,6 +16383,10 @@
    {
     "date": "2026-12-01",
     "conf": 26
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 29
    }
   ],
   "action": "Skip generic 2x passes",
@@ -16149,19 +16396,19 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 26,
-  "status": "Weakened",
+  "confidence": 29,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.2,
-   "p": 0.1273,
-   "n": 84,
-   "days": 57,
+   "effect": 0.145,
+   "p": 0.2544,
+   "n": 88,
+   "days": 58,
    "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": [
     "One Block Horrors But Gun",
     "untitled monkey game",
-    "[UPD🎄] Lifeguard Sim🌊"
+    "Snipe For Animals"
    ]
   }
  },
@@ -16359,6 +16606,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -16370,10 +16621,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.209,
-   "p": 0.0209,
-   "n": 479,
-   "days": 58,
+   "effect": 0.21,
+   "p": 0.0246,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -16577,6 +16828,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -16775,6 +17030,10 @@
    {
     "date": "2026-12-01",
     "conf": 34
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Skip auto-play passes at launch",
@@ -16784,13 +17043,18 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 34,
-  "status": "Unchanged",
+  "confidence": 53,
+  "status": "Strengthened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.037,
+   "p": 0.8442,
+   "n": 77,
+   "days": 28,
+   "consistency": 0.57,
+   "creator_robust": true,
+   "counterexamples": [
+    "[W3💧] Fish For Sea Animals"
+   ]
   }
  },
  {
@@ -16983,6 +17247,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Invest in depth and polish",
@@ -16995,8 +17263,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.158,
-   "p": 0.0016,
+   "effect": 0.157,
+   "p": 0.0017,
    "n": 400,
    "days": 0,
    "consistency": 1.0,
@@ -17194,6 +17462,10 @@
    {
     "date": "2026-12-01",
     "conf": 54
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 54
    }
   ],
   "action": "Keep text and numbers off thumbnails",
@@ -17205,17 +17477,17 @@
    "strata": "age"
   },
   "confidence": 54,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.036,
-   "p": 0.8171,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.68,
-   "creator_robust": true,
+   "effect": -0.073,
+   "p": 0.8613,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.66,
+   "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
-    "Steal with Spider Arms🕷️",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
     "Throw An Egg Into Space"
    ]
   }
@@ -17410,6 +17682,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -17421,10 +17697,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.476,
-   "p": 0.0049,
-   "n": 444,
-   "days": 58,
+   "effect": -0.455,
+   "p": 0.0052,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -17621,6 +17897,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "confidence": 50,
@@ -17815,6 +18095,10 @@
    {
     "date": "2026-12-01",
     "conf": 60
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 31
    }
   ],
   "action": "Skip pet/egg loops for trending momentum",
@@ -17824,13 +18108,20 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 60,
-  "status": "Unchanged",
+  "confidence": 31,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.252,
+   "p": 0.2458,
+   "n": 77,
+   "days": 44,
+   "consistency": 0.5,
+   "creator_robust": true,
+   "counterexamples": [
+    "Steal with Spider Arms🕷️",
+    "Throw An Egg Into Space",
+    "FIGHT 999999 NOOBS"
+   ]
   }
  },
  {
@@ -18019,6 +18310,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 75
    }
   ],
   "action": "Skip luck passes at launch",
@@ -18029,18 +18324,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 45,
-  "status": "Weakened",
+  "confidence": 75,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.091,
-   "p": 0.7931,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.56,
-   "creator_robust": false,
+   "effect": -0.118,
+   "p": 0.2187,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.57,
+   "creator_robust": true,
    "counterexamples": [
+    "[W3💧] Fish For Sea Animals",
     "[UPD] Candy Elimination 🍬",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "Make Cards!"
    ]
   }
  },
@@ -18439,6 +18735,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Price most passes above 90 R$",
@@ -18452,8 +18752,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.26,
-   "p": 0.0014,
+   "effect": 0.257,
+   "p": 0.0016,
    "n": 357,
    "days": 0,
    "consistency": 1.0,
@@ -18651,6 +18951,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 73
    }
   ],
   "action": "Build a co-op loop for breakout",
@@ -18661,19 +18965,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 50,
-  "status": "Weakened",
+  "confidence": 73,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.052,
-   "p": 0.9893,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.75,
-   "creator_robust": false,
+   "effect": 0.12,
+   "p": 0.3697,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.76,
+   "creator_robust": true,
    "counterexamples": [
-    "Backseat Offroad",
-    "Backrooms Ragdolls",
-    "RUN FROM THE DOGS!!"
+    "Survive an Abandoned Mall! 🏪",
+    "Don't Let Sheldon Be Late",
+    "🧘‍♀️ My Pilates Studio"
    ]
   }
  },
@@ -18862,6 +19166,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 50
+   },
+   {
+    "date": "2026-12-02",
     "conf": 50
    }
   ],
@@ -19053,6 +19361,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 35
    }
   ],
   "action": "Launch with several game passes",
@@ -19068,7 +19380,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -19255,6 +19567,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "action": "Upload several page images",
@@ -19266,19 +19582,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 67,
-  "status": "Strengthened",
+  "confidence": 61,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.195,
-   "p": 0.1755,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.45,
-   "creator_robust": true,
+   "effect": 0.1,
+   "p": 0.4128,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.46,
+   "creator_robust": false,
    "counterexamples": [
-    "[UPD3] SCP Ragdoll",
-    "[UPD] Superpower Ragdoll Physics 🩸",
-    "Peppa's House (Anomaly)"
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "[BATTLES⚔️] Realistic Ragdolls🩸"
    ]
   }
  },
@@ -19464,6 +19780,10 @@
    {
     "date": "2026-12-01",
     "conf": 73
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 60
    }
   ],
   "action": "Ask players to favorite the game",
@@ -19474,19 +19794,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 73,
-  "status": "Strengthened",
+  "confidence": 60,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.129,
-   "p": 0.3185,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.61,
-   "creator_robust": true,
+   "effect": 0.016,
+   "p": 0.6147,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.6,
+   "creator_robust": false,
    "counterexamples": [
     "[🌍W4] +1 Jutsu Evolution",
-    "[🕷️] Ragdoll Superpowers",
-    "Backrooms Ragdolls"
+    "Satisfying ASMR Slap Tower!",
+    "[🕷️] Ragdoll Superpowers"
    ]
   }
  },
@@ -19672,6 +19992,10 @@
    {
     "date": "2026-12-01",
     "conf": 38
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Sell revives",
@@ -19682,19 +20006,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 38,
-  "status": "Weakened",
+  "confidence": 51,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.076,
-   "p": 0.657,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.75,
+   "effect": 0.001,
+   "p": 0.9761,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.76,
    "creator_robust": true,
    "counterexamples": [
     "[🌍W4] +1 Jutsu Evolution",
-    "Don't Let Sheldon Be Late",
-    "[🍫] Make A Chocolate"
+    "[🔧TUNING] Night Wheels",
+    "[RACES🏁]  +1 Hedgehog Evolve"
    ]
   }
  },
@@ -20064,6 +20388,10 @@
    {
     "date": "2026-12-01",
     "conf": 61
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Skip creature-collection themes for momentum",
@@ -20074,19 +20402,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 61,
+  "confidence": 51,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.125,
-   "p": 0.4926,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.48,
-   "creator_robust": true,
+   "effect": -0.09,
+   "p": 0.9385,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.49,
+   "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
-    "Steal with Spider Arms🕷️",
-    "[👹W2] Throw a Friend for Monsters"
+    "[W3💧] Fish For Sea Animals",
+    "Steal with Spider Arms🕷️"
    ]
   }
  },
@@ -20268,6 +20596,10 @@
    {
     "date": "2026-12-01",
     "conf": 31
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 24
    }
   ],
   "action": "Build a co-op loop for trending",
@@ -20278,19 +20610,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 31,
+  "confidence": 24,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.132,
-   "p": 0.3489,
-   "n": 82,
-   "days": 57,
-   "consistency": 0.63,
+   "effect": -0.176,
+   "p": 0.1596,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.62,
    "creator_robust": true,
    "counterexamples": [
-    "[UPD] Defeat Ragdolls for Powers!",
-    "คนใต้เนทีฟ - Native Southerner [เปิดแล้ว!]",
-    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+    "Peppa's House (Anomaly)",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
+    "[NEW] Sell Fish to Survive Winter ❄️🐟"
    ]
   }
  },
@@ -20617,6 +20949,10 @@
    {
     "date": "2026-12-01",
     "conf": 27
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 27
    }
   ],
   "action": "Stage one signature VFX moment",
@@ -20800,6 +21136,10 @@
    {
     "date": "2026-12-01",
     "conf": 63
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 63
    }
   ],
   "action": "Skip cash-tycoon loops for staying power",
@@ -20812,8 +21152,8 @@
   "confidence": 63,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.091,
-   "p": 0.13,
+   "effect": -0.097,
+   "p": 0.1065,
    "n": 402,
    "days": 0,
    "consistency": 1.0,
@@ -20999,6 +21339,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Price most passes above 399 R$",
@@ -21012,16 +21356,16 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.204,
-   "p": 0.0061,
-   "n": 429,
-   "days": 58,
+   "effect": 0.215,
+   "p": 0.0034,
+   "n": 430,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "🦃Flee the Facility🍁",
     "[🦑] Squid Game X",
-    "Backrooms"
+    "🦃 Survive Your Ideas"
    ]
   }
  },
@@ -21199,6 +21543,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 66
    }
   ],
   "action": "Skip escape/flee loops for momentum",
@@ -21209,13 +21557,16 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 67,
+  "confidence": 66,
   "status": "Unchanged",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.342,
+   "p": 0.0912,
+   "n": 77,
+   "days": 26,
+   "consistency": 0.42,
+   "creator_robust": true,
+   "counterexamples": []
   }
  },
  {
@@ -21392,6 +21743,10 @@
    {
     "date": "2026-12-01",
     "conf": 44
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Skip luck products at launch",
@@ -21402,19 +21757,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 44,
-  "status": "Weakened",
+  "confidence": 50,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.104,
-   "p": 0.7293,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.53,
+   "effect": 0.017,
+   "p": 1.0,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.43,
    "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
-    "[💈] Barber Empire",
-    "Clean The Ballpit!"
+    "Clean The Ballpit!",
+    "[💈] Barber Empire"
    ]
   }
  },
@@ -21719,6 +22074,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "action": "Sell cosmetics and roles, not power",
@@ -21898,6 +22257,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Update at least weekly",
@@ -21911,7 +22274,7 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.363,
+   "effect": -0.383,
    "p": 0.0,
    "n": 402,
    "days": 0,
@@ -21919,8 +22282,8 @@
    "creator_robust": true,
    "counterexamples": [
     "Murder Mystery 2",
-    "Mukbang Game [Testing]🍚🏮!",
-    "[UPD] Lethal Ape Experience"
+    "[UPD] Lethal Ape Experience",
+    "Fling Things and People"
    ]
   }
  },
@@ -22094,6 +22457,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Build a roleplay hub for revenue",
@@ -22106,15 +22473,15 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.221,
-   "p": 0.0097,
-   "n": 444,
-   "days": 58,
+   "effect": 0.237,
+   "p": 0.0051,
+   "n": 463,
+   "days": 59,
    "consistency": 0.98,
    "creator_robust": true,
    "counterexamples": [
-    "[WINTER UPDATE ❄️] Symphony Orchestra Simulator",
     "Berry Avenue 🏠 RP",
+    "[WINTER UPDATE ❄️] Symphony Orchestra Simulator",
     "LifeTogether 🏠 RP"
    ]
   }
@@ -22289,6 +22656,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 46
    }
   ],
   "action": "Sell spins or crates from launch",
@@ -22299,19 +22670,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 45,
-  "status": "Strengthened",
+  "confidence": 46,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.062,
-   "p": 0.6878,
-   "n": 65,
-   "days": 51,
-   "consistency": 0.57,
+   "effect": -0.164,
+   "p": 0.7815,
+   "n": 77,
+   "days": 52,
+   "consistency": 0.56,
    "creator_robust": false,
    "counterexamples": [
+    "Crocodile Playground [BEHEMOTH 🐊]",
     "[UPD3] SCP Ragdoll",
-    "Climb Scary Santa Tower",
-    "[UPD] Superpower Ragdoll Physics 🩸"
+    "🏛️ President Simulator 🌍"
    ]
   }
  },
@@ -22485,6 +22856,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 45
    }
   ],
   "action": "Avoid '+1' titles for momentum",
@@ -22499,7 +22874,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -22674,6 +23049,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 49
    }
   ],
   "action": "Keep the title under 24 characters",
@@ -22685,19 +23064,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 50,
-  "status": "Weakened",
+  "confidence": 49,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.057,
-   "p": 0.9911,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.44,
+   "effect": 0.07,
+   "p": 0.9572,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.45,
    "creator_robust": false,
    "counterexamples": [
     "One Block Horrors But Gun",
-    "[🏆UPD] Superhero Ragdoll",
-    "[🔨] Block Building Sandbox [PLOTS]"
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Steal with Spider Arms🕷️"
    ]
   }
  },
@@ -22870,6 +23249,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -23234,6 +23617,10 @@
    {
     "date": "2026-12-01",
     "conf": 82
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 74
    }
   ],
   "action": "Add a gameplay video to the page",
@@ -23244,19 +23631,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 82,
-  "status": "Strengthened",
+  "confidence": 74,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.191,
-   "p": 0.0828,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.65,
+   "effect": 0.128,
+   "p": 0.2914,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.66,
    "creator_robust": true,
    "counterexamples": [
-    "[🕷️] Ragdoll Superpowers",
-    "Backrooms Ragdolls",
-    "[🍫] Make A Chocolate"
+    "[🔥🥊] Tumble Dash",
+    "Throw a Seed",
+    "[🕷️] Ragdoll Superpowers"
    ]
   }
  },
@@ -23426,6 +23813,10 @@
    {
     "date": "2026-12-01",
     "conf": 49
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 27
    }
   ],
   "test": {
@@ -23435,19 +23826,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 49,
+  "confidence": 27,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.036,
-   "p": 0.9772,
-   "n": 82,
-   "days": 57,
+   "effect": -0.078,
+   "p": 0.2849,
+   "n": 88,
+   "days": 58,
    "consistency": 0.72,
-   "creator_robust": false,
+   "creator_robust": true,
    "counterexamples": [
-    "[UPD] Defeat Ragdolls for Powers!",
-    "+1 Speed Doodle Escape",
-    "[🔧TUNING] Night Wheels"
+    "[🔧TUNING] Night Wheels",
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "Kalye [BETA]"
    ]
   },
   "action": "Show real gameplay in thumbnails"
@@ -23617,6 +24008,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 30
+   },
+   {
+    "date": "2026-12-02",
     "conf": 30
    }
   ],
@@ -23793,6 +24188,10 @@
    {
     "date": "2026-12-01",
     "conf": 32
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 32
    }
   ],
   "action": "Add rating rounds to creative tools",
@@ -23964,6 +24363,10 @@
    {
     "date": "2026-12-01",
     "conf": 81
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 81
    }
   ],
   "action": "Skip grow-a-garden clones for breakout",
@@ -23975,13 +24378,13 @@
    "strata": "age"
   },
   "confidence": 81,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.36,
-   "p": 0.0412,
-   "n": 96,
-   "days": 43,
-   "consistency": 0.56,
+   "effect": -0.403,
+   "p": 0.0338,
+   "n": 95,
+   "days": 44,
+   "consistency": 0.57,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -24148,6 +24551,10 @@
    {
     "date": "2026-12-01",
     "conf": 72
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 75
    }
   ],
   "action": "Add a gameplay video to the page",
@@ -24158,18 +24565,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 72,
-  "status": "Unchanged",
+  "confidence": 75,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.246,
-   "p": 0.0262,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.55,
+   "effect": 0.294,
+   "p": 0.0519,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.56,
    "creator_robust": true,
    "counterexamples": [
+    "🏛️ President Simulator 🌍",
     "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
-    "[UPD] Defeat Ragdolls for Powers!"
+    "[❄️] Basketball Duels"
    ]
   }
  },
@@ -24335,6 +24743,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 54
    }
   ],
   "action": "Keep the description short",
@@ -24346,19 +24758,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 20,
-  "status": "Weakened",
+  "confidence": 54,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.083,
-   "p": 0.0597,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.47,
-   "creator_robust": true,
+   "effect": -0.134,
+   "p": 0.8129,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.48,
+   "creator_robust": false,
    "counterexamples": [
-    "[UPD🎄] Lifeguard Sim🌊",
     "Realistic Ragdoll Traps",
-    "[🏆UPD] Superhero Ragdoll"
+    "[UPD🎄] Lifeguard Sim🌊",
+    "Hyper Realistic Ragdoll"
    ]
   }
  },
@@ -24523,6 +24935,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 26
+   },
+   {
+    "date": "2026-12-02",
     "conf": 26
    }
   ],
@@ -24691,6 +25107,10 @@
    {
     "date": "2026-12-01",
     "conf": 38
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 38
    }
   ],
   "action": "Try a physics sandbox for momentum",
@@ -24702,18 +25122,18 @@
    "strata": "age"
   },
   "confidence": 38,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.286,
-   "p": 0.1714,
-   "n": 65,
-   "days": 27,
-   "consistency": 0.37,
+   "effect": -0.204,
+   "p": 0.2978,
+   "n": 77,
+   "days": 28,
+   "consistency": 0.36,
    "creator_robust": true,
    "counterexamples": [
-    "[UPD3] SCP Ragdoll",
-    "[UPD] Superpower Ragdoll Physics 🩸",
-    "[❄️] Ragdoll Destruction"
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
+    "[BATTLES⚔️] Realistic Ragdolls🩸",
+    "[UPD3] SCP Ragdoll"
    ]
   }
  },
@@ -24875,6 +25295,10 @@
    {
     "date": "2026-12-01",
     "conf": 70
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "action": "Skip build loops for breakout",
@@ -24885,19 +25309,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 70,
+  "confidence": 61,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.079,
-   "p": 0.3878,
-   "n": 96,
-   "days": 57,
+   "effect": -0.075,
+   "p": 0.6552,
+   "n": 95,
+   "days": 58,
    "consistency": 0.53,
    "creator_robust": true,
    "counterexamples": [
     "[🔨] Block Building Sandbox [PLOTS]",
     "Block PVP",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "Build Your Pixel World!🔨"
    ]
   }
  },
@@ -25059,6 +25483,10 @@
    {
     "date": "2026-12-01",
     "conf": 82
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Skip auto-play passes at launch",
@@ -25069,18 +25497,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 82,
-  "status": "Strengthened",
+  "confidence": 65,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.283,
-   "p": 0.0701,
-   "n": 96,
-   "days": 56,
-   "consistency": 0.66,
+   "effect": -0.122,
+   "p": 0.5506,
+   "n": 94,
+   "days": 57,
+   "consistency": 0.67,
    "creator_robust": true,
    "counterexamples": [
-    "[📝] Cheat During The Test",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "[W3💧] Fish For Sea Animals",
+    "[📝] Cheat During The Test"
    ]
   }
  },
@@ -25242,6 +25670,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Don't rely on simulators for revenue",
@@ -25254,10 +25686,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.229,
+   "effect": -0.22,
    "p": 0.0,
-   "n": 478,
-   "days": 58,
+   "n": 477,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -25425,6 +25857,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "confidence": 25,
@@ -25587,6 +26023,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Launch with 8 or fewer passes",
@@ -25598,15 +26038,15 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 65,
+  "confidence": 50,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.136,
-   "p": 0.4782,
-   "n": 84,
-   "days": 57,
+   "effect": -0.078,
+   "p": 0.9965,
+   "n": 88,
+   "days": 58,
    "consistency": 0.6,
-   "creator_robust": true,
+   "creator_robust": false,
    "counterexamples": [
     "One Block Horrors But Gun",
     "Crash Engine",
@@ -25768,6 +26208,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Make it multiplayer, not solo",
@@ -25780,10 +26224,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.241,
-   "p": 0.0018,
-   "n": 444,
-   "days": 58,
+   "effect": -0.207,
+   "p": 0.0054,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -25947,6 +26391,10 @@
    {
     "date": "2026-12-01",
     "conf": 57
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 37
    }
   ],
   "action": "Add everyday-life roleplay",
@@ -25956,17 +26404,17 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 57,
+  "confidence": 37,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.05,
-   "p": 0.8064,
-   "n": 96,
-   "days": 50,
-   "consistency": 0.66,
+   "effect": -0.095,
+   "p": 0.6088,
+   "n": 95,
+   "days": 51,
+   "consistency": 0.65,
    "creator_robust": true,
    "counterexamples": [
-    "+1 Dodge"
+    "Seawater Purifier Tycoon [V3.0]"
    ]
   }
  },
@@ -26123,6 +26571,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -26283,6 +26735,10 @@
    {
     "date": "2026-12-01",
     "conf": 41
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "action": "Add drivable vehicles",
@@ -26293,18 +26749,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 41,
-  "status": "Weakened",
+  "confidence": 61,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.062,
-   "p": 0.6164,
-   "n": 84,
-   "days": 49,
-   "consistency": 0.63,
-   "creator_robust": false,
+   "effect": 0.075,
+   "p": 0.6349,
+   "n": 88,
+   "days": 50,
+   "consistency": 0.64,
+   "creator_robust": true,
    "counterexamples": [
-    "[UPD] Defeat Ragdolls for Powers!",
-    "[🔧TUNING] Night Wheels"
+    "[🔧TUNING] Night Wheels",
+    "Backseat Offroad",
+    "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP"
    ]
   }
  },
@@ -26602,6 +27059,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 67
    }
   ],
   "action": "Build horror around one noise rule",
@@ -26757,6 +27218,10 @@
    {
     "date": "2026-12-01",
     "conf": 44
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 38
    }
   ],
   "action": "Build an incremental core loop",
@@ -26767,13 +27232,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 44,
-  "status": "Unchanged",
+  "confidence": 38,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.236,
+   "p": 0.2778,
+   "n": 77,
+   "days": 27,
+   "consistency": 0.3,
+   "creator_robust": true,
+   "counterexamples": [
+    "[⚔️UPD] +1 Iron Man Evolution"
+   ]
   }
  },
  {
@@ -27046,6 +27516,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Skip big-number thumbnails for revenue",
@@ -27058,10 +27532,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.235,
-   "p": 0.0019,
-   "n": 444,
-   "days": 58,
+   "effect": -0.226,
+   "p": 0.0022,
+   "n": 463,
+   "days": 59,
    "consistency": 0.98,
    "creator_robust": true,
    "counterexamples": [
@@ -27216,6 +27690,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 45
+   },
+   {
+    "date": "2026-12-02",
     "conf": 45
    }
   ],
@@ -27372,6 +27850,10 @@
    {
     "date": "2026-12-01",
     "conf": 32
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 32
    }
   ],
   "action": "Sell canon characters to a fandom",
@@ -27523,6 +28005,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 72
    }
   ],
   "action": "Put text or numbers on thumbnails",
@@ -27533,16 +28019,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 67,
+  "confidence": 72,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.175,
-   "p": 0.2307,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.59,
+   "effect": 0.091,
+   "p": 0.183,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.6,
    "creator_robust": true,
-   "counterexamples": []
+   "counterexamples": [
+    "[⚔️UPD] +1 Iron Man Evolution"
+   ]
   }
  },
  {
@@ -27687,6 +28175,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 40
    }
   ],
   "action": "Sell revives",
@@ -27697,19 +28189,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 35,
+  "confidence": 40,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.193,
-   "p": 0.3039,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.48,
+   "effect": -0.086,
+   "p": 0.5987,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.49,
    "creator_robust": true,
    "counterexamples": [
-    "Climb Scary Santa Tower",
     "Peppa's House (Anomaly)",
-    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
+    "[⚔️UPD] +1 Iron Man Evolution"
    ]
   }
  },
@@ -27855,6 +28347,10 @@
    {
     "date": "2026-12-01",
     "conf": 80
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 80
    }
   ],
   "action": "Keep the title short",
@@ -27866,12 +28362,12 @@
    "strata": "age"
   },
   "confidence": 80,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.339,
-   "p": 0.0168,
-   "n": 84,
-   "days": 57,
+   "effect": -0.304,
+   "p": 0.0711,
+   "n": 88,
+   "days": 58,
    "consistency": 0.67,
    "creator_robust": true,
    "counterexamples": []
@@ -28019,6 +28515,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 67
    }
   ],
   "action": "Hold redeem codes until after launch",
@@ -28029,14 +28529,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 48,
-  "status": "Weakened",
+  "confidence": 67,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.023,
-   "p": 0.9155,
-   "n": 96,
-   "days": 39,
-   "consistency": 0.51,
+   "effect": -0.114,
+   "p": 0.4165,
+   "n": 95,
+   "days": 40,
+   "consistency": 0.53,
    "creator_robust": true,
    "counterexamples": [
     "Throw An Egg Into Space"
@@ -28185,6 +28685,10 @@
    {
     "date": "2026-12-01",
     "conf": 83
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 83
    }
   ],
   "action": "Try a ragdoll physics sandbox",
@@ -28332,6 +28836,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Offer 8 or more game passes",
@@ -28345,16 +28853,16 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.163,
-   "p": 0.002,
-   "n": 479,
-   "days": 58,
+   "effect": 0.164,
+   "p": 0.0019,
+   "n": 478,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "Crash Engine",
     "Hyper Realistic Ragdoll",
-    "[💈] Barber Empire"
+    "Silent Killer Simulator"
    ]
   }
  },
@@ -28496,6 +29004,10 @@
    {
     "date": "2026-12-01",
     "conf": 64
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Skip storage passes at launch",
@@ -28506,15 +29018,15 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 64,
-  "status": "Strengthened",
+  "confidence": 53,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.052,
-   "p": 0.5395,
-   "n": 84,
-   "days": 55,
-   "consistency": 0.6,
-   "creator_robust": true,
+   "effect": -0.063,
+   "p": 0.8648,
+   "n": 88,
+   "days": 56,
+   "consistency": 0.61,
+   "creator_robust": false,
    "counterexamples": [
     "Silent Killer Simulator"
    ]
@@ -28658,6 +29170,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 56
    }
   ],
   "action": "Skip clan systems at launch",
@@ -28668,15 +29184,15 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 67,
+  "confidence": 56,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.162,
-   "p": 0.4499,
-   "n": 96,
-   "days": 46,
-   "consistency": 0.41,
-   "creator_robust": true,
+   "effect": -0.154,
+   "p": 0.7251,
+   "n": 95,
+   "days": 47,
+   "consistency": 0.43,
+   "creator_robust": false,
    "counterexamples": []
   }
  },
@@ -28818,6 +29334,10 @@
    {
     "date": "2026-12-01",
     "conf": 80
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Try a physics sandbox for breakout",
@@ -28828,19 +29348,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 80,
-  "status": "Strengthened",
+  "confidence": 53,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.101,
-   "p": 0.184,
-   "n": 96,
-   "days": 42,
-   "consistency": 0.9,
-   "creator_robust": true,
+   "effect": 0.061,
+   "p": 0.8991,
+   "n": 95,
+   "days": 43,
+   "consistency": 0.88,
+   "creator_robust": false,
    "counterexamples": [
-    "[UPD3] SCP Ragdoll",
+    "Draw Your Cart!",
     "[🕷️] Ragdoll Superpowers",
-    "💣 Ragdoll Destruction Playground"
+    "[UPD3] SCP Ragdoll"
    ]
   }
  },
@@ -28982,6 +29502,10 @@
    {
     "date": "2026-12-01",
     "conf": 76
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 67
    }
   ],
   "test": {
@@ -28992,19 +29516,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 76,
-  "status": "Strengthened",
+  "confidence": 67,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.028,
-   "p": 0.1704,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.49,
+   "effect": -0.014,
+   "p": 0.4459,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": [
     "Snipe For Animals",
     "[UPD🎄] Lifeguard Sim🌊",
-    "[🏆UPD] Superhero Ragdoll"
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -29145,6 +29669,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 23
+   },
+   {
+    "date": "2026-12-02",
     "conf": 23
    }
   ],
@@ -29405,6 +29933,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 34
    }
   ],
   "action": "Pick an original concept over a clone",
@@ -29415,14 +29947,14 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 69,
+  "confidence": 34,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.114,
-   "p": 0.3031,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.89,
+   "effect": -0.045,
+   "p": 0.5853,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.88,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -29561,6 +30093,10 @@
    {
     "date": "2026-12-01",
     "conf": 53
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 66
    }
   ],
   "action": "Show real gameplay in thumbnails",
@@ -29571,19 +30107,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 53,
-  "status": "Weakened",
+  "confidence": 66,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.091,
-   "p": 0.8495,
-   "n": 67,
-   "days": 57,
+   "effect": 0.068,
+   "p": 0.5217,
+   "n": 95,
+   "days": 58,
    "consistency": 0.67,
-   "creator_robust": false,
+   "creator_robust": true,
    "counterexamples": [
-    "💣 Ragdoll Destruction Playground",
-    "Backseat Offroad",
-    "[🍫] Make A Chocolate"
+    "Draw Your Cart!",
+    "[🔧TUNING] Night Wheels",
+    "Wake Up An Animal"
    ]
   }
  },
@@ -29721,6 +30257,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Skip sports-league loops for breakout",
@@ -29735,7 +30275,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 67,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -29874,6 +30414,10 @@
    {
     "date": "2026-12-01",
     "conf": 49
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 48
    }
   ],
   "action": "Skip luck passes at launch",
@@ -29884,14 +30428,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 49,
-  "status": "Strengthened",
+  "confidence": 48,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.129,
-   "p": 0.9556,
-   "n": 84,
-   "days": 44,
-   "consistency": 0.68,
+   "effect": 0.058,
+   "p": 0.9322,
+   "n": 88,
+   "days": 45,
+   "consistency": 0.69,
    "creator_robust": false,
    "counterexamples": [
     "[💈] Barber Empire"
@@ -30032,6 +30576,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "action": "Ship fast on viral news hooks",
@@ -30171,6 +30719,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Ship several updates a week",
@@ -30182,19 +30734,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 65,
+  "confidence": 50,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.065,
-   "p": 0.3783,
-   "n": 71,
-   "days": 57,
-   "consistency": 0.56,
-   "creator_robust": true,
+   "effect": -0.031,
+   "p": 0.9912,
+   "n": 73,
+   "days": 58,
+   "consistency": 0.43,
+   "creator_robust": false,
    "counterexamples": [
-    "[W3] +1 Melt Ice for Dinos!",
-    "[UPD] Defeat Ragdolls for Powers!",
-    "+1 Speed Doodle Escape"
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
    ]
   }
  },
@@ -30328,6 +30880,10 @@
    {
     "date": "2026-12-01",
     "conf": 32
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "action": "Price most dev products above 79 R$",
@@ -30339,19 +30895,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 32,
-  "status": "Unchanged",
+  "confidence": 55,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.035,
-   "p": 0.312,
-   "n": 82,
-   "days": 57,
-   "consistency": 0.44,
-   "creator_robust": true,
+   "effect": 0.052,
+   "p": 0.7503,
+   "n": 85,
+   "days": 58,
+   "consistency": 0.43,
+   "creator_robust": false,
    "counterexamples": [
-    "[W3] +1 Melt Ice for Dinos!",
-    "Realistic Hair",
-    "[UPD] Defeat Ragdolls for Powers!"
+    "[🔧TUNING] Night Wheels",
+    "Kalye [BETA]",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
    ]
   }
  },
@@ -30485,6 +31041,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 43
    }
   ],
   "action": "Ask players to like the game",
@@ -30495,19 +31055,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 48,
-  "status": "Strengthened",
+  "confidence": 43,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.056,
-   "p": 0.9048,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.53,
-   "creator_robust": false,
+   "effect": -0.039,
+   "p": 0.7933,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.52,
+   "creator_robust": true,
    "counterexamples": [
-    "💣 Ragdoll Destruction Playground",
-    "obby but you get tinier every stage",
-    "2 Player Army Tycoon"
+    "Satisfying ASMR Slap Tower!",
+    "Seawater Purifier Tycoon [V3.0]",
+    "Eat Jelly For Eggs"
    ]
   }
  },
@@ -30641,6 +31201,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 43
    }
   ],
   "action": "Add drivable vehicles",
@@ -30651,19 +31215,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 58,
+  "confidence": 43,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.043,
-   "p": 0.7797,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.67,
+   "effect": -0.009,
+   "p": 0.8064,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.66,
    "creator_robust": true,
    "counterexamples": [
-    "[🕷️] Ragdoll Superpowers",
-    "Backseat Offroad",
-    "obby but you get tinier every stage"
+    "Draw Your Cart!",
+    "[🔧TUNING] Night Wheels",
+    "[🕷️] Ragdoll Superpowers"
    ]
   }
  },
@@ -30796,6 +31360,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 20
+   },
+   {
+    "date": "2026-12-02",
     "conf": 20
    }
   ],
@@ -30936,6 +31504,10 @@
    {
     "date": "2026-12-01",
     "conf": 24
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 24
    }
   ],
   "action": "Make players trade loot against escape",
@@ -31071,6 +31643,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 47
    }
   ],
   "action": "Skip 1v1 table duels for breakout",
@@ -31081,14 +31657,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 48,
-  "status": "Strengthened",
+  "confidence": 47,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.141,
-   "p": 0.8467,
-   "n": 67,
-   "days": 30,
-   "consistency": 0.37,
+   "effect": 0.132,
+   "p": 0.8389,
+   "n": 95,
+   "days": 31,
+   "consistency": 0.35,
    "creator_robust": false,
    "counterexamples": [
     "[UPD] Candy Elimination 🍬",
@@ -31222,6 +31798,10 @@
    {
     "date": "2026-12-01",
     "conf": 63
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 56
    }
   ],
   "action": "Don't sell skips at launch",
@@ -31232,19 +31812,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 63,
-  "status": "Strengthened",
+  "confidence": 56,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.194,
-   "p": 0.4271,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.44,
+   "effect": -0.133,
+   "p": 0.7212,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.43,
    "creator_robust": false,
    "counterexamples": [
     "One Block Horrors But Gun",
-    "[🏆UPD] Superhero Ragdoll",
-    "[UPD] Candy Elimination 🍬"
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -31374,6 +31954,10 @@
    {
     "date": "2026-12-01",
     "conf": 37
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 33
    }
   ],
   "action": "Skip join-the-group asks at launch",
@@ -31384,13 +31968,20 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 37,
-  "status": "Unchanged",
+  "confidence": 33,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.002,
+   "p": 0.3257,
+   "n": 77,
+   "days": 44,
+   "consistency": 0.45,
+   "creator_robust": true,
+   "counterexamples": [
+    "[W3💧] Fish For Sea Animals",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Throw An Egg Into Space"
+   ]
   }
  },
  {
@@ -31519,6 +32110,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Don't rely on horror escapes for revenue",
@@ -31531,10 +32126,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.336,
-   "p": 0.0015,
-   "n": 444,
-   "days": 58,
+   "effect": -0.33,
+   "p": 0.0019,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
@@ -31668,6 +32263,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -31798,6 +32397,10 @@
    {
     "date": "2026-12-01",
     "conf": 64
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 64
    }
   ],
   "action": "Let rivals make the content",
@@ -31810,8 +32413,8 @@
   "confidence": 64,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.137,
-   "p": 0.0656,
+   "effect": 0.139,
+   "p": 0.0616,
    "n": 400,
    "days": 0,
    "consistency": 1.0,
@@ -31945,6 +32548,10 @@
    {
     "date": "2026-12-01",
     "conf": 64
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 64
    }
   ],
   "action": "Run a yearly event calendar",
@@ -31957,15 +32564,16 @@
   "confidence": 64,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.224,
-   "p": 0.0376,
+   "effect": 0.216,
+   "p": 0.0445,
    "n": 402,
    "days": 0,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
     "[EARLY HALLOWEEN] Appleton's Grabpack System",
-    "Notoriety: A PAYDAY® Experience"
+    "Notoriety: A PAYDAY® Experience",
+    "[HOLLOW🎃] Banana Eats"
    ]
   }
  },
@@ -32091,6 +32699,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Sell cosmetics, not power",
@@ -32103,8 +32715,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.176,
-   "p": 0.0221,
+   "effect": 0.17,
+   "p": 0.0279,
    "n": 401,
    "days": 0,
    "consistency": 1.0,
@@ -32238,6 +32850,10 @@
    {
     "date": "2026-12-01",
     "conf": 62
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 62
    }
   ],
   "action": "Make items tradeable",
@@ -32250,8 +32866,8 @@
   "confidence": 62,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.248,
-   "p": 0.201,
+   "effect": 0.247,
+   "p": 0.2034,
    "n": 402,
    "days": 0,
    "consistency": 1.0,
@@ -32382,6 +32998,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 50
+   },
+   {
+    "date": "2026-12-02",
     "conf": 50
    }
   ],
@@ -32523,6 +33143,10 @@
    {
     "date": "2026-12-01",
     "conf": 42
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 42
    }
   ],
   "action": "Skip griefing and admin passes",
@@ -32533,16 +33157,16 @@
    "direction": "-"
   },
   "confidence": 42,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.084,
-   "p": 0.4494,
+   "effect": 0.087,
+   "p": 0.4358,
    "n": 401,
    "days": 0,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": [
-    "+1 Speed Keyboard Escape | Candy & Chocolate",
+    "🎅 +1 Speed Keyboard Escape | Candy & Chocolate",
     "Steal a Brainrot",
     "DOORS 👁️"
    ]
@@ -32670,6 +33294,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Avoid fixed-stage loops for longevity",
@@ -32682,8 +33310,8 @@
   "confidence": 50,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.0,
-   "p": 0.9986,
+   "effect": 0.001,
+   "p": 0.995,
    "n": 400,
    "days": 0,
    "consistency": 1.0,
@@ -32817,6 +33445,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "action": "Hold a big system for month three",
@@ -32947,6 +33579,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 15
+   },
+   {
+    "date": "2026-12-02",
     "conf": 15
    }
   ],
@@ -33079,6 +33715,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 45
    }
   ],
   "action": "Sell cheap repeatable skips",
@@ -33089,18 +33729,18 @@
    "direction": "+"
   },
   "confidence": 45,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
    "effect": -0.014,
-   "p": 0.7997,
-   "n": 479,
-   "days": 58,
+   "p": 0.7938,
+   "n": 478,
+   "days": 59,
    "consistency": 0.02,
    "creator_robust": false,
    "counterexamples": [
     "Volley Bomb",
     "Turbo Soccer ⚽ [Season 1]",
-    "[💈] Barber Empire"
+    "Build a Bakery 🥐"
    ]
   }
  },
@@ -33226,6 +33866,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 45
    }
   ],
   "action": "Sell spins or crates",
@@ -33236,17 +33880,17 @@
    "direction": "+"
   },
   "confidence": 45,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
    "effect": -0.01,
-   "p": 0.8778,
-   "n": 479,
-   "days": 58,
-   "consistency": 0.38,
+   "p": 0.876,
+   "n": 478,
+   "days": 59,
+   "consistency": 0.37,
    "creator_robust": true,
    "counterexamples": [
-    "Steal with Spider Arms🕷️",
     "Snipe For Animals",
+    "Steal with Spider Arms🕷️",
     "untitled monkey game"
    ]
   }
@@ -33420,6 +34064,10 @@
    {
     "date": "2026-12-01",
     "conf": 23
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 24
    }
   ],
   "action": "Sell speed passes",
@@ -33429,19 +34077,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 23,
-  "status": "Weakened",
+  "confidence": 24,
+  "status": "Retired",
   "evidence": {
-   "effect": -0.081,
-   "p": 0.1981,
-   "n": 479,
-   "days": 58,
+   "effect": -0.078,
+   "p": 0.2101,
+   "n": 478,
+   "days": 59,
    "consistency": 0.17,
    "creator_robust": true,
    "counterexamples": [
     "Crash Engine",
     "Fling Things and People",
-    "[💈] Barber Empire"
+    "[UPD] Lethal Ape Experience"
    ]
   }
  },
@@ -33674,6 +34322,10 @@
    {
     "date": "2026-12-01",
     "conf": 52
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Avoid AFK income loops for revenue",
@@ -33683,18 +34335,18 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 52,
-  "status": "Weakened",
+  "confidence": 51,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.006,
-   "p": 0.9501,
-   "n": 479,
-   "days": 58,
+   "effect": -0.004,
+   "p": 0.97,
+   "n": 478,
+   "days": 59,
    "consistency": 0.88,
    "creator_robust": false,
    "counterexamples": [
-    "[💻CYBER MONDAY SALEl!] Dinosaur Simulator",
     "[🤑WORKS] Just Donate",
+    "[💻CYBER MONDAY SALEl!] Dinosaur Simulator",
     "Combat Warriors"
    ]
   }
@@ -33971,6 +34623,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "action": "Offer a cheap first-session bundle",
@@ -34101,6 +34757,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 20
+   },
+   {
+    "date": "2026-12-02",
     "conf": 20
    }
   ],
@@ -34233,6 +34893,10 @@
    {
     "date": "2026-12-01",
     "conf": 15
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 15
    }
   ],
   "action": "Put the Robux fix at the friction point",
@@ -34364,6 +35028,10 @@
    {
     "date": "2026-12-01",
     "conf": 73
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "action": "Frame the game as survival",
@@ -34374,18 +35042,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 73,
+  "confidence": 55,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.001,
-   "p": 0.371,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.77,
-   "creator_robust": true,
+   "effect": 0.01,
+   "p": 0.8007,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.76,
+   "creator_robust": false,
    "counterexamples": [
-    "[UPD3] SCP Ragdoll",
-    "[💀EXTINCTION] Operation Z-Day"
+    "[🔧TUNING] Night Wheels",
+    "Survive an Abandoned Mall! 🏪",
+    "[UPD3] SCP Ragdoll"
    ]
   }
  },
@@ -34511,6 +35180,10 @@
    {
     "date": "2026-12-01",
     "conf": 36
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 54
    }
   ],
   "action": "Post redeem codes at launch",
@@ -34521,13 +35194,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 36,
-  "status": "Unchanged",
+  "confidence": 54,
+  "status": "Strengthened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.064,
+   "p": 0.716,
+   "n": 77,
+   "days": 26,
+   "consistency": 0.35,
+   "creator_robust": false,
+   "counterexamples": [
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+   ]
   }
  },
  {
@@ -34652,6 +35331,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 41
    }
   ],
   "action": "Skip character-art thumbnails for momentum",
@@ -34662,17 +35345,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 69,
-  "status": "Strengthened",
+  "confidence": 41,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.29,
-   "p": 0.1262,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.54,
-   "creator_robust": true,
+   "effect": 0.13,
+   "p": 0.5538,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.53,
+   "creator_robust": false,
    "counterexamples": [
-    "[🚇] Find The Anomaly"
+    "Realistic Ragdoll Traps",
+    "Block PVP",
+    "[🎄] Fake a Player"
    ]
   }
  },
@@ -34794,6 +35479,10 @@
    {
     "date": "2026-12-01",
     "conf": 54
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 49
    }
   ],
   "action": "Sell cosmetic passes from launch",
@@ -34804,13 +35493,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 54,
-  "status": "Unchanged",
+  "confidence": 49,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.005,
+   "p": 0.9401,
+   "n": 77,
+   "days": 32,
+   "consistency": 0.5,
+   "creator_robust": true,
+   "counterexamples": [
+    "[🔧TUNING] Night Wheels"
+   ]
   }
  },
  {
@@ -34931,6 +35625,10 @@
    {
     "date": "2026-12-01",
     "conf": 61
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "action": "Skip text-ad thumbnails",
@@ -34945,7 +35643,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -35068,6 +35766,10 @@
    {
     "date": "2026-12-01",
     "conf": 66
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 59
    }
   ],
   "action": "Publish under a group",
@@ -35078,13 +35780,20 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 66,
-  "status": "Unchanged",
+  "confidence": 59,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 84,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.125,
+   "p": 0.5615,
+   "n": 88,
+   "days": 19,
+   "consistency": 0.89,
+   "creator_robust": true,
+   "counterexamples": [
+    "Play Chess!",
+    "[🔧TUNING] Night Wheels",
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox"
+   ]
   }
  },
  {
@@ -35205,6 +35914,10 @@
    {
     "date": "2026-12-01",
     "conf": 44
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 45
    }
   ],
   "action": "Frame the game as survival",
@@ -35215,19 +35928,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 44,
+  "confidence": 45,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.163,
-   "p": 0.6663,
-   "n": 65,
-   "days": 55,
-   "consistency": 0.67,
-   "creator_robust": false,
+   "effect": -0.047,
+   "p": 0.8328,
+   "n": 77,
+   "days": 56,
+   "consistency": 0.68,
+   "creator_robust": true,
    "counterexamples": [
     "[UPD3] SCP Ragdoll",
-    "[UPD] Defeat Ragdolls for Powers!",
-    "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP"
+    "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP",
+    "[🔧TUNING] Night Wheels"
    ]
   }
  },
@@ -35349,6 +36062,10 @@
    {
     "date": "2026-12-01",
     "conf": 55
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 71
    }
   ],
   "action": "Cap launch servers at 24 players",
@@ -35360,19 +36077,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 55,
-  "status": "Weakened",
+  "confidence": 71,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.018,
-   "p": 0.7756,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.63,
-   "creator_robust": false,
+   "effect": -0.047,
+   "p": 0.3379,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.64,
+   "creator_robust": true,
    "counterexamples": [
     "Silent Killer Simulator",
-    "🌎 In This World",
-    "Name Them All"
+    "🌎 In This World"
    ]
   }
  },
@@ -35494,6 +36210,10 @@
    {
     "date": "2026-12-01",
     "conf": 64
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 72
    }
   ],
   "action": "Skip RNG/luck framing for breakout",
@@ -35504,18 +36224,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 64,
+  "confidence": 72,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.062,
-   "p": 0.4123,
-   "n": 96,
-   "days": 24,
-   "consistency": 0.71,
+   "effect": -0.289,
+   "p": 0.0809,
+   "n": 95,
+   "days": 25,
+   "consistency": 0.72,
    "creator_robust": true,
    "counterexamples": [
-    "Throw An Egg Into Space",
-    "Silent Killer Simulator"
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -35637,6 +36356,10 @@
    {
     "date": "2026-12-01",
     "conf": 78
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Avoid all-caps titles",
@@ -35647,13 +36370,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 78,
-  "status": "Unchanged",
+  "confidence": 53,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 96,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.02,
+   "p": 0.9253,
+   "n": 95,
+   "days": 47,
+   "consistency": 0.66,
+   "creator_robust": true,
+   "counterexamples": [
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES"
+   ]
   }
  },
  {
@@ -35774,6 +36502,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Try tower defense for revenue",
@@ -35786,15 +36518,13 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.31,
-   "p": 0.0353,
-   "n": 444,
-   "days": 58,
+   "effect": 0.308,
+   "p": 0.031,
+   "n": 463,
+   "days": 59,
    "consistency": 0.95,
    "creator_robust": true,
-   "counterexamples": [
-    "[🩸UPD 11👹] Anime Crusaders X"
-   ]
+   "counterexamples": []
   }
  },
  {
@@ -35911,6 +36641,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 48
    }
   ],
   "action": "Skip collect-rebirth loops for breakout",
@@ -35925,7 +36659,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 67,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -36043,6 +36777,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 50
+   },
+   {
+    "date": "2026-12-02",
     "conf": 50
    }
   ],
@@ -36176,6 +36914,10 @@
    {
     "date": "2026-12-01",
     "conf": 43
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 44
    }
   ],
   "action": "Build a simulator for trending",
@@ -36186,19 +36928,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 43,
-  "status": "Weakened",
+  "confidence": 44,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.024,
-   "p": 0.7586,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.56,
-   "creator_robust": true,
+   "effect": -0.009,
+   "p": 0.7572,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.57,
+   "creator_robust": false,
    "counterexamples": [
-    "[W3] +1 Melt Ice for Dinos!",
-    "[UPD] Concrete Simulator",
-    "Realistic Hair"
+    "[🔧TUNING] Night Wheels",
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "[NEW] Sell Fish to Survive Winter ❄️🐟"
    ]
   }
  },
@@ -36316,6 +37058,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 29
    }
   ],
   "action": "Put an emoji in the title",
@@ -36326,14 +37072,14 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 65,
+  "confidence": 29,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.114,
-   "p": 0.3185,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.5,
+   "effect": -0.145,
+   "p": 0.1741,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.49,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -36452,6 +37198,10 @@
    {
     "date": "2026-12-01",
     "conf": 26
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 24
    }
   ],
   "test": {
@@ -36462,19 +37212,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 26,
+  "confidence": 24,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.158,
-   "p": 0.0964,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.39,
+   "effect": 0.169,
+   "p": 0.072,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.38,
    "creator_robust": true,
    "counterexamples": [
     "untitled monkey game",
-    "[UPD🎄] Lifeguard Sim🌊",
-    "Snipe For Animals"
+    "Snipe For Animals",
+    "[UPD🎄] Lifeguard Sim🌊"
    ]
   }
  },
@@ -36591,6 +37341,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 64
+   },
+   {
+    "date": "2026-12-02",
     "conf": 64
    }
   ],
@@ -36711,6 +37465,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Don't rely on physics sandboxes for revenue",
@@ -36723,10 +37481,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.524,
+   "effect": -0.511,
    "p": 0.0002,
-   "n": 444,
-   "days": 54,
+   "n": 463,
+   "days": 55,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -36842,6 +37600,10 @@
    {
     "date": "2026-12-01",
     "conf": 37
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 70
    }
   ],
   "action": "Sell spins or crates from launch",
@@ -36852,19 +37614,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 37,
-  "status": "Weakened",
+  "confidence": 70,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.089,
-   "p": 0.4391,
-   "n": 84,
-   "days": 56,
-   "consistency": 0.7,
-   "creator_robust": false,
+   "effect": 0.135,
+   "p": 0.3606,
+   "n": 88,
+   "days": 57,
+   "consistency": 0.68,
+   "creator_robust": true,
    "counterexamples": [
-    "[W3] +1 Melt Ice for Dinos!",
-    "[UPD] Concrete Simulator",
-    "[UPD] Defeat Ragdolls for Powers!"
+    "Play Chess!",
+    "[🔧TUNING] Night Wheels",
+    "Crocodile Playground [BEHEMOTH 🐊]"
    ]
   }
  },
@@ -36978,6 +37740,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 68
    }
   ],
   "action": "Launch without a skill-based competitive core",
@@ -36988,19 +37754,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 35,
-  "status": "Weakened",
+  "confidence": 68,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.139,
-   "p": 0.4997,
-   "n": 82,
-   "days": 57,
+   "effect": -0.066,
+   "p": 0.4482,
+   "n": 88,
+   "days": 58,
    "consistency": 0.67,
    "creator_robust": true,
    "counterexamples": [
     "Half Punch",
-    "[UPD] Slap Volleyball!",
-    "Name Them All"
+    "[UPD] Slap Volleyball!"
    ]
   }
  },
@@ -37114,6 +37879,10 @@
    {
     "date": "2026-12-01",
     "conf": 55
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "action": "Try a grow-a-garden loop for trending",
@@ -37128,7 +37897,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 84,
+   "n": 88,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -37347,6 +38116,10 @@
    {
     "date": "2026-12-01",
     "conf": 23
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 23
    }
   ],
   "confidence": 23,
@@ -37461,6 +38234,10 @@
    {
     "date": "2026-12-01",
     "conf": 36
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 43
    }
   ],
   "action": "Skip daily login rewards at launch",
@@ -37471,13 +38248,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 36,
-  "status": "Unchanged",
+  "confidence": 43,
+  "status": "Strengthened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.16,
+   "p": 0.6277,
+   "n": 77,
+   "days": 29,
+   "consistency": 0.55,
+   "creator_robust": true,
+   "counterexamples": [
+    "Realistic Ragdoll Traps",
+    "[🏀] Clean The Stadium"
+   ]
   }
  },
  {
@@ -37796,6 +38579,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 67
    }
   ],
   "action": "Sell a 2x pass at launch",
@@ -37806,19 +38593,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 48,
+  "confidence": 67,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.04,
-   "p": 0.9293,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.56,
-   "creator_robust": false,
+   "effect": 0.173,
+   "p": 0.4727,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.57,
+   "creator_robust": true,
    "counterexamples": [
-    "Adopt and Raise a Baby!",
     "[🌍W4] +1 Jutsu Evolution",
-    "My Little Pony Card Opening"
+    "Throw a Seed",
+    "Draw Your Cart!"
    ]
   }
  },
@@ -37927,6 +38714,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -38039,6 +38830,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "test": {
@@ -38050,8 +38845,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.252,
-   "p": 0.0,
+   "effect": 0.226,
+   "p": 0.0001,
    "n": 402,
    "days": 0,
    "consistency": 1.0,
@@ -38165,6 +38960,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 69
    }
   ],
   "action": "Publish under a group",
@@ -38176,18 +38975,18 @@
    "strata": "age"
   },
   "confidence": 69,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.259,
-   "p": 0.2277,
-   "n": 96,
-   "days": 26,
-   "consistency": 0.69,
+   "effect": 0.227,
+   "p": 0.2634,
+   "n": 95,
+   "days": 27,
+   "consistency": 0.7,
    "creator_robust": true,
    "counterexamples": [
-    "Adopt and Raise a Baby!",
+    "[🔥🥊] Tumble Dash",
     "[🌍W4] +1 Jutsu Evolution",
-    "My Little Pony Card Opening"
+    "Satisfying ASMR Slap Tower!"
    ]
   }
  },
@@ -38293,6 +39092,10 @@
    {
     "date": "2026-12-01",
     "conf": 60
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Build around creatures or monsters",
@@ -38303,19 +39106,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 60,
+  "confidence": 51,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.086,
-   "p": 0.7189,
-   "n": 96,
-   "days": 57,
+   "effect": 0.067,
+   "p": 0.9703,
+   "n": 95,
+   "days": 58,
    "consistency": 0.79,
-   "creator_robust": true,
+   "creator_robust": false,
    "counterexamples": [
-    "[🎯 SNIPE] Wake Up An Animal",
-    "RUN FROM THE DOGS!!",
-    "Throw Key to Escape Prison"
+    "Wake Up An Animal",
+    "Eat Jelly For Eggs",
+    "Ragdoll Reality🩸"
    ]
   }
  },
@@ -38421,6 +39224,10 @@
    {
     "date": "2026-12-01",
     "conf": 38
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 38
    }
   ],
   "action": "Give every thumbnail one clear style",
@@ -38435,7 +39242,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 67,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -38542,6 +39349,10 @@
    {
     "date": "2026-12-01",
     "conf": 41
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 41
    }
   ],
   "action": "Add teams or clans at launch",
@@ -38556,7 +39367,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -38663,6 +39474,10 @@
    {
     "date": "2026-12-01",
     "conf": 40
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 44
    }
   ],
   "action": "Mix co-op with light PvP",
@@ -38673,18 +39488,16 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 40,
-  "status": "Weakened",
+  "confidence": 44,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.079,
-   "p": 0.4605,
-   "n": 65,
-   "days": 39,
-   "consistency": 0.46,
+   "effect": -0.066,
+   "p": 0.7573,
+   "n": 77,
+   "days": 40,
+   "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": [
-    "The Great Build",
-    "Realistic Hair",
     "Draw Your Cart!"
    ]
   }
@@ -38790,6 +39603,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 20
+   },
+   {
+    "date": "2026-12-02",
     "conf": 20
    }
   ],
@@ -38978,6 +39795,10 @@
    {
     "date": "2026-12-01",
     "conf": 50
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 50
    }
   ],
   "action": "Keep launch dev products under 136 R$",
@@ -38992,16 +39813,16 @@
   "confidence": 50,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.051,
-   "p": 0.9865,
-   "n": 93,
-   "days": 57,
+   "effect": 0.037,
+   "p": 1.0,
+   "n": 91,
+   "days": 58,
    "consistency": 0.72,
    "creator_robust": false,
    "counterexamples": [
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
     "[UPD🎄] Lifeguard Sim🌊",
-    "untitled monkey game",
-    "Steal with Spider Arms🕷️"
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -39103,6 +39924,10 @@
    {
     "date": "2026-12-01",
     "conf": 59
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 59
    }
   ],
   "action": "Skip cash-tycoon loops for trending",
@@ -39117,7 +39942,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 84,
+   "n": 88,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -39220,6 +40045,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 52
    }
   ],
   "action": "Don't beg for likes at launch",
@@ -39230,17 +40059,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 65,
-  "status": "Strengthened",
+  "confidence": 52,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.191,
-   "p": 0.3524,
-   "n": 65,
-   "days": 54,
-   "consistency": 0.57,
+   "effect": -0.028,
+   "p": 0.9217,
+   "n": 77,
+   "days": 55,
+   "consistency": 0.56,
    "creator_robust": true,
    "counterexamples": [
-    "[🚇] Find The Anomaly"
+    "[W3💧] Fish For Sea Animals",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
+    "Block PVP"
    ]
   }
  },
@@ -39341,6 +40172,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 35
+   },
+   {
+    "date": "2026-12-02",
     "conf": 35
    }
   ],
@@ -39449,6 +40284,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "confidence": 25,
@@ -39551,6 +40390,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Build a story adventure for revenue",
@@ -39563,13 +40406,15 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.631,
+   "effect": 0.63,
    "p": 0.0,
-   "n": 444,
-   "days": 58,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
-   "counterexamples": []
+   "counterexamples": [
+    "a dusty trip [🛢️OIL]"
+   ]
   }
  },
  {
@@ -39666,6 +40511,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 58
    }
   ],
   "action": "Launch with a live event",
@@ -39680,7 +40529,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 96,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -39778,6 +40627,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 50
+   },
+   {
+    "date": "2026-12-02",
     "conf": 50
    }
   ],
@@ -39891,6 +40744,10 @@
    {
     "date": "2026-12-01",
     "conf": 42
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 34
    }
   ],
   "action": "Pitch it as a play-with-friends game",
@@ -39901,19 +40758,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 42,
-  "status": "Strengthened",
+  "confidence": 34,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.259,
-   "p": 0.4875,
-   "n": 65,
-   "days": 38,
-   "consistency": 0.55,
-   "creator_robust": false,
+   "effect": -0.258,
+   "p": 0.3316,
+   "n": 77,
+   "days": 39,
+   "consistency": 0.56,
+   "creator_robust": true,
    "counterexamples": [
-    "Climb Scary Santa Tower",
     "[UPD] Superpower Ragdoll Physics 🩸",
-    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
+    "[❄️] Basketball Duels"
    ]
   }
  },
@@ -40010,6 +40867,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 32
+   },
+   {
+    "date": "2026-12-02",
     "conf": 32
    }
   ],
@@ -40110,6 +40971,10 @@
    {
     "date": "2026-12-01",
     "conf": 72
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 73
    }
   ],
   "action": "Launch with a lean product list",
@@ -40121,18 +40986,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 72,
-  "status": "Strengthened",
+  "confidence": 73,
+  "status": "Unchanged",
   "evidence": {
-   "effect": -0.206,
-   "p": 0.0973,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.26,
+   "effect": -0.143,
+   "p": 0.1279,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.28,
    "creator_robust": true,
    "counterexamples": [
     "Clean The Ballpit!",
-    "[🏆UPD] Superhero Ragdoll",
     "[UPD] Slap Volleyball!"
    ]
   }
@@ -40227,6 +41091,10 @@
    {
     "date": "2026-12-01",
     "conf": 77
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Give players weapons to use",
@@ -40237,17 +41105,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 77,
-  "status": "Strengthened",
+  "confidence": 76,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.304,
-   "p": 0.0074,
-   "n": 84,
-   "days": 35,
-   "consistency": 0.8,
+   "effect": 0.389,
+   "p": 0.118,
+   "n": 88,
+   "days": 36,
+   "consistency": 0.81,
    "creator_robust": true,
    "counterexamples": [
-    "[UPDATE] Gummy Playground"
+    "Kalye [BETA]",
+    "Jupiter Incident: 2011"
    ]
   }
  },
@@ -40415,6 +41284,10 @@
    {
     "date": "2026-12-01",
     "conf": 33
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 33
    }
   ],
   "action": "Localize horror for an underserved region",
@@ -40513,6 +41386,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 33
+   },
+   {
+    "date": "2026-12-02",
     "conf": 33
    }
   ],
@@ -40613,6 +41490,10 @@
    {
     "date": "2026-12-01",
     "conf": 26
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 26
    }
   ],
   "action": "Design a two-role co-op mechanic",
@@ -40708,6 +41589,10 @@
    {
     "date": "2026-12-01",
     "conf": 57
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 57
    }
   ],
   "action": "Skip grow-a-garden clones for momentum",
@@ -40722,7 +41607,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -40893,6 +41778,10 @@
    {
     "date": "2026-12-01",
     "conf": 26
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 31
    }
   ],
   "test": {
@@ -40902,19 +41791,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 26,
-  "status": "Weakened",
+  "confidence": 31,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.053,
-   "p": 0.1224,
-   "n": 84,
+   "effect": 0.104,
+   "p": 0.3063,
+   "n": 88,
    "days": 53,
    "consistency": 0.42,
    "creator_robust": true,
    "counterexamples": [
     "One Block Horrors But Gun",
     "untitled monkey game",
-    "Crash Engine"
+    "Snipe For Animals"
    ]
   }
  },
@@ -41004,6 +41893,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 40
    }
   ],
   "action": "Skip leaderboards at launch",
@@ -41014,19 +41907,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 20,
-  "status": "Weakened",
+  "confidence": 40,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.266,
-   "p": 0.1529,
-   "n": 96,
-   "days": 52,
-   "consistency": 0.71,
+   "effect": 0.006,
+   "p": 0.7055,
+   "n": 95,
+   "days": 53,
+   "consistency": 0.7,
    "creator_robust": true,
    "counterexamples": [
-    "[🏆UPD] Superhero Ragdoll",
-    "[📝] Cheat During The Test",
-    "[NEW] Sell Fish to Survive Winter ❄️🐟"
+    "[📝] Cheat During The Test"
    ]
   }
  },
@@ -41116,6 +42007,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 70
    }
   ],
   "action": "Skip daily login rewards at launch",
@@ -41126,18 +42021,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 45,
-  "status": "Weakened",
+  "confidence": 70,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.129,
-   "p": 0.8113,
-   "n": 96,
-   "days": 38,
+   "effect": -0.116,
+   "p": 0.3804,
+   "n": 95,
+   "days": 39,
    "consistency": 0.74,
-   "creator_robust": false,
+   "creator_robust": true,
    "counterexamples": [
-    "Realistic Ragdoll Traps",
-    "[NEW] Sell Fish to Survive Winter ❄️🐟"
+    "Realistic Ragdoll Traps"
    ]
   }
  },
@@ -41226,6 +42120,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 58
+   },
+   {
+    "date": "2026-12-02",
     "conf": 58
    }
   ],
@@ -41331,6 +42229,10 @@
    {
     "date": "2026-12-01",
     "conf": 28
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 28
    }
   ],
   "action": "Pair a sports game with a long-term hook",
@@ -41422,6 +42324,10 @@
    {
     "date": "2026-12-01",
     "conf": 92
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 91
    }
   ],
   "action": "Use character art thumbnails for revenue",
@@ -41431,19 +42337,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 92,
-  "status": "Weakened",
+  "confidence": 91,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.081,
-   "p": 0.1492,
-   "n": 444,
-   "days": 58,
+   "effect": 0.075,
+   "p": 0.1721,
+   "n": 463,
+   "days": 59,
    "consistency": 0.97,
    "creator_robust": true,
    "counterexamples": [
     "untitled monkey game",
-    "Volley Bomb",
-    "Fling Things and People"
+    "Fling Things and People",
+    "Volley Bomb"
    ]
   }
  },
@@ -41529,6 +42435,10 @@
    {
     "date": "2026-12-01",
     "conf": 33
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 30
    }
   ],
   "action": "Skip big-number thumbnails for trending",
@@ -41539,17 +42449,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 33,
+  "confidence": 30,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.255,
-   "p": 0.3951,
-   "n": 82,
-   "days": 57,
-   "consistency": 0.53,
+   "effect": 0.107,
+   "p": 0.3153,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.52,
    "creator_robust": true,
    "counterexamples": [
-    "Snipe For Animals"
+    "Snipe For Animals",
+    "Steal with Spider Arms🕷️"
    ]
   }
  },
@@ -41635,6 +42546,10 @@
    {
     "date": "2026-12-01",
     "conf": 79
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Pick an original concept over a clone",
@@ -41645,13 +42560,13 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 79,
-  "status": "Strengthened",
+  "confidence": 76,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.16,
-   "p": 0.1181,
-   "n": 82,
-   "days": 57,
+   "effect": 0.206,
+   "p": 0.2533,
+   "n": 88,
+   "days": 58,
    "consistency": 0.88,
    "creator_robust": true,
    "counterexamples": []
@@ -41739,6 +42654,10 @@
    {
     "date": "2026-12-01",
     "conf": 45
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Skip quest systems at launch",
@@ -41749,18 +42668,16 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 45,
+  "confidence": 53,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.179,
-   "p": 0.5232,
-   "n": 96,
-   "days": 5,
-   "consistency": 0.2,
-   "creator_robust": true,
-   "counterexamples": [
-    "[🏆UPD] Superhero Ragdoll"
-   ]
+   "effect": -0.177,
+   "p": 0.6418,
+   "n": 95,
+   "days": 6,
+   "consistency": 0.33,
+   "creator_robust": false,
+   "counterexamples": []
   }
  },
  {
@@ -41844,6 +42761,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 20
+   },
+   {
+    "date": "2026-12-02",
     "conf": 20
    }
   ],
@@ -41932,6 +42853,10 @@
    {
     "date": "2026-12-01",
     "conf": 33
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 54
    }
   ],
   "action": "Leave emoji out of the title",
@@ -41942,14 +42867,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 33,
+  "confidence": 54,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.062,
-   "p": 0.4716,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.49,
+   "effect": -0.017,
+   "p": 0.8892,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.52,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -42032,6 +42957,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Skip speed passes at launch",
@@ -42042,17 +42971,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 69,
-  "status": "Weakened",
+  "confidence": 76,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.244,
-   "p": 0.136,
-   "n": 65,
-   "days": 52,
+   "effect": -0.318,
+   "p": 0.0292,
+   "n": 77,
+   "days": 53,
    "consistency": 0.58,
    "creator_robust": true,
    "counterexamples": [
-    "[🧊] Clean The Stadium"
+    "[🏀] Clean The Stadium"
    ]
   }
  },
@@ -42134,6 +43063,10 @@
    {
     "date": "2026-12-01",
     "conf": 26
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "action": "Skip leaderboards at launch",
@@ -42144,18 +43077,17 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 26,
-  "status": "Weakened",
+  "confidence": 51,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.37,
-   "p": 0.0312,
-   "n": 84,
-   "days": 31,
-   "consistency": 0.74,
-   "creator_robust": true,
+   "effect": -0.05,
+   "p": 0.9364,
+   "n": 88,
+   "days": 32,
+   "consistency": 0.75,
+   "creator_robust": false,
    "counterexamples": [
     "[💈] Barber Empire",
-    "[🏆UPD] Superhero Ragdoll",
     "[🚇] Find The Anomaly"
    ]
   }
@@ -42238,6 +43170,10 @@
    {
     "date": "2026-12-01",
     "conf": 24
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 35
    }
   ],
   "action": "Skip join-the-group asks at launch",
@@ -42248,19 +43184,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 24,
-  "status": "Weakened",
+  "confidence": 35,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.117,
-   "p": 0.1917,
-   "n": 96,
-   "days": 57,
+   "effect": 0.105,
+   "p": 0.5151,
+   "n": 95,
+   "days": 58,
    "consistency": 0.47,
    "creator_robust": true,
    "counterexamples": [
-    "untitled monkey game",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
     "Throw An Egg Into Space",
-    "[BASE SKINS] [GTA 6] Run for PS5 GAMES"
+    "untitled monkey game"
    ]
   }
  },
@@ -42341,6 +43277,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 17
+   },
+   {
+    "date": "2026-12-02",
     "conf": 17
    }
   ],
@@ -42425,6 +43365,10 @@
    {
     "date": "2026-12-01",
     "conf": 73
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 73
    }
   ],
   "action": "Skip steal mechanics for breakout",
@@ -42439,7 +43383,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 96,
+   "n": 95,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -42518,6 +43462,10 @@
    {
     "date": "2026-12-01",
     "conf": 54
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 26
    }
   ],
   "action": "Invest in depth and polish",
@@ -42528,15 +43476,15 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 54,
-  "status": "Strengthened",
+  "confidence": 26,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.078,
-   "p": 0.7918,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.86,
-   "creator_robust": false,
+   "effect": -0.125,
+   "p": 0.3483,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.84,
+   "creator_robust": true,
    "counterexamples": []
   }
  },
@@ -42614,6 +43562,10 @@
    {
     "date": "2026-12-01",
     "conf": 41
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 44
    }
   ],
   "action": "Skip pet/egg loops for trending",
@@ -42624,13 +43576,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 41,
-  "status": "Unchanged",
+  "confidence": 44,
+  "status": "Strengthened",
   "evidence": {
-   "effect": null,
-   "n": 84,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": 0.156,
+   "p": 0.7128,
+   "n": 88,
+   "days": 51,
+   "consistency": 0.47,
+   "creator_robust": false,
+   "counterexamples": [
+    "Clean The Ballpit!",
+    "Steal with Spider Arms🕷️"
+   ]
   }
  },
  {
@@ -42707,6 +43665,10 @@
    {
     "date": "2026-12-01",
     "conf": 38
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Try a physics sandbox for trending",
@@ -42717,19 +43679,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 38,
-  "status": "Weakened",
+  "confidence": 53,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.379,
-   "p": 0.4239,
-   "n": 84,
-   "days": 38,
+   "effect": 0.02,
+   "p": 0.8905,
+   "n": 88,
+   "days": 39,
    "consistency": 0.82,
-   "creator_robust": false,
+   "creator_robust": true,
    "counterexamples": [
-    "Realistic Hair",
-    "[UPD] Defeat Ragdolls for Powers!",
-    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+    "[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
+    "[UPD3] SCP Ragdoll"
    ]
   }
  },
@@ -42806,6 +43768,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 40
+   },
+   {
+    "date": "2026-12-02",
     "conf": 40
    }
   ],
@@ -42962,6 +43928,10 @@
    {
     "date": "2026-12-01",
     "conf": 54
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 48
    }
   ],
   "test": {
@@ -42971,19 +43941,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 54,
-  "status": "Unchanged",
+  "confidence": 48,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.215,
-   "p": 0.8281,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.84,
+   "effect": -0.057,
+   "p": 0.9396,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.83,
    "creator_robust": false,
    "counterexamples": [
-    "[W3] +1 Melt Ice for Dinos!",
-    "[W3💧] Fish For Sea Animals",
-    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]"
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "Mechs vs Kaiju's Ragdoll | [MAJOR UPDATE]",
+    "[WENDIGO] Scary Baboon Expanded"
    ]
   }
  },
@@ -43057,6 +44027,10 @@
    {
     "date": "2026-12-01",
     "conf": 66
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 66
    }
   ],
   "action": "Build around drivable vehicles",
@@ -43067,12 +44041,12 @@
    "direction": "+"
   },
   "confidence": 66,
-  "status": "Strengthened",
+  "status": "Unchanged",
   "evidence": {
    "effect": 0.027,
-   "p": 0.675,
-   "n": 479,
-   "days": 58,
+   "p": 0.6802,
+   "n": 478,
+   "days": 59,
    "consistency": 0.98,
    "creator_robust": true,
    "counterexamples": [
@@ -43151,6 +44125,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 44
+   },
+   {
+    "date": "2026-12-02",
     "conf": 44
    }
   ],
@@ -43231,6 +44209,10 @@
    {
     "date": "2026-12-01",
     "conf": 32
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 32
    }
   ],
   "action": "Try a school role-reversal theme",
@@ -43306,6 +44288,10 @@
    {
     "date": "2026-12-01",
     "conf": 44
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 53
    }
   ],
   "action": "Launch with co-op play",
@@ -43316,19 +44302,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 44,
+  "confidence": 53,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.082,
-   "p": 0.747,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.55,
-   "creator_robust": true,
+   "effect": 0.022,
+   "p": 0.8368,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.54,
+   "creator_robust": false,
    "counterexamples": [
-    "Climb Scary Santa Tower",
+    "Peppa's House (Anomaly)",
     "[UPD] Superpower Ragdoll Physics 🩸",
-    "Peppa's House (Anomaly)"
+    "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP"
    ]
   }
  },
@@ -43398,6 +44384,10 @@
    {
     "date": "2026-12-01",
     "conf": 56
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 51
    }
   ],
   "test": {
@@ -43407,19 +44397,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 56,
-  "status": "Strengthened",
+  "confidence": 51,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.197,
-   "p": 0.6814,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.62,
+   "effect": -0.1,
+   "p": 0.9435,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.63,
    "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
-    "[🏆UPD] Superhero Ragdoll",
-    "[👹W2] Throw a Friend for Monsters"
+    "[W3💧] Fish For Sea Animals",
+    "Throw An Egg Into Space"
    ]
   }
  },
@@ -43489,6 +44479,10 @@
    {
     "date": "2026-12-01",
     "conf": 82
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Pick the Survival genre for trending",
@@ -43499,17 +44493,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 82,
-  "status": "Strengthened",
+  "confidence": 76,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.44,
-   "p": 0.0317,
-   "n": 84,
-   "days": 52,
-   "consistency": 0.88,
+   "effect": 0.369,
+   "p": 0.2642,
+   "n": 88,
+   "days": 53,
+   "consistency": 0.89,
    "creator_robust": true,
    "counterexamples": [
-    "Paranoid Monkeys"
+    "Peppa's House (Anomaly)",
+    "[WENDIGO] Scary Baboon Expanded",
+    "Jupiter Incident: 2011"
    ]
   }
  },
@@ -43579,6 +44575,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 48
    }
   ],
   "test": {
@@ -43588,15 +44588,15 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 35,
-  "status": "Weakened",
+  "confidence": 48,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.168,
-   "p": 0.4267,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.37,
-   "creator_robust": true,
+   "effect": 0.12,
+   "p": 0.8871,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.36,
+   "creator_robust": false,
    "counterexamples": []
   }
  },
@@ -43665,6 +44665,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -43741,6 +44745,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "action": "Recreate a real city for driving roleplay",
@@ -43812,6 +44820,10 @@
    {
     "date": "2026-12-01",
     "conf": 59
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 62
    }
   ],
   "action": "Skip currency packs at launch",
@@ -43822,19 +44834,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 59,
+  "confidence": 62,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.006,
-   "p": 0.622,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.44,
+   "effect": -0.025,
+   "p": 0.4789,
+   "n": 94,
+   "days": 58,
+   "consistency": 0.43,
    "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
     "One Block Horrors But Gun",
-    "untitled monkey game"
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES"
    ]
   }
  },
@@ -43900,6 +44912,10 @@
    {
     "date": "2026-12-01",
     "conf": 78
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 78
    }
   ],
   "action": "Give players weapons to use",
@@ -43913,16 +44929,16 @@
   "confidence": 78,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.196,
-   "p": 0.1758,
-   "n": 96,
-   "days": 38,
+   "effect": 0.241,
+   "p": 0.1904,
+   "n": 95,
+   "days": 39,
    "consistency": 0.87,
    "creator_robust": true,
    "counterexamples": [
-    "💣 Ragdoll Destruction Playground",
-    "2 Player Army Tycoon",
-    "[💀EXTINCTION] Operation Z-Day"
+    "Throw a Seed",
+    "Draw Your Cart!",
+    "Ragdoll Reality🩸"
    ]
   }
  },
@@ -43988,6 +45004,10 @@
    {
     "date": "2026-12-01",
     "conf": 84
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 81
    }
   ],
   "action": "Pick the Survival genre for breakout",
@@ -43998,16 +45018,18 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 84,
-  "status": "Unchanged",
+  "confidence": 81,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.286,
-   "p": 0.1246,
-   "n": 96,
-   "days": 52,
+   "effect": 0.27,
+   "p": 0.1887,
+   "n": 95,
+   "days": 53,
    "consistency": 0.92,
    "creator_robust": true,
-   "counterexamples": []
+   "counterexamples": [
+    "Survive an Abandoned Mall! 🏪"
+   ]
   }
  },
  {
@@ -44072,6 +45094,10 @@
    {
     "date": "2026-12-01",
     "conf": 19
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 56
    }
   ],
   "action": "Go light on emoji in the description",
@@ -44082,14 +45108,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 19,
-  "status": "Unchanged",
+  "confidence": 56,
+  "status": "Strengthened",
   "evidence": {
-   "effect": 0.212,
-   "p": 0.0327,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.49,
+   "effect": -0.031,
+   "p": 0.826,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.5,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -44156,6 +45182,10 @@
    {
     "date": "2026-12-01",
     "conf": 62
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 49
    }
   ],
   "action": "Use servers of 7+ players",
@@ -44167,19 +45197,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 62,
-  "status": "Strengthened",
+  "confidence": 49,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.056,
-   "p": 0.4334,
-   "n": 65,
-   "days": 49,
-   "consistency": 0.53,
-   "creator_robust": true,
+   "effect": -0.018,
+   "p": 0.974,
+   "n": 77,
+   "days": 50,
+   "consistency": 0.54,
+   "creator_robust": false,
    "counterexamples": [
-    "The Great Build",
-    "Climb Scary Santa Tower",
-    "Peppa's House (Anomaly)"
+    "Peppa's House (Anomaly)",
+    "[UPD] Candy Elimination 🍬",
+    "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP"
    ]
   }
  },
@@ -44245,6 +45275,10 @@
    {
     "date": "2026-12-01",
     "conf": 51
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "action": "Skip the Simulation genre for momentum",
@@ -44255,19 +45289,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 51,
-  "status": "Weakened",
+  "confidence": 55,
+  "status": "Strengthened",
   "evidence": {
-   "effect": -0.053,
-   "p": 0.9162,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.62,
+   "effect": -0.033,
+   "p": 0.7395,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.63,
    "creator_robust": false,
    "counterexamples": [
     "Snipe For Animals",
-    "[🧊] Clean The Stadium",
-    "FIGHT 999999 NOOBS"
+    "[W3💧] Fish For Sea Animals",
+    "[BASE SKINS] [GTA 6] Run for PS5 GAMES"
    ]
   }
  },
@@ -44332,6 +45366,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 23
+   },
+   {
+    "date": "2026-12-02",
     "conf": 23
    }
   ],
@@ -44399,6 +45437,10 @@
    {
     "date": "2026-12-01",
     "conf": 71
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 77
    }
   ],
   "action": "Skip collection indexes at launch",
@@ -44409,19 +45451,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 71,
+  "confidence": 77,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.181,
-   "p": 0.3779,
-   "n": 96,
-   "days": 57,
+   "effect": -0.356,
+   "p": 0.1767,
+   "n": 95,
+   "days": 58,
    "consistency": 0.6,
    "creator_robust": true,
    "counterexamples": [
-    "Steal with Spider Arms🕷️",
     "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "Steal with Spider Arms🕷️",
+    "[W3💧] Fish For Sea Animals"
    ]
   }
  },
@@ -44483,6 +45525,10 @@
    {
     "date": "2026-12-01",
     "conf": 36
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 47
    }
   ],
   "action": "Pick the Action genre for breakout",
@@ -44493,18 +45539,17 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 36,
+  "confidence": 47,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.189,
-   "p": 0.3087,
-   "n": 96,
-   "days": 23,
-   "consistency": 0.48,
+   "effect": -0.038,
+   "p": 0.8462,
+   "n": 95,
+   "days": 24,
+   "consistency": 0.46,
    "creator_robust": true,
    "counterexamples": [
-    "[💀EXTINCTION] Operation Z-Day",
-    "RUN FROM THE DOGS!!"
+    "Realistic Ragdoll MMA 🥊"
    ]
   }
  },
@@ -44566,6 +45611,10 @@
    {
     "date": "2026-12-01",
     "conf": 42
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 30
    }
   ],
   "action": "Cap launch servers at 20 players",
@@ -44577,19 +45626,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 42,
+  "confidence": 30,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.008,
-   "p": 0.7624,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.68,
+   "effect": 0.11,
+   "p": 0.4201,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.67,
    "creator_robust": true,
    "counterexamples": [
     "[UPD] Candy Elimination 🍬",
-    "Crash Engine",
-    "[📝] Cheat During The Test"
+    "[📝] Cheat During The Test",
+    "Crash Engine"
    ]
   }
  },
@@ -44651,6 +45700,10 @@
    {
     "date": "2026-12-01",
     "conf": 70
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 59
    }
   ],
   "action": "Launch with two passes or fewer",
@@ -44662,14 +45715,14 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 70,
-  "status": "Strengthened",
+  "confidence": 59,
+  "status": "Weakened",
   "evidence": {
-   "effect": -0.136,
-   "p": 0.3412,
-   "n": 84,
-   "days": 57,
-   "consistency": 0.68,
+   "effect": -0.078,
+   "p": 0.7251,
+   "n": 88,
+   "days": 58,
+   "consistency": 0.69,
    "creator_robust": true,
    "counterexamples": [
     "One Block Horrors But Gun",
@@ -44736,6 +45789,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 67
    }
   ],
   "test": {
@@ -44749,7 +45806,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -44811,6 +45868,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 40
+   },
+   {
+    "date": "2026-12-02",
     "conf": 40
    }
   ],
@@ -44879,6 +45940,10 @@
    {
     "date": "2026-12-01",
     "conf": 40
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 40
    }
   ],
   "action": "Try a streamer theme",
@@ -44946,6 +46011,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 35
    }
   ],
   "confidence": 35,
@@ -45012,6 +46081,10 @@
    {
     "date": "2026-12-01",
     "conf": 36
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 36
    }
   ],
   "confidence": 36,
@@ -45066,11 +46139,15 @@
    {
     "date": "2026-12-01",
     "conf": 32
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 32
    }
   ],
   "action": "Tie luck to throw distance",
   "confidence": 32,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
    "rationale": "Snipe For Animals (Top Trending +89, Up-and-Coming #1), Wake Up An Animal, Throw An Egg Into Space (UC +76) and Throw a Friend for Monsters (Top Earning #175) copy the throw/aim-for-luck template with a new verb"
   }
@@ -45120,6 +46197,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 36
+   },
+   {
+    "date": "2026-12-02",
     "conf": 36
    }
   ],
@@ -45176,6 +46257,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "action": "Add a collection layer to a physics sandbox",
@@ -45231,6 +46316,10 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "action": "Tie a Thanksgiving event to an update",
@@ -45282,6 +46371,10 @@
    {
     "date": "2026-12-01",
     "conf": 66
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 56
    }
   ],
   "action": "Skip code lists in the description",
@@ -45291,13 +46384,20 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 66,
-  "status": "Unchanged",
+  "confidence": 56,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.072,
+   "p": 0.716,
+   "n": 77,
+   "days": 26,
+   "consistency": 0.65,
+   "creator_robust": true,
+   "counterexamples": [
+    "Throw An Egg Into Space",
+    "[🏀] Clean The Stadium",
+    "[👹W2] Throw a Friend for Monsters"
+   ]
   }
  },
  {
@@ -45342,6 +46442,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "action": "Add story-driven progression",
@@ -45354,13 +46458,15 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.631,
+   "effect": 0.63,
    "p": 0.0,
-   "n": 444,
-   "days": 58,
+   "n": 463,
+   "days": 59,
    "consistency": 1.0,
    "creator_robust": true,
-   "counterexamples": []
+   "counterexamples": [
+    "a dusty trip [🛢️OIL]"
+   ]
   }
  },
  {
@@ -45405,6 +46511,10 @@
    {
     "date": "2026-12-01",
     "conf": 95
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 95
    }
   ],
   "test": {
@@ -45416,10 +46526,10 @@
   "confidence": 95,
   "status": "Unchanged",
   "evidence": {
-   "effect": -0.524,
+   "effect": -0.511,
    "p": 0.0002,
-   "n": 444,
-   "days": 54,
+   "n": 463,
+   "days": 55,
    "consistency": 1.0,
    "creator_robust": true,
    "counterexamples": []
@@ -45467,6 +46577,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 65
    }
   ],
   "action": "Build a verified studio brand",
@@ -45479,8 +46593,8 @@
   "confidence": 65,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.252,
-   "p": 0.0,
+   "effect": 0.226,
+   "p": 0.0001,
    "n": 402,
    "days": 0,
    "consistency": 1.0,
@@ -45534,6 +46648,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "action": "Ship a new themed map every few days",
@@ -45585,6 +46703,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -45635,6 +46757,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -45681,6 +46807,10 @@
    {
     "date": "2026-12-01",
     "conf": 69
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 34
    }
   ],
   "action": "Add one unfamiliar twist to a known loop",
@@ -45691,14 +46821,14 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 69,
+  "confidence": 34,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.114,
-   "p": 0.3031,
-   "n": 67,
-   "days": 57,
-   "consistency": 0.89,
+   "effect": -0.045,
+   "p": 0.5853,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.88,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -45741,6 +46871,10 @@
    {
     "date": "2026-12-01",
     "conf": 37
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "action": "Keep update tags out of the title",
@@ -45751,18 +46885,18 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 37,
+  "confidence": 61,
   "status": "Strengthened",
   "evidence": {
-   "effect": 0.048,
-   "p": 0.5943,
-   "n": 96,
-   "days": 52,
-   "consistency": 0.48,
-   "creator_robust": true,
+   "effect": -0.008,
+   "p": 0.5471,
+   "n": 95,
+   "days": 53,
+   "consistency": 0.47,
+   "creator_robust": false,
    "counterexamples": [
     "[UPD🎄] Lifeguard Sim🌊",
-    "[🏆UPD] Superhero Ragdoll",
+    "[W3💧] Fish For Sea Animals",
     "[UPD] Candy Elimination 🍬"
    ]
   }
@@ -45804,6 +46938,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -45852,6 +46990,10 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "confidence": 22,
@@ -45894,6 +47036,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 44
    }
   ],
   "action": "Try a party-minigame format",
@@ -45903,13 +47049,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 48,
-  "status": "Unchanged",
+  "confidence": 44,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.147,
+   "p": 0.4755,
+   "n": 77,
+   "days": 9,
+   "consistency": 0.67,
+   "creator_robust": true,
+   "counterexamples": [
+    "[UPD] Candy Elimination 🍬",
+    "Draw Your Cart!"
+   ]
   }
  },
  {
@@ -45946,6 +47098,10 @@
    {
     "date": "2026-12-01",
     "conf": 65
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 68
    }
   ],
   "test": {
@@ -45954,18 +47110,19 @@
    "type": "binary",
    "direction": "-"
   },
-  "confidence": 65,
+  "confidence": 68,
   "status": "Strengthened",
   "evidence": {
-   "effect": -0.209,
-   "p": 0.1869,
-   "n": 65,
-   "days": 36,
-   "consistency": 0.53,
+   "effect": -0.182,
+   "p": 0.2084,
+   "n": 77,
+   "days": 37,
+   "consistency": 0.54,
    "creator_robust": true,
    "counterexamples": [
-    "🔍CSAT Proctor: Find AI devices",
-    "RO-CAM [MOBILE & CONSOLE FIXES]"
+    "Realistic Ragdoll Traps",
+    "Block PVP",
+    "[Update]🔍CSAT Proctor: Finding AI Devices"
    ]
   }
  },
@@ -46003,6 +47160,10 @@
    {
     "date": "2026-12-01",
     "conf": 62
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 62
    }
   ],
   "test": {
@@ -46014,9 +47175,9 @@
   "confidence": 62,
   "status": "Unchanged",
   "evidence": {
-   "effect": 0.356,
-   "p": 0.0005,
-   "n": 96,
+   "effect": 0.349,
+   "p": 0.0006,
+   "n": 97,
    "days": 0,
    "consistency": 1.0,
    "creator_robust": true,
@@ -46056,6 +47217,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 22
+   },
+   {
+    "date": "2026-12-02",
     "conf": 22
    }
   ],
@@ -46100,6 +47265,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -46138,6 +47307,10 @@
    {
     "date": "2026-12-01",
     "conf": 48
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 44
    }
   ],
   "action": "Launch with a short party-round loop",
@@ -46147,13 +47320,19 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 48,
-  "status": "Unchanged",
+  "confidence": 44,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.147,
+   "p": 0.4755,
+   "n": 77,
+   "days": 9,
+   "consistency": 0.67,
+   "creator_robust": true,
+   "counterexamples": [
+    "[UPD] Candy Elimination 🍬",
+    "Draw Your Cart!"
+   ]
   }
  },
  {
@@ -46185,6 +47364,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 25
+   },
+   {
+    "date": "2026-12-02",
     "conf": 25
    }
   ],
@@ -46225,6 +47408,10 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "action": "Pair arm-based movement with a monster chase",
@@ -46264,6 +47451,10 @@
    {
     "date": "2026-12-01",
     "conf": 20
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 20
    }
   ],
   "confidence": 20,
@@ -46298,6 +47489,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 32
    }
   ],
   "action": "Prompt favorites early in the session",
@@ -46308,13 +47503,13 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 35,
+  "confidence": 32,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.013,
-   "p": 0.3276,
-   "n": 84,
-   "days": 57,
+   "effect": -0.107,
+   "p": 0.2585,
+   "n": 88,
+   "days": 58,
    "consistency": 0.14,
    "creator_robust": true,
    "counterexamples": []
@@ -46346,6 +47541,10 @@
    {
     "date": "2026-12-01",
     "conf": 79
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Add one new twist to a proven template",
@@ -46356,13 +47555,13 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 79,
-  "status": "Strengthened",
+  "confidence": 76,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.16,
-   "p": 0.1181,
-   "n": 82,
-   "days": 57,
+   "effect": 0.206,
+   "p": 0.2533,
+   "n": 88,
+   "days": 58,
    "consistency": 0.88,
    "creator_robust": true,
    "counterexamples": []
@@ -46393,6 +47592,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 30
+   },
+   {
+    "date": "2026-12-02",
     "conf": 30
    }
   ],
@@ -46429,6 +47632,10 @@
    {
     "date": "2026-12-01",
     "conf": 35
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 35
    }
   ],
   "action": "Apply realistic physics to a new object",
@@ -46463,6 +47670,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 30
+   },
+   {
+    "date": "2026-12-02",
     "conf": 30
    }
   ],
@@ -46499,6 +47710,10 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "confidence": 22,
@@ -46529,6 +47744,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 58
    }
   ],
   "action": "Sell server-wide boosts from launch",
@@ -46540,18 +47759,17 @@
    "strata": "age"
   },
   "confidence": 58,
-  "status": "Weakened",
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.125,
-   "p": 0.6458,
-   "n": 65,
-   "days": 56,
+   "effect": 0.15,
+   "p": 0.5891,
+   "n": 77,
+   "days": 57,
    "consistency": 0.54,
-   "creator_robust": true,
+   "creator_robust": false,
    "counterexamples": [
     "Peppa's House (Anomaly)",
-    "[UPD] Defeat Ragdolls for Powers!",
-    "[🎯 SNIPE] Wake Up An Animal"
+    "[UPD] Candy Elimination 🍬"
    ]
   }
  },
@@ -46576,6 +47794,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 30
+   },
+   {
+    "date": "2026-12-02",
     "conf": 30
    }
   ],
@@ -46608,6 +47830,10 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "confidence": 25,
@@ -46637,6 +47863,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 20
+   },
+   {
+    "date": "2026-12-02",
     "conf": 20
    }
   ],
@@ -46668,6 +47898,10 @@
    {
     "date": "2026-12-01",
     "conf": 30
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 30
    }
   ],
   "confidence": 30,
@@ -46690,6 +47924,10 @@
    {
     "date": "2026-12-01",
     "conf": 58
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 46
    }
   ],
   "action": "Build a job simulation with rescue-style calls",
@@ -46700,13 +47938,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 58,
-  "status": "Unchanged",
+  "confidence": 46,
+  "status": "Weakened",
   "evidence": {
-   "effect": null,
-   "n": 65,
-   "days": 0,
-   "note": "not enough comparable games yet"
+   "effect": -0.15,
+   "p": 0.4883,
+   "n": 77,
+   "days": 3,
+   "consistency": 0.33,
+   "creator_robust": true,
+   "counterexamples": [
+    "Crocodile Playground [BEHEMOTH 🐊]",
+    "🏛️ President Simulator 🌍"
+   ]
   }
  },
  {
@@ -46723,6 +47967,10 @@
    {
     "date": "2026-12-01",
     "conf": 59
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 59
    }
   ],
   "test": {
@@ -46736,7 +47984,7 @@
   "status": "Unchanged",
   "evidence": {
    "effect": null,
-   "n": 65,
+   "n": 77,
    "days": 0,
    "note": "not enough comparable games yet"
   }
@@ -46755,6 +48003,10 @@
    {
     "date": "2026-12-01",
     "conf": 73
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 55
    }
   ],
   "action": "Lead with a survive-the-round hook",
@@ -46765,18 +48017,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 73,
+  "confidence": 55,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.001,
-   "p": 0.371,
-   "n": 96,
-   "days": 57,
-   "consistency": 0.77,
-   "creator_robust": true,
+   "effect": 0.01,
+   "p": 0.8007,
+   "n": 95,
+   "days": 58,
+   "consistency": 0.76,
+   "creator_robust": false,
    "counterexamples": [
-    "[UPD3] SCP Ragdoll",
-    "[💀EXTINCTION] Operation Z-Day"
+    "[🔧TUNING] Night Wheels",
+    "Survive an Abandoned Mall! 🏪",
+    "[UPD3] SCP Ragdoll"
    ]
   }
  },
@@ -46794,6 +48047,10 @@
    {
     "date": "2026-12-01",
     "conf": 70
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 61
    }
   ],
   "test": {
@@ -46803,19 +48060,19 @@
    "direction": "-",
    "strata": "age"
   },
-  "confidence": 70,
+  "confidence": 61,
   "status": "Weakened",
   "evidence": {
-   "effect": -0.079,
-   "p": 0.3878,
-   "n": 96,
-   "days": 57,
+   "effect": -0.075,
+   "p": 0.6552,
+   "n": 95,
+   "days": 58,
    "consistency": 0.53,
    "creator_robust": true,
    "counterexamples": [
     "[🔨] Block Building Sandbox [PLOTS]",
     "Block PVP",
-    "[⚔️UPD] +1 Iron Man Evolution"
+    "Build Your Pixel World!🔨"
    ]
   }
  },
@@ -46833,6 +48090,10 @@
    {
     "date": "2026-12-01",
     "conf": 67
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 57
    }
   ],
   "action": "Add player-versus-player pressure early",
@@ -46843,16 +48104,19 @@
    "direction": "+",
    "strata": "age"
   },
-  "confidence": 67,
+  "confidence": 57,
   "status": "Weakened",
   "evidence": {
-   "effect": 0.274,
-   "p": 0.252,
-   "n": 65,
-   "days": 56,
-   "consistency": 0.59,
-   "creator_robust": true,
-   "counterexamples": []
+   "effect": 0.147,
+   "p": 0.6712,
+   "n": 77,
+   "days": 57,
+   "consistency": 0.6,
+   "creator_robust": false,
+   "counterexamples": [
+    "[UPD] Candy Elimination 🍬",
+    "[❄️] Basketball Duels"
+   ]
   }
  },
  {
@@ -46868,6 +48132,10 @@
    },
    {
     "date": "2026-12-01",
+    "conf": 30
+   },
+   {
+    "date": "2026-12-02",
     "conf": 30
    }
   ],
@@ -46892,11 +48160,15 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "action": "Skin a +1 template with a famous character",
   "confidence": 22,
-  "status": "Unchanged",
+  "status": "Retired",
   "evidence": {
    "rationale": "+1 Hedgehog Evolve (Top Trending #57, fell 24 on Up-and-Coming), +1 Jutsu Evolution (#85) and +1 Iron Man Evolution (new on Up-and-Coming #51, 96% likes) all use the same loop with IP art; none is on Top Earning today and H-te-004 already ties +1 titles to weak earning. Confirm if none reaches Top Earning within a month and Iron Man's 96% like ratio keeps it on Up-and-Coming."
   }
@@ -46915,11 +48187,15 @@
    {
     "date": "2026-12-01",
     "conf": 18
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 18
    }
   ],
   "action": "Add an AI character that reacts to players",
   "confidence": 18,
-  "status": "Unchanged",
+  "status": "Retired",
   "evidence": {
    "rationale": "Slay or Nay AI Fashion Judges (39 days) is still on Top Trending #42 and Raise a Baby TALKS BACK (29 days) is Top Earning #104 with a 78% like ratio. Two games only; confirm if more AI-NPC games appear and persist, refute if both fall off within three weeks."
   }
@@ -46938,11 +48214,15 @@
    {
     "date": "2026-12-01",
     "conf": 18
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 18
    }
   ],
   "action": "Build for one local setting and language",
   "confidence": 18,
-  "status": "Unchanged",
+  "status": "Retired",
   "evidence": {
    "rationale": "Native Southerner (Thai, 98% likes) entered Up-and-Coming #60 and CSAT Proctor (Korean exam theme, 12 days) reached Top Trending #88; both have low like-vote counts, so the evidence is thin. Confirm if either holds a chart place for two weeks."
   }
@@ -46961,11 +48241,15 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "action": "Ship Christmas as an update to a live hit",
   "confidence": 25,
-  "status": "Unchanged",
+  "status": "Retired",
   "evidence": {
    "rationale": "Lifeguard Sim (18 days, Santa update) is third on Top Trending and Up-and-Coming; Climb Scary Santa Tower (15 days, new launch) is in the bottom half. Confirm with other seasonal updates in December."
   }
@@ -46980,6 +48264,10 @@
    {
     "date": "2026-12-01",
     "conf": 77
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 76
    }
   ],
   "action": "Give players weapons to use",
@@ -46989,17 +48277,18 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 77,
-  "status": "New",
+  "confidence": 76,
+  "status": "Unchanged",
   "evidence": {
-   "effect": 0.406,
-   "p": 0.0074,
-   "n": 84,
-   "days": 35,
-   "consistency": 0.8,
+   "effect": 0.231,
+   "p": 0.118,
+   "n": 88,
+   "days": 36,
+   "consistency": 0.81,
    "creator_robust": true,
    "counterexamples": [
-    "[UPDATE] Gummy Playground"
+    "Kalye [BETA]",
+    "Jupiter Incident: 2011"
    ]
   }
  },
@@ -47013,6 +48302,10 @@
    {
     "date": "2026-12-01",
     "conf": 66
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 63
    }
   ],
   "action": "Add a leaderboard at launch",
@@ -47022,14 +48315,14 @@
    "type": "binary",
    "direction": "+"
   },
-  "confidence": 66,
-  "status": "New",
+  "confidence": 63,
+  "status": "Weakened",
   "evidence": {
-   "effect": 0.482,
-   "p": 0.021,
-   "n": 65,
-   "days": 27,
-   "consistency": 0.63,
+   "effect": 0.169,
+   "p": 0.3705,
+   "n": 77,
+   "days": 28,
+   "consistency": 0.61,
    "creator_robust": true,
    "counterexamples": []
   }
@@ -47044,11 +48337,15 @@
    {
     "date": "2026-12-01",
     "conf": 28
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 28
    }
   ],
   "action": "Pair a novel movement style with a chase",
   "confidence": 28,
-  "status": "New",
+  "status": "Unchanged",
   "evidence": {
    "rationale": "Two 14-day-old monkey-arms horror games (untitled monkey game, Paranoid Monkeys) are on the breakout charts at once; confirm if more arm-locomotion games enter and the lead title keeps a Most Popular slot beyond week 4, refute if it drops out like earlier meme waves."
   }
@@ -47063,10 +48360,14 @@
    {
     "date": "2026-12-01",
     "conf": 25
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 25
    }
   ],
   "confidence": 25,
-  "status": "New",
+  "status": "Unchanged",
   "evidence": {
    "rationale": "H-x-040 (soft-body showcases reach Up-and-Coming) was retired; today's data suggests the winners convert on Top Earning through cash, object-limit and pack passes. Confirm if both stay on Top Earning for 3 more weeks; refute if they fall off with the ragdoll wave."
   }
@@ -47081,13 +48382,258 @@
    {
     "date": "2026-12-01",
     "conf": 22
+   },
+   {
+    "date": "2026-12-02",
+    "conf": 22
    }
   ],
   "action": "Build a job sim around one rescue or check verb",
   "confidence": 22,
-  "status": "New",
+  "status": "Unchanged",
   "evidence": {
    "rationale": "Three job-style simulations with an interactive core verb are climbing together; confirm if their Most Popular slots hold into week 6, refute if they fade as the Anomaly job sims did."
+  }
+ },
+ {
+  "id": "H-te-053",
+  "chart": "te",
+  "statement": "Combat and PvP loops earn a higher position for their CCU than average",
+  "kind": "tested",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 95
+   }
+  ],
+  "action": "Build around PvP combat",
+  "test": {
+   "feature": "loop=combat_pvp",
+   "metric": "te_eff",
+   "type": "binary",
+   "direction": "+"
+  },
+  "confidence": 95,
+  "status": "New",
+  "evidence": {
+   "effect": 0.268,
+   "p": 0.0001,
+   "n": 463,
+   "days": 59,
+   "consistency": 1.0,
+   "creator_robust": true,
+   "counterexamples": [
+    "Silent Killer Simulator",
+    "Illegal Bikes",
+    "[UPDATE] fight in a town"
+   ]
+  }
+ },
+ {
+  "id": "H-te-054",
+  "chart": "te",
+  "statement": "Story-driven adventure loops earn a higher position for their CCU than other loops",
+  "kind": "tested",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 95
+   }
+  ],
+  "action": "Build a story-driven adventure",
+  "test": {
+   "feature": "loop=story_adventure",
+   "metric": "te_eff",
+   "type": "binary",
+   "direction": "+"
+  },
+  "confidence": 95,
+  "status": "New",
+  "evidence": {
+   "effect": 0.63,
+   "p": 0.0,
+   "n": 463,
+   "days": 59,
+   "consistency": 1.0,
+   "creator_robust": true,
+   "counterexamples": [
+    "a dusty trip [🛢️OIL]"
+   ]
+  }
+ },
+ {
+  "id": "H-te-055",
+  "chart": "te",
+  "statement": "Physics-sandbox loops (ragdoll playgrounds, crash simulators) earn a lower position for their CCU",
+  "kind": "tested",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 95
+   }
+  ],
+  "action": "Don't rely on ragdoll sandboxes for revenue",
+  "test": {
+   "feature": "loop=sandbox_physics",
+   "metric": "te_eff",
+   "type": "binary",
+   "direction": "-"
+  },
+  "confidence": 95,
+  "status": "New",
+  "evidence": {
+   "effect": -0.511,
+   "p": 0.0002,
+   "n": 463,
+   "days": 55,
+   "consistency": 1.0,
+   "creator_robust": true,
+   "counterexamples": []
+  }
+ },
+ {
+  "id": "H-uc-085",
+  "chart": "uc",
+  "statement": "Games that mix solo and social play rank higher on Up-and-Coming among games of the same age",
+  "kind": "tested",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 47
+   }
+  ],
+  "test": {
+   "feature": "social=mixed",
+   "metric": "uc_pos",
+   "type": "binary",
+   "direction": "+",
+   "strata": "age"
+  },
+  "confidence": 47,
+  "status": "New",
+  "evidence": {
+   "effect": -0.054,
+   "p": 0.8623,
+   "n": 95,
+   "days": 57,
+   "consistency": 0.4,
+   "creator_robust": false,
+   "counterexamples": [
+    "Draw Your Cart!",
+    "[🕷️] Ragdoll Superpowers",
+    "[RACES🏁]  +1 Hedgehog Evolve"
+   ]
+  }
+ },
+ {
+  "id": "H-tt-097",
+  "chart": "tt",
+  "statement": "Young games with text-ad style thumbnails (captions, numbers over art) hold lower Top Trending positions",
+  "kind": "tested",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 62
+   }
+  ],
+  "action": "Show gameplay, not text, in thumbnails",
+  "test": {
+   "feature": "thumb=text_ad",
+   "metric": "tt_pos",
+   "type": "binary",
+   "direction": "-"
+  },
+  "confidence": 62,
+  "status": "New",
+  "evidence": {
+   "effect": -0.303,
+   "p": 0.1592,
+   "n": 88,
+   "days": 8,
+   "consistency": 0.88,
+   "creator_robust": true,
+   "counterexamples": [
+    "🌎 In This World"
+   ]
+  }
+ },
+ {
+  "id": "H-x-071",
+  "chart": "x",
+  "statement": "Genre-mashup twists on a proven template (cards you draw yourself, fishing that fills a money base, math-gated glass bridges) enter Up-and-Coming within weeks, but the twist alone does not predict climbing the other charts",
+  "kind": "qualitative",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 22
+   }
+  ],
+  "action": "Add one fresh twist to a proven loop",
+  "confidence": 22,
+  "status": "New",
+  "evidence": {
+   "rationale": "Dec 2 profiling of 60 newly queued games: Make Cards!, Fish For Sea Animals, Math Glass Bridge, TROLL Hug Glass Bridge, Be God. Confirm by checking whether such games reach Top Trending or Most Popular within 14 days of Up-and-Coming entry."
+  }
+ },
+ {
+  "id": "H-x-072",
+  "chart": "x",
+  "statement": "Creator or community IP (YouTuber SMP characters, TV-show memes, game-brand remakes like Free Fire and Scary Baboon) gives young games fast chart entry with weak long-term signals",
+  "kind": "qualitative",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 20
+   }
+  ],
+  "confidence": 20,
+  "status": "New",
+  "evidence": {
+   "rationale": "Unstable SMP FFA, Don't Let Sheldon Be Late, Free Fire Zone and Scary Baboon Expanded all entered within 2-3 weeks. Confirm by comparing days-on-chart of IP-based games with originals of the same age."
+  }
+ },
+ {
+  "id": "H-uc-086",
+  "chart": "uc",
+  "statement": "Glass-bridge games (math, troll and hug variants) are a repeating Up-and-Coming template with high favorites per visit, mirroring the earlier steal-an-X and ragdoll waves",
+  "kind": "qualitative",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 25
+   }
+  ],
+  "confidence": 25,
+  "status": "New",
+  "evidence": {
+   "rationale": "Math Glass Bridge (28% likes) and TROLL Hug Glass Bridge (57.8K favorites on 845K visits) both hold Up-and-Coming #44-#58. Confirm if three or more glass-bridge games stay on the chart a week and whether like ratio predicts rank."
+  }
+ },
+ {
+  "id": "H-te-056",
+  "chart": "te",
+  "statement": "Bodycam and extraction-style realism shooters (BODYWORN, Cyberpsychosis) attract unusually high favorites relative to their price lists and sit in Top Earning within a month, despite Credits-only or low-priced monetization",
+  "kind": "qualitative",
+  "created": "2026-12-02",
+  "history": [
+   {
+    "date": "2026-12-02",
+    "conf": 25
+   }
+  ],
+  "action": "Price credits bundles up to 4999 R$",
+  "confidence": 25,
+  "status": "New",
+  "evidence": {
+   "rationale": "BODYWORN has 166.9K favorites with no passes and credit packs up to 4999 R$; Cyberpsychosis reached Top Earning #237 at 20 days with 7.3M visits. Confirm through te_eff of both over the next two weeks."
   }
  }
 ]
