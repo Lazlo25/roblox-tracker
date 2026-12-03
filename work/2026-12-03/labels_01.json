@@ -1,0 +1,722 @@
+[
+ {
+  "label": "Q01",
+  "loop": "sneak through a dark grocery store collecting list items while a monster hunts you -> reach exit before doors close -> survive 7 nights -> buy gear/classes",
+  "loop_archetype": "horror_escape",
+  "objectives": "collect every item on the list and escape each night",
+  "progression": "nights survived, chapters (store -> furniture store), difficulty tiers, classes",
+  "instructions": "collect list, avoid monster, reach exit; solo or up to 4",
+  "mechanics": [
+   "stealth",
+   "item collection",
+   "flashlight",
+   "jumpscares",
+   "class roll",
+   "lives/revive",
+   "leaderboard"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "mundane errand framed as horror (Mom needs groceries)"
+  ],
+  "themes": [
+   "grocery store",
+   "horror",
+   "winter"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "horror",
+   "escape",
+   "chapters"
+  ],
+  "monetization_signals": [
+   "Revive",
+   "donations",
+   "diamond packs",
+   "starter pack",
+   "2x gold/diamonds"
+  ],
+  "update_signals": [
+   "winter event",
+   "code WINTER",
+   "chapter 2"
+  ],
+  "thumbnails": "monster faces with big E-prompt buttons (Run!/Take) and grocery aisles, 'saves offline' banner",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "1 trailer",
+  "complexity": 3,
+  "complexity_notes": "store map, monster AI, lights/flicker, multi-chapter; moderate",
+  "novelty": 1,
+  "confidence": 72
+ },
+ {
+  "label": "Q02",
+  "loop": "queue 1v1 or up to 6 players in rotating sports/battle/party minigames -> first to 3 round wins -> earn coins/gems -> bro pass",
+  "loop_archetype": "party_minigames",
+  "objectives": "win rounds across 26 minigames",
+  "progression": "bro pass tiers, gems, wins",
+  "instructions": "play, win 3 rounds, rematch",
+  "mechanics": [
+   "minigames",
+   "1v1 duels",
+   "bro pass",
+   "gems",
+   "rematch"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "1v1-first minigame collection"
+  ],
+  "themes": [
+   "minigames",
+   "sports",
+   "christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "minigames",
+   "1v1",
+   "christmas"
+  ],
+  "monetization_signals": [
+   "gem packs",
+   "bro pass premium +tiers",
+   "2x coins",
+   "bro vault"
+  ],
+  "update_signals": [
+   "weekly/christmas update"
+  ],
+  "thumbnails": "two red/blue characters VS, '25+ games' montage, bumper cars and mini golf shots",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": true,
+  "video": "1 trailer",
+  "complexity": 3,
+  "complexity_notes": "26 distinct minigames each need own map/physics; heavy content volume",
+  "novelty": 1,
+  "confidence": 78
+ },
+ {
+  "label": "Q03",
+  "loop": "one player draws a monster and becomes it -> others hide/run in destructible city -> last one alive wins -> coins for monsters",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive the hunt or hunt as your own drawing",
+  "progression": "coins, preset monsters, badges, leaderboards",
+  "instructions": "draw, hide, survive; vote map",
+  "mechanics": [
+   "drawing tool",
+   "asymmetric 1vAll",
+   "destructible map",
+   "echo roar",
+   "map vote"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "players draw their own monster that becomes the playable creature"
+  ],
+  "themes": [
+   "monsters",
+   "drawing",
+   "hide and seek"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "1-vs-all",
+   "draw-your-monster"
+  ],
+  "monetization_signals": [
+   "VIP",
+   "2x monster chance",
+   "monster packs",
+   "aura/trail cosmetics"
+  ],
+  "update_signals": [
+   "new game, updated today"
+  ],
+  "thumbnails": "hand drawing a spindly monster on a tablet with the finished monster looming over",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "drawing-to-mesh pipeline, destructible maps, 3 maps; complex",
+  "novelty": 3,
+  "confidence": 80
+ },
+ {
+  "label": "Q04",
+  "loop": "night shift at a maternity hospital -> deliver babies and care for newborns -> something strange below -> survive/scare",
+  "loop_archetype": "horror_escape",
+  "objectives": "run the hospital shift and uncover the anomaly",
+  "progression": "coins, classes",
+  "instructions": "do your night shift, check anomalies",
+  "mechanics": [
+   "anomaly check",
+   "roleplay jobs",
+   "classes",
+   "jumpscare",
+   "flashlight"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "cute cartoon animals with creepy pregnancy/ultrasound anomalies"
+  ],
+  "themes": [
+   "hospital",
+   "animals",
+   "anomaly horror"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "anomaly",
+   "brainrot-adjacent horror",
+   "maternity"
+  ],
+  "monetization_signals": [
+   "unlock all classes",
+   "starter pack",
+   "coins",
+   "revive",
+   "scare server"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "cute animal pregnancy ultrasound with creepy monster baby, check/X buttons",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "hospital map, character models, anomaly logic; modest",
+  "novelty": 2,
+  "confidence": 65
+ },
+ {
+  "label": "Q05",
+  "loop": "play story career from street football to top clubs -> sign contracts -> daily 3v3 cup -> boots/style slots",
+  "loop_archetype": "sports_competitive",
+  "objectives": "reach Ballon d'Or and win cups",
+  "progression": "career story, clubs, boots, earnings",
+  "instructions": "get scouted, win cups, climb clubs",
+  "mechanics": [
+   "career story",
+   "transfer",
+   "club system",
+   "3v3 cup",
+   "boot room",
+   "earnings"
+  ],
+  "social": "mixed",
+  "competitive": "core",
+  "unique": [
+   "football career narrative RPG with transfers"
+  ],
+  "themes": [
+   "soccer",
+   "career",
+   "advent"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "soccer",
+   "career mode",
+   "advent"
+  ],
+  "monetization_signals": [
+   "2x earnings",
+   "VIP",
+   "coin packs",
+   "starter pack deals",
+   "training camp"
+  ],
+  "update_signals": [
+   "advent calendar event",
+   "weekly updates"
+  ],
+  "thumbnails": "STREET TO PRO logo, PSG transfer confirmed, contract signing and press conference",
+  "thumbnail_style": "event_banner",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "story, UI-heavy, soccer gameplay; moderate",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "throw food at animals to earn monster animals -> they generate cash -> workspace upgrades -> rarer tiers",
+  "loop_archetype": "hatch_collect_pets",
+  "objectives": "collect rarest animals with biggest $/s",
+  "progression": "income, rarity, rainbow variants",
+  "instructions": "throw food, auto throw/train",
+  "mechanics": [
+   "throwing",
+   "collecting",
+   "rainbow variants",
+   "auto throw",
+   "training",
+   "luck products"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "gacha-by-throwing with huge pet showcase numbers"
+  ],
+  "themes": [
+   "animals",
+   "food",
+   "dragons"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "x-evolution",
+   "brainrot-style pets",
+   "admin panel"
+  ],
+  "monetization_signals": [
+   "admin panel pass",
+   "auto throw",
+   "infinite cash/luck/speed products",
+   "bestegg"
+  ],
+  "update_signals": [
+   "4x weekend event"
+  ],
+  "thumbnails": "phoenix/dragon with $68,543B/s, ADMIN PANEL MODDED, 1 in 999B rainbow dinosaur",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "simple throw loop, pet models",
+  "novelty": 1,
+  "confidence": 78
+ },
+ {
+  "label": "Q07",
+  "loop": "roam city fighting players and bots with ragdoll physics -> loot homes/stores -> buy guns and cars -> money",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "cause ragdoll chaos and earn money",
+  "progression": "money, weapons, crew",
+  "instructions": "fight, rob, drive",
+  "mechanics": [
+   "ragdoll fights",
+   "guns",
+   "vehicles",
+   "break-ins",
+   "crews",
+   "codes"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "ragdoll-physics crime sandbox"
+  ],
+  "themes": [
+   "ragdoll",
+   "crime",
+   "city"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "ragdoll",
+   "chaos sandbox"
+  ],
+  "monetization_signals": [
+   "everything pass",
+   "gun products (108)",
+   "crew founder",
+   "2x money"
+  ],
+  "update_signals": [
+   "update tag, 'big updates soon', code RAGDOLL"
+  ],
+  "thumbnails": "masked ragdoll with bat, gun at cashier, car hit sending ragdoll flying",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "physics ragdolls, vehicles, many weapons",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q08",
+  "loop": "start as tiny worm -> eat crystals and terrain to grow -> mutations -> fight beasts -> rebirth to best worms",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "become the biggest worm",
+  "progression": "size, DNA, mutation slots, rebirth",
+  "instructions": "eat to grow, mutate, rebirth",
+  "mechanics": [
+   "eat-to-grow",
+   "mutations",
+   "pets",
+   "rebirth",
+   "pvp"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "underground worm eating terrain"
+  ],
+  "themes": [
+   "worms",
+   "desert",
+   "evolution"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "evolution",
+   "eat-to-grow"
+  ],
+  "monetization_signals": [
+   "pet slots",
+   "mutation slots",
+   "DNA packs",
+   "2x DNA",
+   "starter pack",
+   "revive"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "cutaway of giant worm in tunnel with small worms",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "terrain eating, evolution models",
+  "novelty": 1,
+  "confidence": 68
+ },
+ {
+  "label": "Q09",
+  "loop": "throw, shoot and crush ragdolls in a sandbox -> unlock guns/vehicles -> build and save your sandbox",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "cause chaos with ragdolls and build",
+  "progression": "unlocks of guns, ragdolls, vehicles",
+  "instructions": "fling ragdolls, build, drive",
+  "mechanics": [
+   "ragdoll physics",
+   "hazards",
+   "building",
+   "vehicles",
+   "save"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "zombies fight back when attacked"
+  ],
+  "themes": [
+   "ragdoll",
+   "sandbox"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "ragdoll",
+   "physics sandbox"
+  ],
+  "monetization_signals": [
+   "tank/gunner passes",
+   "building piece packs (many)"
+  ],
+  "update_signals": [
+   "weekly updates"
+  ],
+  "thumbnails": "ragdoll in shredder, snake pit, bullet-riddled wall",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "physics + building + vehicles",
+  "novelty": 1,
+  "confidence": 72
+ },
+ {
+  "label": "Q10",
+  "loop": "draw other players' avatars before time runs out -> vote best -> top 3 win cash and wins -> troll artists with fog/splatter",
+  "loop_archetype": "party_minigames",
+  "objectives": "win the drawing vote and earn cash",
+  "progression": "cash, wins, chairs/auras, quests",
+  "instructions": "draw, vote, troll",
+  "mechanics": [
+   "drawing",
+   "voting",
+   "troll products",
+   "wheel spin",
+   "quests",
+   "offline earnings"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "draw-the-player's-avatar contest with paid trolling"
+  ],
+  "themes": [
+   "drawing",
+   "avatars",
+   "party"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "drawing games",
+   "troll tools"
+  ],
+  "monetization_signals": [
+   "115 dev products",
+   "be drawn next",
+   "splatter/fog/jumpscare all",
+   "super luck"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "player beside canvas drawing his own avatar, reaction THAT'S ME?!",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "drawing canvas tech, voting, product-heavy",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q11",
+  "loop": "two-player motorbike: driver dodges obstacles, passenger shoots monsters chasing through forest -> earn coins -> skins",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "outrun monsters as a duo",
+  "progression": "coins, skins, pistols",
+  "instructions": "drive, shoot, don't brake",
+  "mechanics": [
+   "bike driving",
+   "duo roles",
+   "shooting",
+   "chase",
+   "coins"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "asymmetric driver/gunner chase"
+  ],
+  "themes": [
+   "motorbike",
+   "monsters",
+   "forest night",
+   "xmas"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "chase horror",
+   "duo"
+  ],
+  "monetization_signals": [
+   "VIP",
+   "coin packs (up to 1999)",
+   "gun skins",
+   "revive",
+   "2x coins"
+  ],
+  "update_signals": [
+   "RED ALERT update",
+   "xmas event"
+  ],
+  "thumbnails": "snow bike duo chased by giant spider with Christmas lights, XMAS EVENT",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 trailer",
+  "complexity": 3,
+  "complexity_notes": "vehicle physics, procedural track, monster AI",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q12",
+  "loop": "one random player is monster in backrooms lab -> gorillas escape until time ends -> monster rips limbs -> hats/chance",
+  "loop_archetype": "horror_escape",
+  "objectives": "escape as gorilla or hunt as monster",
+  "progression": "hats, monster chance, bananas",
+  "instructions": "vote map, flee, wall jump",
+  "mechanics": [
+   "1vAll",
+   "gorilla tag movement",
+   "wall climb",
+   "hat shop",
+   "monster odds"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "Gorilla-Tag locomotion horror in backrooms"
+  ],
+  "themes": [
+   "gorilla tag",
+   "backrooms",
+   "horror"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "gorilla tag",
+   "backrooms",
+   "1-vs-all"
+  ],
+  "monetization_signals": [
+   "x2 monster chance",
+   "monster skins",
+   "hats",
+   "pay to join"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "gorillas in yellow backrooms with red-eyed monster, GILLA title",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "climbing locomotion, monsters, maps; moderate",
+  "novelty": 2,
+  "confidence": 78
+ },
+ {
+  "label": "Q13",
+  "loop": "eat to grow dinosaur -> evolve through 16 dinos to T-Rex -> traits -> rebirth looks -> hatch pets",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "become T-Rex and top kills",
+  "progression": "evolution stages, traits, rebirths, pets",
+  "instructions": "eat, evolve, battle",
+  "mechanics": [
+   "eat to grow",
+   "traits roll",
+   "pets",
+   "rebirth",
+   "pvp",
+   "leaderboards"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [],
+  "themes": [
+   "dinosaurs"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "eat-to-evolve",
+   "dino"
+  ],
+  "monetization_signals": [
+   "multipliers x2 coins/damage",
+   "evolve skip",
+   "packs",
+   "trait rolls",
+   "auto eat"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "voxel T-Rex eating, small to big dino arrows",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "16 dino models, simple eating loop",
+  "novelty": 0,
+  "confidence": 72
+ },
+ {
+  "label": "Q14",
+  "loop": "book DJs and host house parties -> sell tickets/snacks -> grow crowd -> move up venues to festival",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "throw the biggest party",
+  "progression": "venues living room -> festival, crowd size",
+  "instructions": "place gear, host Funcs",
+  "mechanics": [
+   "tycoon",
+   "party hosting",
+   "staff hiring",
+   "police",
+   "streaks",
+   "placement"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "party-hosting tycoon with crowd sim"
+  ],
+  "themes": [
+   "party",
+   "DJ",
+   "festival"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "tycoon",
+   "party"
+  ],
+  "monetization_signals": [
+   "VIP",
+   "2x cash",
+   "cash packs",
+   "book celebrity",
+   "server party"
+  ],
+  "update_signals": [
+   "christmas update"
+  ],
+  "thumbnails": "rave scenes, own an arena, backyard rave",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "large crowd NPCs, lighting effects, placement",
+  "novelty": 2,
+  "confidence": 78
+ },
+ {
+  "label": "Q15",
+  "loop": "hire workers -> they generate money -> upgrade and expand office -> decorate with rare furniture",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "grow office income, rebirth",
+  "progression": "workers, cash/s, rebirths",
+  "instructions": "hire, expand, decorate",
+  "mechanics": [
+   "tycoon",
+   "workers",
+   "offline earnings",
+   "rebirth",
+   "furniture"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [],
+  "themes": [
+   "office"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "build-a-x tycoon"
+  ],
+  "monetization_signals": [
+   "2x cash",
+   "auto collect",
+   "cash packs",
+   "skip rebirth"
+  ],
+  "update_signals": [
+   "big updates soon"
+  ],
+  "thumbnails": "$2,847,519/s, 1 worker -> 100 workers progression",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "simple tycoon",
+  "novelty": 0,
+  "confidence": 78
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "new": [
+    {"chart": "te", "statement": "Story-adventure and creature-collecting RPG loops earn a higher position for their CCU than other loops",
+     "action": "Build a progression-driven story RPG",
+     "test": {"feature": "loop=story_adventure", "metric": "te_eff", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Character-art thumbnails go with higher Up-and-Coming positions among games of the same age",
+     "action": "Lead with character art in the icon",
+     "test": {"feature": "thumb=character_art", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Pet, egg and collection mechanics go with stronger Top Trending momentum among young games",
+     "action": "Build a collect-and-hatch hook",
+     "test": {"feature": "mech_pets_eggs", "metric": "tt_mom", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "mp", "statement": "A high favorites-per-visit ratio goes with fewer days on Most Popular, because young games farm favorites quickly and then fade",
+     "test": {"feature": "fav_per_kvisit", "metric": "mp_days", "type": "corr", "direction": "-"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Games where players create something themselves that then becomes the gameplay (drawing a monster, drawing a peer's avatar) are entering Up-and-Coming within two weeks of launch",
+     "action": "Let players create the content",
+     "rationale": "Survive Your Monsters (11 days, draw-then-become a monster) and Draw My Avatar (9 days, draw-and-vote) both entered Up-and-Coming today. Confirm if more creation-as-core games appear on Up-and-Coming and Top Trending over the next weeks and hold their position beyond day 21."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Distance-as-luck loops (throw or cast farther for rarer rewards) are a growing collection template that reaches Top Trending and Top Earning together",
+     "action": "Tie reward rarity to throw distance",
+     "rationale": "Cast For Fish! (23 days, 13.3M visits, Top Trending #41), Wake Up An Animal (22 days, Top Earning #209, Trending #51), Throw It Far (Top Earning #422, 98% likes) and Throw Food Evolution (95% likes, 319K favorites) all pair a one-button action with huge 'one in billions' odds. Check whether these keep Top Earning efficiency past 6 weeks, since H-te-002 says pet and egg games underperform on it."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "Cute-looking horror (Animal Maternity anomaly, cartoon animals with an ultrasound twist) reaches Up-and-Coming with unusually low like ratios (74%) and still holds position",
+     "rationale": "Extends H-x-006. Animal Maternity (Anomaly) entered Up-and-Coming at 74% likes and 308 votes. Confirm if anomaly-genre entries keep entering with sub-80% like ratios while high-like cash-tycoon games rank lower."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "statement": "Tribute and nostalgia games (Club Penguin) and donation hubs (Just Donate) sit at the efficient end of Top Earning because a small CCU spends heavily on cheap, repeatable purchases",
+     "action": "Offer small repeatable donation tiers",
+     "rationale": "Club Penguin (295K visits, 4 products from 49 to 1,299 R$) and Just Donate (donation products 5-250 R$) are among today's best on Top Earning efficiency. Refute if their efficiency fades as the Christmas event ends on Jan 4."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-006", "confidence": 60, "note": "Animal Maternity (Anomaly) entered Up-and-Coming and Cook Pizzas [Anomaly] stays near the top of Most Popular, though it fell 16 places today."},
+    {"id": "H-te-018", "confidence": 55, "note": "Snipe For Animals climbed 150 places on Top Earning and 76 on Most Popular at 19 days old, matching the lag of revenue behind players."},
+    {"id": "H-x-002", "confidence": 56, "note": "Steal with Spider Arms rose 72 places on Top Earning and Create Swords 88; Steal An Egg still leads Most Popular while steal-style games remain at the weak end of Top Earning efficiency."}
+  ],
+  "actions": [],
+  "retire": []
+}
