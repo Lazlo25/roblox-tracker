@@ -1,0 +1,32 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Young games that mix co-op and PvP (social=mixed) hold higher Top Trending positions among games of similar age",
+     "action": "Blend co-op with light PvP",
+     "test": {"feature": "social=mixed", "metric": "tt_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Games mixing co-op and PvP rank higher on Up-and-Coming among games of the same age",
+     "action": "Blend co-op with light PvP",
+     "test": {"feature": "social=mixed", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Life and family roleplay mechanics rank lower on Up-and-Coming among games of the same age",
+     "action": "Skip family-life roleplay for breakout",
+     "test": {"feature": "mech_roleplay_life", "metric": "uc_pos", "type": "binary", "direction": "-", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Story-with-chores games where a long wait or task is sold back as skips (Get Your First Car: 59 products, skip tasks from 9 to 99 R$) reach Up-and-Coming within two weeks despite mediocre like ratios",
+     "action": "Sell skips for story waits",
+     "rationale": "Get Your First Car! entered Up-and-Coming #15 at 11 days with 1.2M visits, 67K favorites, 72% likes and a 9-99 R$ ladder of skip products. Confirm if it keeps its position past day 21 and climbs on Top Earning, as H-te-046 would predict for story loops."},
+    {"chart": "te", "kind": "qualitative", "confidence": 26,
+     "statement": "Very old roleplay and vehicle games re-enter Top Earning on the day of a revamp or big update, selling cash packs from 5 to 3,499 R$",
+     "action": "Ship a revamp to re-enter the charts",
+     "rationale": "Southwest Florida (revamp, 2,381 days old), Centum Laboratories (2,114 days), Cook Burgers (2,819 days) and Work at a Pizza Place (6,825 days) all re-entered Top Earning on a day they were updated. Confirm if re-entries cluster on update dates and hold for more than a week."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Voice-chat horror (a monster that copies friends' voices) is a new variant of the survival-horror template, reaching Top Trending at 35 days with very low like friction (82%)",
+     "rationale": "DON'T TRUST YOUR FRIENDS [SKINWALKER] sits at Top Trending #42 with 1.1M visits, 30K favorites and 28 products including 'become the monster' and 'jumpscare a player' purchases. Extends H-x-019; check if other voice-mimic horror games enter the breakout charts and whether it escapes H-te-032's weak horror efficiency."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-064", "confidence": 33, "note": "LILLA (13 days, 4.6M visits, 81% likes) puts arm-swing locomotion into a 1-vs-all minigame format and enters Up-and-Coming #44 and Top Trending #92, so the locomotion is spreading beyond backrooms horror."},
+    {"id": "H-x-011", "confidence": 50, "note": "Steal a Country Egg and Feed a Black Hole (the same treadmill-steal template) both entered Up-and-Coming at 29-32 days but only at #36 and #49 with 68% likes for the black-hole version, consistent with a fading template."},
+    {"id": "H-x-010", "confidence": 52, "note": "Realistic Bike Crashes entered Up-and-Coming #9 and Top Trending #48 at 10 days with 1.5M visits, nine passes up to 999 R$ and cash products up to 4,499 R$, while Night Rider (54 days, 43.5M visits) holds Top Earning #254."},
+    {"id": "H-x-059", "confidence": 37, "note": "PlaneNG [Crash Physics] (13 days) and Realistic Bike Crashes (10 days) add plane and motorbike crash variants to the realism wave; both took Up-and-Coming positions but with 69-77% likes."}
+  ],
+  "actions": [],
+  "retire": []
+}
