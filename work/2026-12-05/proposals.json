@@ -1,0 +1,36 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Games from verified creators hold higher Top Trending positions than unverified ones among games of similar age",
+     "test": {"feature": "creator_verified", "metric": "tt_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Character-art thumbnails go with higher Top Trending positions than other thumbnail styles among games of similar age",
+     "action": "Lead with character art thumbnails",
+     "test": {"feature": "thumb=character_art", "metric": "tt_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "te", "statement": "More novel, less template-like games earn a lower Top Earning position for their CCU than proven formats",
+     "action": "Polish proven formats for revenue",
+     "test": {"feature": "novelty", "metric": "te_eff", "type": "corr", "direction": "-"}},
+    {"chart": "te", "statement": "Story-adventure loops earn a higher Top Earning position for their CCU than other profiled loops",
+     "action": "Build a story adventure for revenue",
+     "test": {"feature": "loop=story_adventure", "metric": "te_eff", "type": "binary", "direction": "+"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 30,
+     "statement": "Christmas and winter event updates are layered on games of every age and chart this month, so December entries and climbs are partly a seasonal effect",
+     "action": "Ship a seasonal event update",
+     "rationale": "Of today's 60 profiled games at least a dozen advertise a Christmas or winter event (Chop a Tree, KPOP Dice, Mukbang Students, DON'T BRAKE advent calendar, Adopt Me, Toilet Tower Defense, Dragon Arena, Restaurant Tycoon 3, Brainrot Egg boss, Presentation Experience, Throw Devil Fruits, Garden TD). Compare event-tagged games' chart moves with the same games in January: if the climbs fade, the effect was seasonal."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Duo or small-team co-op formats with a split role (driver and shooter, teacher and students) are an entry path to Up-and-Coming",
+     "action": "Give co-op players split roles",
+     "rationale": "DON'T BRAKE (driver plus passenger gunner, +48 on Up-and-Coming), Mukbang Students (teacher vs class, new on Most Popular) and Skip School (co-op stealth escape) all entered this week with role-based play. Confirm with a loop or mechanic flag for asymmetric roles and a within-age Up-and-Coming test."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Realistic bodycam and tactical shooters (TTK, RO-CAM) win with a presentation gimmick rather than a new loop, and TTK holds Most Popular with a tiny product catalogue",
+     "action": "Differentiate a shooter by camera style",
+     "rationale": "TTK Testing re-entered Most Popular (86.5M visits, only 5 dev products, IC currency packs and tip passes) while RO-CAM (helmet-cam, 23 days old) is on Top Earning, Top Trending and Up-and-Coming. Needs a camera/presentation flag and more than two games before confidence can rise."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Anime and JoJo-style combat RPGs (Stand Out, A Bizarre Run, Animemon, Link Start) earn on Top Earning through consumable boosts and RNG items rather than passes",
+     "rationale": "Stand Out sells arrows, boosters and seeds (180 products, no pass above 800 R$), A Bizarre Run sells spins and rerolls, Animemon sells orbs and XP boosts, Link Start sells race rerolls. Confirm with prod_* flags for roll/reroll products against te_eff within combat and RPG loops."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-002", "confidence": 58, "note": "All four steal-style games profiled today (Melt & Steal an Egg, Chop a Tree and Grow an Egg, Run for PS5 Games, Steal A Pet And Ride It) are young and cheap to build; steal_defend_base sits at percentile 75 on Most Popular but 24 on Top Earning efficiency, as the hypothesis predicts."},
+    {"id": "H-mp-009", "confidence": 53, "note": "Median pillar percentile today is 32 for 123-365 day games against 53 for 15-42 days and 67 for 366+ days on Most Popular."}
+  ],
+  "actions": [],
+  "retire": []
+}

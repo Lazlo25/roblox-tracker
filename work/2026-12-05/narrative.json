@@ -1,0 +1,89 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "Most Popular is still led by Steal An Egg, Brookhaven, Murder Mystery 2, 99 Nights in the Forest, RIVALS and Blox Fruits; games older than 366 days have a median pillar percentile of 67 against 32-53 for every younger band.",
+        "Throw An Egg Into Space (25 days) rose 25 places, Rideout Gang [TESTING] (17 days, 7.7M visits) 21 and Realistic Plane Crashing [UPD 4] 16, while Build a Bakery fell 33 and Superhero Ragdoll Engine 29; seven games entered and nine fell off.",
+        "Visits (outcome-linked) and days since the last update remain the strongest associations with days on the chart (rho +0.51 and -0.39); a high favorites-per-visit ratio goes with fewer days (rho -0.29), which fits young games that collect favorites quickly and then fade.",
+        "Verified creators and higher median pass or product prices go with more days on the chart (r +0.27, rho +0.20 and +0.17), so those hypotheses tend to hold, with large studios as a confounder."
+      ],
+      "patterns": [
+        "Among profiled games wave_survival_coop (median percentile 72), steal_defend_base (75) and simulation_job (77) sit highest, while idle_income_tycoon (26) and rng_roll_collect (12, one game) sit lowest; each group is only 1-5 games.",
+        "TTK Testing re-entered with 86.5M visits and only 5 dev products: a realistic bodycam shooter whose page sells currency packs and tip passes rather than boosts, suggesting that a presentation gimmick plus constant updates can carry a shooter.",
+        "Mukbang Students (19M visits, 74% likes) entered at #85 with a teacher-versus-class hide-among-NPCs format and a winter event; sentiment is not required to reach the chart.",
+        "Video observations of 14 long-running hits show HUD density 1 for the social leaders (Brookhaven, Adopt Me) against 5 for Blox Fruits and Hypershot, so the leaders split between almost no UI and very dense progression UI."
+      ],
+      "outliers": [
+        {"name": "Rideout Gang [TESTING]", "note": "A 17-day-old motorbike chase game that is on all four charts at once (Top Earning #390, Most Popular #53, Top Trending #25, Up-and-Coming #12); 7.7M visits at 90% likes suggest a vehicle-chase hit that is tagged as testing and sells 107 products."},
+        {"name": "Build a Bakery 🥐", "note": "A 340-day-old idle tycoon with 98% likes fell 33 places a day after jumping 46, showing that evergreen tycoons re-enter on update days and then fade."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "Game age (rho +0.31), a median product price above about 109 R$ (rho +0.31) and complexity (rho +0.28) remain the strongest associations with monetization efficiency; RPGs (r +0.50) lead by genre.",
+        "Best on the pillar are Summer Donations, Club Penguin (Christmas), Dinosaur Simulator, Snow Plowing Simulator, Just Donate and Bloodlines, mostly low-CCU social, roleplay or job games with cheap repeatable purchases.",
+        "Story-adventure (median percentile 79), tower_defense (72) and roleplay_social (69) loops lead, while party_minigames (23), steal_defend_base (24) and sandbox_physics (25) trail; steal-style loops are clearly weak (r -0.52, 14 games).",
+        "Fifteen games entered, including Link Start [BETA] (RPG, 41 days, 74 products), Rideout Gang, Keyboard Tube Slide and Locked in Fishing (27 passes); Throw An Egg Into Space rose 158 places, Anime Pixel Legends 125 and Run for PS5 Games 120, while Jurassic Blocky fell 70."
+      ],
+      "patterns": [
+        "Novelty goes with a lower efficiency position (rho -0.22), the opposite of the original-concept idea on Most Popular, which suggests proven formats monetize better even though original ones last longer; two different pillars, so both can hold.",
+        "Survival-genre games (r -0.35) and horror_escape loops (r -0.33) trail on efficiency, consistent with the research file already ingested; today's profiled horror games (Ruby Says, Midnight Shopping, Cave Casualties) sell mostly revive and coin products.",
+        "Combat RPGs built on anime or JoJo-style IP (Stand Out, A Bizarre Run, Animemon, Link Start) earn through roll, reroll and booster products rather than passes; this is a qualitative idea that needs product flags to test.",
+        "Servers above about 45 players go with better efficiency (rho +0.21), and the 25 long-running video hits (Blade Ball, Asylum Life, Bloxburg, ER:LC) show premium roles, vehicles and ability shops as their visible monetization."
+      ],
+      "outliers": [
+        {"name": "Run for PS5 Games", "note": "Rose 120 places on Top Earning at 13 days old yet fell 24 on Top Trending and 41 on Up-and-Coming the same day, a steal-style spike with 6.5M visits and 76% likes that monetizes on branded game-box products."},
+        {"name": "Club Penguin", "note": "A small-CCU Christmas tribute with only 4 products stays best in class, likely a holiday effect that should fade after the event."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "Jupiter Incident: 2011 (12 days), Snipe For Animals, Native Southerner, Realistic Bike Crashes, Pour a Perfect Glass and Play Chess! (49% likes) lead the pillar; the 0-14 day band has a median percentile of 32 today against 49-53 for older bands, a reversal of yesterday's 90.",
+        "Sixteen games entered, among them old giants Blox Fruits and Adopt Me plus Button Battles and Draw My Avatar, and 14 fell off; the biggest climbers are small (+10 to +13 places): Basketball Duels, Realistic Bike Crashes, Stay the Night and Bro Vs Bro.",
+        "Run for PS5 Games (-24), TROLL Hug Glass Bridge (-18) and Get Your First Car (-13) fell hardest after a launch spike.",
+        "Visits are the strongest association with position (rho +0.68, within-age +0.73, outcome-linked), followed by verified creators (r +0.50, within-age +0.53); none of the content features passes the significance filter yet."
+      ],
+      "patterns": [
+        "Speed and auto-play passes go with weaker momentum (r -0.42 and -0.31) and tycoon-base mechanics with lower positions (r -0.44), but with q above 0.7 these may only be noise.",
+        "Character-art thumbnails go with higher positions (r +0.31, within-age +0.37), which tends to agree with the Up-and-Coming character-art result; today's art-led profiled pages include Ruby Says, Skip School and Mukbang Students.",
+        "Simulation_job (median percentile 82), horror_escape (72) and hatch_collect_pets (76) sit highest among profiled young games, while obby_platformer (17) sits lowest, each from 5-7 games.",
+        "Older games re-enter this chart on update days (Blox Fruits, Adopt Me, SCP MORPH), which blurs the age-based reading of momentum."
+      ],
+      "outliers": [
+        {"name": "Play Chess!", "note": "Ranks among the best on the pillar with only 49% likes and 69 products at 36 days, so a familiar mass-appeal game can climb despite poor sentiment."},
+        {"name": "Basketball Duels", "note": "The largest riser at +13 with 235 products and a winter tag, consistent with a seasonal update lift rather than a new audience."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "Snipe For Animals, Build Outdoor Houses (71% likes), Realistic Ragdoll Traps, Throw An Egg Into Space, Jupiter Incident: 2011 and Grow Wings! lead the chart; Road to Area 51 rose 62 places and DON'T BRAKE 48.",
+        "Sixteen games entered, among them Be a Sniper! [JAPAN], Draw Your Cart, Particle Universe, Throw a Seed and Be a Snake; 15 fell off, and Run for PS5 Games fell 41 after a launch spike.",
+        "The 0-14 day band has a median percentile of 57 against 48 for 15-42 days, so the newest games still rank slightly higher.",
+        "Sandbox_physics is the largest loop group (16 games) with a median percentile of 43, below simulation_job (70), racing_driving (72) and party_minigames (65); incremental_plus1 (20) and collect_upgrade_rebirth (19) sit lowest."
+      ],
+      "patterns": [
+        "Bracket update tags in the title go with lower positions (r -0.50, within-age -0.54 for update tags), which tends to agree with the plain-title hypothesis at 82%.",
+        "Mixed social play goes with higher positions (r +0.28, within-age +0.21) and solo with lower ones; today's DON'T BRAKE (driver plus gunner) and Skip School are mixed-social entrants.",
+        "Job simulations (r +0.35) and pet or egg mechanics (within-age +0.36) lean positive today, though neither passes the filter, and pet loops were retired as negative only yesterday.",
+        "Event-driven titles go with lower positions (r -0.34), which fits seasonal Christmas updates being a confounder for many climbs."
+      ],
+      "outliers": [
+        {"name": "Draw Your Cart!", "note": "Entered with 16M visits and 544K favorites despite only 37% likes: a novel draw-your-own-vehicle hook (novelty 3) that spreads on curiosity without winning sentiment."},
+        {"name": "Ragdoll Streets", "note": "Fell 20 places with 52% likes and 108 products even with a 2x cash weekend, consistent with ragdoll saturation (11% of titles) outweighing event boosts."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Outside research file 2026-10-29-survival-and-monetization.md was already ingested earlier; nothing new today.",
+      "60 games were profiled today and the 60 labels confirm that steal-style entrants (Melt & Steal an Egg, Chop a Tree, Run for PS5 Games, Steal A Pet And Ride It) are cheap to build and strong on reach but weak on Top Earning efficiency, supporting H-x-002.",
+      "Novelty goes with lower Top Earning efficiency but originals last longer on Most Popular in earlier tests; both can hold because the pillars differ, and the two are kept as separate hypotheses.",
+      "Christmas and winter events appear on at least a dozen of today's profiled games, a seasonal confounder for entries and climbs on every chart; a qualitative hypothesis tracks this.",
+      "Four video folders were queued but had no frames (frames=0), so no new video observations were added today.",
+      "Eight proposals were added (four tested, four qualitative) and two qualitative hypotheses were updated."
+    ],
+    "progressions": [
+      "uc→tt 432 (2d median), tt→mp 286 (2d), uc→te 252 (5d), tt→te 228 (4d), uc→mp 216 (4d); the order matches the Up-and-Coming-first sequence."
+    ]
+  }
+}
