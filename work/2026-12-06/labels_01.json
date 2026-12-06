@@ -1,0 +1,744 @@
+[
+ {
+  "label": "Q01",
+  "loop": "train on treadmills to build speed -> race other players under a national flag -> win cash -> buy better treadmills/rebirth",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "win races, upgrade treadmills, rebirth",
+  "progression": "training rate, treadmill tier, rebirths, country identity",
+  "instructions": "train, race, collect cash, like if you love your country",
+  "mechanics": [
+   "treadmill training",
+   "races",
+   "country/flag selection",
+   "rebirth",
+   "offline earnings",
+   "AFK rewards"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "country-flag identity as the team/hook",
+   "treadmill-training plus racing"
+  ],
+  "themes": [
+   "countries",
+   "flags",
+   "running",
+   "Christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "run-simulator",
+   "country-pride"
+  ],
+  "monetization_signals": [
+   "x2 training pass",
+   "10x AFK rewards",
+   "cash packs by hours",
+   "starter/pro packs",
+   "skip rebirth",
+   "Christmas treadmill"
+  ],
+  "update_signals": [
+   "Christmas treadmill",
+   "[UPD] tag",
+   "frequent updates"
+  ],
+  "thumbnails": "character in Santa outfit with flag, stadium crowd of flag-wearing runners, EARNS OFFLINE badge, finish-line tape",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "stadium track, treadmill models, flag capes; simple UI; races against bots/players",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q02",
+  "loop": "collect iron/gold/diamond at forge -> buy blocks/weapons -> bridge over void -> break enemy beds -> be last team standing",
+  "loop_archetype": "combat_pvp",
+  "objectives": "protect your bed, destroy enemy beds, win match",
+  "progression": "kits, cosmetics, team upgrades, season pass, leaderboards",
+  "instructions": "protect bed, gather resources, shop, bridge, destroy enemy beds",
+  "mechanics": [
+   "bed defense",
+   "resource generators",
+   "block building",
+   "team upgrades",
+   "TNT/fireballs",
+   "kits",
+   "solos to quads queues"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "Bedwars clone with Minecraft-style visuals and first-person view"
+  ],
+  "themes": [
+   "bedwars",
+   "minecraft-style",
+   "voxel islands"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "bedwars"
+  ],
+  "monetization_signals": [
+   "kits $",
+   "skins",
+   "kill effects",
+   "2x coins",
+   "VIP",
+   "season pass",
+   "starter gold"
+  ],
+  "update_signals": [
+   "BETA tag",
+   "updated today",
+   "30 days old"
+  ],
+  "thumbnails": "Minecraft-style first-person screenshots of bed destruction and bridging, hero in diamond armor, lobby with queue buttons",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "gameplay video",
+  "complexity": 4,
+  "complexity_notes": "multiplayer matchmaking, building/destruction, combat balance, many items, multiple modes",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q03",
+  "loop": "hide and complete tasks as a monkey -> unlock exits -> escape; or play butcher and grab/dismember monkeys",
+  "loop_archetype": "horror_escape",
+  "objectives": "escape or eliminate everyone before the timer ends",
+  "progression": "skins, colors, emotes, butcher abilities, coins",
+  "instructions": "complete tasks, unlock exits, escape; butcher eliminates all",
+  "mechanics": [
+   "asymmetric 1-vs-many",
+   "tasks and exits",
+   "grab/throw axe",
+   "multiple modes (Shapeshifter, Double Killer, Infection)",
+   "revives",
+   "per-round map rotation"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "cartoon monkeys hunted by a butcher; grab-and-dismember mechanic"
+  ],
+  "themes": [
+   "monkeys",
+   "butcher",
+   "horror",
+   "backrooms-like corridors"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "asymmetric-horror-escape"
+  ],
+  "monetization_signals": [
+   "2x coins",
+   "VIP",
+   "monster chance",
+   "power passes",
+   "coin packs",
+   "revives"
+  ],
+  "update_signals": [
+   "new map and mode each round",
+   "11 days old"
+  ],
+  "thumbnails": "monkey character fleeing a chainsaw/axe-wielding butcher in dark yellow corridors",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "multiple maps, modes, custom characters and animations, grab mechanics",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q04",
+  "loop": "pick up tokens as innocent -> boost murderer chance to 100% -> hunt everyone (or survive/shoot as sheriff)",
+  "loop_archetype": "combat_pvp",
+  "objectives": "survive, hunt, or find the murderer",
+  "progression": "coins for knives/guns/effects, boxes",
+  "instructions": "use tokens to boost your murderer chance",
+  "mechanics": [
+   "murder-mystery roles",
+   "token chance boost",
+   "knife/gun skins",
+   "loot boxes"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "token-based role selection twist on Murder Mystery"
+  ],
+  "themes": [
+   "murder mystery",
+   "knife"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "murder-mystery"
+  ],
+  "monetization_signals": [
+   "coin packs",
+   "spectrum knife/gun bundles",
+   "pro box"
+  ],
+  "update_signals": [
+   "updated 2 days ago"
+  ],
+  "thumbnails": "big 100% MURDERER text with knife-holding character; gold app-style icon",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "single role-based round loop; murder mystery template with simple shop",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q05",
+  "loop": "kick in a door -> grab the streamer -> run to base -> streamers earn money every second -> collect them all",
+  "loop_archetype": "steal_defend_base",
+  "objectives": "collect all streamers, grow income",
+  "progression": "income per second, speed packs, more streamers, mystery vans",
+  "instructions": "kick door, grab streamer, run, collect them all",
+  "mechanics": [
+   "kidnapping/stealing",
+   "passive income characters",
+   "mystery van rolls",
+   "speed upgrades",
+   "server luck"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "real-streamer-themed steal-a-brainrot variant with kidnapping"
+  ],
+  "themes": [
+   "streamers",
+   "kidnapping",
+   "room"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "steal-a-x",
+   "streamer-collab"
+  ],
+  "monetization_signals": [
+   "x2 money",
+   "server luck",
+   "mystery van bundles",
+   "speed packs",
+   "cash packs"
+  ],
+  "update_signals": [
+   "updated today",
+   "13 days old"
+  ],
+  "thumbnails": "cartoon avatars bagging and tying up photo-real-looking streamers at desks",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "small tycoon base, grab and carry, collectible streamer models",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q06",
+  "loop": "carry boxes of parts -> assemble a computer and plug in cables -> train AI -> earn cash -> upgrade rooms up to data center",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "ace AI tests for S grade, expand to larger rooms",
+  "progression": "room tiers garage > loft > warehouse > data hall, GPU parts, leaderboard",
+  "instructions": "build a computer, train your AI, grow it into a data center",
+  "mechanics": [
+   "hands-on part assembly",
+   "cable plugging",
+   "breaker/overheating management",
+   "grading tests",
+   "cooling setup",
+   "leaderboard"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "detailed hands-on PC building/AI training tycoon with cable and heat management"
+  ],
+  "themes": [
+   "AI",
+   "computers",
+   "data center",
+   "GPUs"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "AI-themed"
+  ],
+  "monetization_signals": [
+   "GPU crates",
+   "parts crates",
+   "2x compute",
+   "2x cash",
+   "OP pack",
+   "express delivery"
+  ],
+  "update_signals": [
+   "NEW data hall liquid cooling",
+   "updated today"
+  ],
+  "thumbnails": "well lit 3D rooms with server racks, GPU rigs, S-grade screen, price counters",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "multiple detailed rooms, physics carry and assembly, cabling system, thermal/power simulation",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q07",
+  "loop": "explore dark rooms, hide from a stalking creature, find clues and objectives, escape with friends",
+  "loop_archetype": "horror_escape",
+  "objectives": "complete objectives and escape alive",
+  "progression": "passes for utilities; badges; Christmas update",
+  "instructions": "explore, hide, survive, find clues, trust no one",
+  "mechanics": [
+   "stalker AI",
+   "clues/objectives",
+   "flashlight",
+   "hiding",
+   "friends can troll"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "solo-dev horror with friends able to troll (push, trip, fake jumpscare)"
+  ],
+  "themes": [
+   "horror",
+   "creature",
+   "Christmas"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "horror-escape"
+  ],
+  "monetization_signals": [
+   "troll bundle",
+   "infinite revives",
+   "sixth sense",
+   "flashlight"
+  ],
+  "update_signals": [
+   "Christmas update",
+   "solo dev updates"
+  ],
+  "thumbnails": "dark black and white screenshots of a pale creature at doors and hallways",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "dark atmospheric levels, creature AI, lighting; solo developer",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q08",
+  "loop": "hammer nails and roll with machines -> sell for cash -> upgrade tools/vehicles -> bonk moles and find gold nails",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "drive 1,000,000 nails, beat best time",
+  "progression": "machines, helicopters, drones, class luck, gems",
+  "instructions": "hammer, cash in, upgrade, bonk moles",
+  "mechanics": [
+   "hammering",
+   "rollers",
+   "vehicles/drones",
+   "mole minigame",
+   "storm events",
+   "classes with luck",
+   "gems"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "driving millions of nails with a roller across a field"
+  ],
+  "themes": [
+   "nails",
+   "hammer",
+   "roller"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "satisfying-sim"
+  ],
+  "monetization_signals": [
+   "forever tool passes",
+   "2x cash",
+   "class luck",
+   "starter/OP/MEGA packs",
+   "auto sell"
+  ],
+  "update_signals": [
+   "CH2 chapter 2",
+   "updated today"
+  ],
+  "thumbnails": "huge field of nails with roller, hammer and mole, E ROLL/E HAMMER prompts",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "single field map, simple tool/vehicle models, some events",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q09",
+  "loop": "type a word -> get that superpower -> fight in open city -> smash buildings -> fill album and rank up rarity",
+  "loop_archetype": "combat_pvp",
+  "objectives": "get the rarest powers, rank up, fill album",
+  "progression": "rarity, ranks D to SS, album, sparring tiers",
+  "instructions": "type any power, smash buildings",
+  "mechanics": [
+   "AI/text-prompt powers",
+   "open city destruction",
+   "album collection",
+   "ranks",
+   "tickets",
+   "streaks"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "freeform typed powers generated from text"
+  ],
+  "themes": [
+   "superpowers",
+   "anime",
+   "city",
+   "AI"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "type-a-word"
+  ],
+  "monetization_signals": [
+   "luck x2",
+   "sparring passes",
+   "rank upgrades",
+   "xp/coin 2x",
+   "starter pack"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "1 IQ vs 1000 IQ meme, text input box SEND button, fire and beam effects",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "power effect pipeline, destructible city, text parsing; hundreds of effects",
+  "novelty": 3,
+  "confidence": 65
+ },
+ {
+  "label": "Q10",
+  "loop": "pick a class -> get kills for gold -> build killstreaks/bounties -> level and prestige",
+  "loop_archetype": "combat_pvp",
+  "objectives": "most kills, prestige",
+  "progression": "levels, prestige, classes, cosmetics, leaderboards",
+  "instructions": "pick class, earn gold from kills, killstreaks, quests",
+  "mechanics": [
+   "free-for-all combat",
+   "classes",
+   "killstreaks and bounties",
+   "prestige",
+   "daily quests",
+   "cosmetic crates"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "Minecraft-style FFA with classes"
+  ],
+  "themes": [
+   "minecraft-style",
+   "ffa"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "minecraft-style"
+  ],
+  "monetization_signals": [
+   "class purchases",
+   "cape/wing/hat crates",
+   "4x xp/gold",
+   "god bundle"
+  ],
+  "update_signals": [
+   "SEASON 1",
+   "updated today"
+  ],
+  "thumbnails": "Minecraft-like icon with diamond sword, TNT and cobweb items",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "single arena, class kits, simple UI",
+  "novelty": 0,
+  "confidence": 65
+ },
+ {
+  "label": "Q11",
+  "loop": "lift weights and train on machines -> hatch egg pets -> hire coaches -> beat bosses -> rebirth for auras",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "become biggest bodybuilder, beat bosses",
+  "progression": "muscle, worlds Beach/Atlantis/Primal Gym, pets, coaches, auras",
+  "instructions": "train, hatch, coaches, bosses, rebirth, leaderboards",
+  "mechanics": [
+   "weight lifting",
+   "egg hatching",
+   "coaches",
+   "bosses",
+   "auras",
+   "advent calendar",
+   "weekend x2"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "gym training merged with pet hatching and boss competitions"
+  ],
+  "themes": [
+   "gym",
+   "bodybuilding",
+   "Christmas",
+   "dinosaurs"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "gym-sim"
+  ],
+  "monetization_signals": [
+   "many aura/coach passes",
+   "luck",
+   "hatch x9",
+   "auto skip",
+   "spins",
+   "energy drinks",
+   "speed potions"
+  ],
+  "update_signals": [
+   "Christmas event",
+   "new Primal Gym world",
+   "x2 muscle weekends"
+  ],
+  "thumbnails": "muscular character lifting, day 1 vs day 100 transformation, kg numbers, Santa hat",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 3,
+  "complexity_notes": "many worlds, pets, coaches, events, 39 passes, heavy content",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q12",
+  "loop": "get drawn by friends -> vote for best drawing -> earn coins -> buy poses and cosmetics",
+  "loop_archetype": "party_minigames",
+  "objectives": "win votes, collect cosmetics",
+  "progression": "coins, tools, palettes, poses",
+  "instructions": "draw and vote",
+  "mechanics": [
+   "drawing tools",
+   "voting",
+   "poses",
+   "layers",
+   "reactions"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "drawing-the-other-player party game with moderation"
+  ],
+  "themes": [
+   "drawing",
+   "art"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "draw-and-guess"
+  ],
+  "monetization_signals": [
+   "tool passes",
+   "coin packs",
+   "be drawn next",
+   "timer adjust"
+  ],
+  "update_signals": [
+   "fun update at 200K likes",
+   "updated today"
+  ],
+  "thumbnails": "avatars drawing each other, easels in park, DRAW ME! logo",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "drawing canvas, layers, stamps, moderation pipeline, vote system",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q13",
+  "loop": "build WW2 depot lines -> train recruits -> ship platoons to war map -> capture sectors, hunt generals -> earn ribbons and ranks",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "rise from Private to Major, win the war",
+  "progression": "ranks, branches, ribbons, sectors, camo",
+  "instructions": "build lines, train recruits, ship platoons, hunt generals",
+  "mechanics": [
+   "tycoon building",
+   "shared war map",
+   "fog of war",
+   "ribbons",
+   "five branches",
+   "Christmas mail event"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "tycoon plus shared persistent war map between all players",
+   "real US ribbons"
+  ],
+  "themes": [
+   "WW2",
+   "army",
+   "Christmas"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "tycoon"
+  ],
+  "monetization_signals": [
+   "builder passes",
+   "vehicle/depot customization",
+   "cash packs",
+   "rush work timers",
+   "draft"
+  ],
+  "update_signals": [
+   "Christmas Mail Call",
+   "new fronts",
+   "updated today"
+  ],
+  "thumbnails": "vintage poster style logo, war map screenshots, UI panels",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "war map, depots, multiple branches, lots of UI and systems",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q14",
+  "loop": "roll for containers -> unbox cars -> place cars on track for cash -> race and upgrade track",
+  "loop_archetype": "rng_roll_collect",
+  "objectives": "collect the rarest cars, grow cash per second",
+  "progression": "track level, luck, container tiers, cars",
+  "instructions": "roll containers, unbox cars, place on track, race",
+  "mechanics": [
+   "container rolling",
+   "car collection",
+   "drag races",
+   "offline money",
+   "track upgrades",
+   "luck boosts"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "car-collection tycoon with drag races"
+  ],
+  "themes": [
+   "cars",
+   "containers",
+   "garage"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "roll-for-x"
+  ],
+  "monetization_signals": [
+   "3x luck",
+   "instant garage",
+   "2x offline money",
+   "auto collect",
+   "permanent money products",
+   "containers"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "E ROLL container, Lvl 1 to Lvl 99 track with $9.6M/s, $67 TRILLION, 1 in 7671488 car",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "garage tycoon with car models, roll UI, short races",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "smash food down the lane with a golf club -> attract rarer animals the farther you hit -> place animals on plot for cash -> upgrade",
+  "loop_archetype": "hatch_collect_pets",
+  "objectives": "find Secret animals, beat Gopher King, collect Titanics",
+  "progression": "distance, animal rarity, zones, mutations",
+  "instructions": "hit food, collect animals, upgrade club, hole-in-one",
+  "mechanics": [
+   "golf swing",
+   "animal collection",
+   "mutations",
+   "Titanics",
+   "boss",
+   "offline cash",
+   "friend bonus"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "golf shots as the way to attract collectible animals"
+  ],
+  "themes": [
+   "golf",
+   "animals"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "golf-sim"
+  ],
+  "monetization_signals": [
+   "2x cash",
+   "starter pack",
+   "turbo auto",
+   "many xp multiplier products"
+  ],
+  "update_signals": [
+   "new zones",
+   "updated recently"
+  ],
+  "thumbnails": "avatar hitting a golf ball, dragon king animals, big $14.5T/s number, panda",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "gameplay video",
+  "complexity": 2,
+  "complexity_notes": "single lane map, animal models, simple hit mechanic",
+  "novelty": 1,
+  "confidence": 75
+ }
+]

@@ -1,0 +1,102 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "95 games are on Most Popular today; Steal An Egg (134 days), Brookhaven, 99 Nights in the Forest, Murder Mystery 2, RIVALS and Blox Fruits lead the pillar, and the first four were updated within two days or are multi-year evergreens.",
+        "By age, games over a year old hold a median pillar percentile of 68, versus 54 for the 15 to 42 day group and 30 for the 43 to 84 day group, so the mid-life trough in H-mp-009 is visible again today.",
+        "Games updated in the last day (20) moved a median -3 places against -1 for the rest, which may reflect update-day traffic reshuffling rather than a penalty; stale games do worse over time: days_since_update vs days on chart is rho=-0.39, with the best split at 50 days (r=-0.66).",
+        "Risers are young Simulation and Survival games updated today (Grow Wings! +25, Stay the Night +22, Throw An Egg Into Space +6); fallers are mostly 29 to 61 day games including Dummy Lab (-20) and Survive Your Ideas (-21).",
+        "Ragdoll Soccer (54 days, 128.9M visits, 78% likes) re-entered Most Popular today alongside 10 other entries, and Draw Me! also re-entered Top Trending."
+      ],
+      "patterns": [
+        "Visits dominate the associations (visits vs days rho=+0.52), but this is outcome-linked, so it describes success rather than a cause. Verified creators hold games longer (r=+0.30), which also tracks game age.",
+        "Higher median product prices go with more days on chart (rho=+0.19, split at 350) and higher pass prices do too (rho=+0.18, split at 75), consistent with H-mp-001 at 74% (Weakened) and H-mp-011 tends to hold.",
+        "Favorites per thousand visits is negatively associated (rho=-0.29): big evergreens convert fewer visits into favorites, which is H-mp-010 at 90%.",
+        "Today's profiles add Night with Opah (127M visits, 3.0M favorites, a Malay-language grandmother horror) and Fatal Baboons (91.9M visits) as regional and primate-themed horror hits that sit on Most Popular, while Do Not Stop (76.5M visits, one VIP pass and donation products) shows a very light catalogue can still hold.",
+        "Video observations again show durable hits with low HUD density and one staged visual moment (Brookhaven HUD 1, Adopt Me egg reveal, Dress To Impress runway), with Blox Fruits as the dense-HUD exception at 5."
+      ],
+      "outliers": [
+        {"name": "Ragdoll Soccer", "note": "A 54-day game with 128.9M visits that returned to Most Popular and Top Earning on the same day; its 78% like ratio is low for its rank, and the ragdoll template wave may explain the traffic."},
+        {"name": "Do Not Stop.", "note": "One 299 R$ VIP pass and donation products yet 76.5M visits in 42 days and Top Earning #357, which breaks the 'larger catalogue earns more' reading, likely because the driving-escape hook is simple and shareable."},
+        {"name": "Brookhaven 🏡RP", "note": "A 2,420 day roleplay with 18 passes and no HUD in its video holds the second Most Popular position, an example of social-hub staying power beyond the template churn."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "474 games are on Top Earning; Club Penguin, Summer Donations, Heroes: Online World and Simply DONATIONS lead monetization efficiency, so donation and nostalgia hubs again sit at the efficient end (H-te-058, H-te-050).",
+        "Efficiency rises with age: games older than 366 days have a median percentile of 63, against 33 for the 15 to 42 day group, and the best split in the data is again around 42 days (r=+0.37), matching H-te-001 at 86%.",
+        "Products median price (rho=+0.33, split at 102), complexity (rho=+0.28), max players (rho=+0.25, split at 40) and RPG genre (r=+0.50) are the strongest positive associations; Survival (r=-0.37), Simulation (r=-0.20) and horror-escape loops (r=-0.38) are negative.",
+        "119 games were updated in the last day and moved a median -5 against -2 for the rest, and big fallers include Phantom Forces (-58), Vanguards (-61), Grand Blue (-89) and Eternal Towers of Hell (-90).",
+        "Biggest climbers are young Simulation games updated today: Chop a Tree and Grow an Egg (+169), Grow Wings! (+146), Rideout Gang (+111) and Link Start (+102), consistent with H-te-018 where revenue catches up with players."
+      ],
+      "patterns": [
+        "Pricier catalogues win: dev products above about 100 R$ and passes above 399 R$ both go with better efficiency (H-te-005, H-te-025 at 95%), and today's Dragon Soul RPG sells bundle passes up to 9,999 R$ while Gym Monster lists 39 passes and 149 products.",
+        "Character-art thumbnails go with higher efficiency (H-te-048, 92%) and reward-flex thumbnails with lower efficiency (H-te-029, 95%); Roll for Cars, Throw An Egg Into Space and Golf For Animals all use big-number reward thumbnails and sit in the lower efficiency half.",
+        "Novelty is negatively associated with efficiency (rho=-0.23) and complexity positively (rho=+0.28): proven formats with studio-scale depth monetize better than new ideas, which fits H-te-060 and H-te-013.",
+        "Distance-as-luck and gacha games on the chart today (Cast For Sea Monsters, Fish It!, Mount RNG, Dream Car Collection, Steal an Anime Pack) sell luck multipliers, server boosts and crates, with Steal an Anime Pack and Pixel Z selling almost entirely through developer products.",
+        "Licensed or fandom-adjacent games (Dragon Soul RPG, Pixel Z, Toilet Tower Defense, Heroes: Online World with 38 skin passes) earn on character catalogues, which supports H-te-030 as a speculative pattern."
+      ],
+      "outliers": [
+        {"name": "Heroes: Online World", "note": "630 days old with 78% likes yet third on the efficiency ranking, because 38 skin passes and 98 products priced up to 2,100 R$ draw heavy spending from a small player count."},
+        {"name": "Toilet Tower Defense", "note": "At #9 on Top Earning with 6.3B visits it is both volume and efficiency; its 297+ products and 10,000 gems at 7,499 R$ explain the earnings."},
+        {"name": "Conquer The World WW2", "note": "A 1,211 day Roblox grand-strategy game holding #384 with 43 passes, mostly skins, so a niche audience spends per capita rather than by volume."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "97 games are on Top Trending and 74 are young enough to score; Flood a House (+36), SCP MORPH (+33) and Ability Craft (+31) are the strongest risers, while Run for PS5 Games (-19) and Superhero Ragdoll Engine (-23) fell.",
+        "Throw An Egg Into Space sits at #11 today along with its other three charts, and Draw Me! and Steal a Brainrot re-entered Top Trending among 15 new entries, so old template games continue to resurface.",
+        "Age bands are flat today (median pillar percentile 50 for 0-14 days, 53 for 15-42 and 51 for 43-84), so age alone does not separate trending positions this week.",
+        "Visits is the strongest association (rho=+0.61, within-age +0.62) but is outcome-linked; verified creators (r=+0.36, within-age +0.48) and novelty (rho=+0.25) follow.",
+        "Updated games (18) moved a median -1, the same as the rest, so a same-day update does not by itself lift momentum."
+      ],
+      "patterns": [
+        "Speed passes (r=-0.47), skips (r=-0.31) and tycoon-money mechanics (r=-0.30) all go with weaker momentum, with within-age effects of -0.51, -0.39 and -0.36; this tends to support H-tt-070 and the new skips hypothesis, though q values are around 0.40.",
+        "Weapons and combat tools go with stronger momentum (mech_weapons r=+0.32, within-age +0.28), which agrees with H-tt-064 at 77%.",
+        "Plain gameplay thumbnails show weaker momentum (r=-0.29, within-age -0.52), and text or big numbers show lower positions (r=-0.32), consistent with H-tt-012 at 74% and H-tt-068 at 69%.",
+        "By loop, idle-income tycoons (median percentile 86, n=7) and horror escapes (74, n=5) rank high today while steal-and-defend (19) and obbies (22) rank low; this is why two position tests were added.",
+        "Hide & Block holds Top Trending #22 with 10.9M visits and a 48% like ratio, supporting the idea that divisive hooks can still climb (H-tt-078), and Draw Me! at #6 is a 584-day game returning to the chart."
+      ],
+      "outliers": [
+        {"name": "Hide & Block", "note": "A 43-day destructible hide-and-seek game with only 48% likes but Top Trending #22, likely carried by its Christmas update and a Minecraft-look novelty hook."},
+        {"name": "Draw Me! 🎨", "note": "584 days old and on Top Trending #6, which sits outside the 0 to 4 month pillar; probably a creator-driven or event resurgence."},
+        {"name": "Ability Craft", "note": "A 63-day Action game with 72% likes ranked second on the pillar, an example of combat tools beating like ratio."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "98 games are on Up-and-Coming; Snipe For Animals, Build Outdoor Houses!, Realistic Ragdoll Traps, Grow Wings! and Jupiter Incident: 2011 hold the top spots, all under 30 days old.",
+        "Age 0 to 14 days has the best median percentile (61) while 15 to 42 days has 48, consistent with H-uc-005 at 62%.",
+        "18 new entries today include Bed Brawl, running monkeys, 100% MURDERER, Kidnap Your Favorite Streamer, Build an AI and The Hob, so five of the eighteen are combat or escape styles.",
+        "Skip School! (+57), Adopt and Raise a Baby! (+40) and DON'T BRAKE (+37) are the biggest risers, while Draw Your Zoo (-34) and One Touch Soccer (-30) fell.",
+        "Killstreak FFA (71% likes, 18 days) and Gym Monster (39 passes) sit at the bottom of the chart this week."
+      ],
+      "patterns": [
+        "Weapons or combat tools in hand show the strongest association (r=+0.45, within-age +0.46) and match H-uc-071 at 88%; Bed Brawl, 100% MURDERER and Be a Sniper! support it.",
+        "Update tags in the title go with lower positions (r=-0.43, within-age -0.47), in line with H-uc-079 at 83%; Country Race [UPD] and Killstreak FFA [SEASON 1] are weaker examples.",
+        "Leaderboards (r=-0.29), auto and speed passes (r=-0.26 and -0.25), reward-flex thumbnails (r=-0.24) and text or numbers on thumbnails (r=-0.23) all go with lower positions, though most q values are 0.67 so these may be noise.",
+        "Today's profiles confirm that Up-and-Coming runs on original hooks: the Type Any Superpower prompt game, Build an AI, 100% MURDERER's token twist and the streamer-kidnap premise score novelty 1 to 3, while clones such as Killstreak FFA score 0.",
+        "Median product pricing above 136 R$ shows lower positions among the same age (H-uc-058 at 33%), so cheap, broad catalogues remain the breakout pattern."
+      ],
+      "outliers": [
+        {"name": "100% MURDERER", "note": "23 days old with 97% likes, 109K favorites and no game passes; one token twist on a known murder-mystery template carried it to Up-and-Coming #49."},
+        {"name": "Kidnap Your Favorite Streamer", "note": "Only 70% likes with 119 products, so its breakout is likely driven by the streamer theme and creator traffic rather than quality."},
+        {"name": "Skip School!", "note": "A 13-day story game that rose 57 places with 34 passes, which breaks the 'fewer passes at launch' reading."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Throw An Egg Into Space is on all four charts today (Most Popular #20, Top Trending #11, Up-and-Coming #7, Top Earning #93) at 26 days old with 712K favorites, the clearest example this month of a distance-as-luck game moving through the full chart sequence in under four weeks (H-x-045 raised to 40%).",
+      "Visits, verified creators, pricier catalogues and age recur across charts, but the signs split: high product prices go with dominance and revenue (Most Popular +0.19, Top Earning +0.33) while young breakouts prefer cheaper, plainer pages.",
+      "December is layering Christmas events onto games of every age (Gym Monster, Country Race, Home Front, Chicken Farm, Hide & Block, Toilet TD, Steal or Die), so December entries and climbs are partly a seasonal effect (H-x-078 at 38%).",
+      "No new research file was in analysis/research since the Oct 29 survival and monetization study was already ingested, so no hypotheses were added from research today.",
+      "Today's 60 gameplay profiles (15 per dossier, 4 dossiers) added seven tested hypotheses on update age, pass counts, update cadence, loops, skips and server size, plus four qualitative ones on machine-assembly sims, Skibidi universe games, Dragon Ball-style fighters and historical strategy; gameplay videos were skipped because none of the four queued games had frames."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending 441 entries (median 2 days later); Top Trending to Most Popular 291 (2 days); Up-and-Coming to Top Earning 260 (5 days); Top Trending to Top Earning 234 (4 days); Up-and-Coming to Most Popular 219 (4 days).",
+      "The reverse and slower routes are rarer: Top Earning to Top Trending 122 (9 days), Most Popular to Top Earning 95 (3 days), Top Earning to Most Popular 84 (5 days), Most Popular to Top Trending 26 (11 days) and Top Earning to Up-and-Coming 25 (3 days).",
+      "Totals since tracking began: Most Popular 319 entries, Top Earning 698, Top Trending 772, Up-and-Coming 785, so breakout entries remain the more frequent chart events."
+    ]
+  }
+}
