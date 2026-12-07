@@ -28,7 +28,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -44,5 +44,17 @@ jobs:
         with:
           path: _site
 
+      # GitHub sometimes can't see the just-uploaded artifact for a few seconds ("No artifacts named github-pages
+      # were found"; failed runs on Nov 26, Dec 6 x2, Dec 7). So the first deploy may fail softly, and one retry runs
+      # after a 30-second wait. A real failure still fails the job on the retry.
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
