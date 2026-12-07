@@ -1,0 +1,29 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Young co-op wave-survival loops (Hideout, Road to Area 51, Jupiter Incident) hold higher Top Trending positions than other young games of similar age",
+     "action": "Build a co-op survival loop",
+     "test": {"feature": "loop=wave_survival_coop", "metric": "tt_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Co-op wave-survival loops (Hideout, DON'T BRAKE, Horror One Block) rank higher on Up-and-Coming than other games of the same age",
+     "action": "Pitch survival as co-op",
+     "test": {"feature": "loop=wave_survival_coop", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Shared-vehicle road-trip survival (a station wagon, up to four friends, gas, parts and zombies) is a new co-op hybrid: Cross Country reached Up-and-Coming at 17 days with class passes and level products rather than a collection loop",
+     "rationale": "Cross Country (Q03, 1.2M visits, 77% likes, 26 badges) sits on Up-and-Coming today with first-person dashboard thumbnails. Confirm if more road-trip or shared-car co-op games enter Up-and-Coming over the next weeks; refute if it drops off within two weeks like other curiosity entries."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "Premise mashups of a familiar survival template with a second hook (one-block skyblock plus horror nights and guns) enter Up-and-Coming within a week of launch",
+     "action": "Fuse two proven survival hooks",
+     "rationale": "Horror One Block [GUNS] entered Up-and-Coming at age 7 days with 1.4M visits, 82% likes and 51 one-time supply products. Confirm with more mashup titles entering within 14 days and holding for a week; refute if they fall off quickly or like ratios stay near 80%."},
+    {"chart": "te", "kind": "qualitative", "confidence": 20,
+     "statement": "Very cheap admin-command passes (8 R$) with troll products (fling, explode, nuke server up to 289 R$) can put a template tower obby on a chart, but such games have low complexity and tend to fade",
+     "rationale": "Phonk Admin Slap Tower (29 days, 1.6M visits, 93% likes, complexity 1, novelty 0) entered Up-and-Coming #72 with 10 products and 7 passes. Confirm if similar admin-troll towers stay for more than two weeks or climb Top Earning; refute if they drop out within a week."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "statement": "Pixel-art anime gacha RPGs with a global world boss, guilds and an auction house (Anime Pixel Legends) monetize through gem bundles up to 999 R$ and reach Top Earning within five weeks despite anime-themed games earning below average",
+     "action": "Sell large gem bundles in gacha RPGs",
+     "rationale": "Anime Pixel Legends (32 days, 8.0M visits, 98% likes) is on Top Earning #95 and Up-and-Coming #83 with 38 products including 5,500 gems at 999 R$. Confirm if other anime gacha RPGs with the same set of social and endgame systems rank well on Top Earning; refute if the sub-genre fades at the usual 42-day mark."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-078", "confidence": 42, "note": "Chicken Farm (Update 14), My Satisfying Butter ASMR and Climb and Jump Tower (Frost Festival) all carry December event tags or updates today, so the seasonal layer is still visible across ages."}
+  ],
+  "actions": [],
+  "retire": []
+}
