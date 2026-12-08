@@ -1,0 +1,40 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Young games with a higher median game pass price climb Top Trending faster among games of similar age",
+     "action": "Price passes at 170 R$ or more",
+     "test": {"feature": "passes_median_price", "metric": "tt_mom", "type": "corr", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Young games built around collection indexes (fill-the-album, complete-the-index loops) hold lower Top Trending positions among games of similar age",
+     "action": "Skip the collection index at launch",
+     "test": {"feature": "mech_collect_index", "metric": "tt_pos", "type": "binary", "direction": "-", "strata": "age"}},
+    {"chart": "tt", "statement": "Young games with a leaderboard climb Top Trending faster than games without one",
+     "action": "Add a leaderboard",
+     "test": {"feature": "mech_leaderboard", "metric": "tt_mom", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Games selling storage or slot passes rank higher on Up-and-Coming among games of the same age",
+     "action": "Sell storage and slot passes",
+     "test": {"feature": "pass_storage", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Games with clans or team mechanics rank higher on Up-and-Coming among games of the same age",
+     "action": "Add clans or team play",
+     "test": {"feature": "mech_clans_teams", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Liminal-space and poolrooms aesthetics (Survive the Liminal Train, DONT SLIP) reach Up-and-Coming within a month by wrapping a familiar simple loop (door minigames, a balance obby with a chasing monster) in a distinctive photoreal mood",
+     "action": "Wrap a simple loop in a liminal mood",
+     "rationale": "Both games are about 20-24 days old with 90-95% likes and 4.2K-4.4K votes; Survive the Liminal Train also sits on Top Trending #45. Confirm if more liminal or backrooms titles enter Up-and-Coming in the next weeks with above-median like ratios; refute if they fall off within two weeks."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "statement": "Licensed cartoon IP dropped into a proven genre (SpongeBob Defenders: tower defense with a 995 R$ season pass) enters Top Earning within three weeks of release on modest CCU",
+     "action": "Sell a premium season pass in tower defense",
+     "rationale": "SpongeBob Defenders is 19 days old at Top Earning #456 with 96% likes, one VIP pass and a season pass plus tier skips. Confirm if other licensed-IP launches reach Top Earning at similar ages; refute if they stall below the chart."},
+    {"chart": "te", "kind": "qualitative", "confidence": 20,
+     "statement": "Roblox-run or creator-run event venues selling seat tickets (The Creator Awards 2026: seats up to 25,000 R$) top Top Earning efficiency on tiny CCU, a one-off spike rather than a repeatable model",
+     "rationale": "The Creator Awards 2026 ranks first on efficiency with only 79.5K visits and 534 favorites because the show premieres on 19 Dec; compare with Summer Donations and Simply DONATIONS. Expect it to drop out after the event; a persistent position would indicate a durable ticket market."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "Internet-meme premises (looksmaxxing and mogging in Mog: Ascension) built as full action RPGs with archetype spins, dungeons, ranked 1v1 and 60 badges reach Top Earning within a few months",
+     "action": "Turn a live meme into a full RPG",
+     "rationale": "Mog: Ascension is 65 days old at Top Earning #362 with 85% likes and 11.8K votes, novelty scored 3. Confirm if other meme-RPG hybrids rank on Top Earning at similar ages; refute if meme games fade within 8 weeks like the brainrot clones."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-078", "confidence": 45, "note": "Today's 60 profiles include at least seven Christmas or snow tagged games (Fairy Hide & Seek X-mas maps, On Christmas Night, Kick for Footballers XMAS, Gym Monster XMAS, Cosmic Incremental Christmas, Polish Car Driving event, DONT SLIP Santa skin) on Top Trending, Up-and-Coming and Top Earning."},
+    {"id": "H-x-002", "confidence": 58, "note": "Four more steal-template clones (Steal a Lethal Ape Egg, Steal an Phone, Evolve A Pet, Find A Secret Room) profiled today: all 12-48 days old, entering Up-and-Coming or Top Earning at low efficiency, none with a new loop beyond a theme."}
+  ],
+  "actions": [],
+  "retire": []
+}
