@@ -138,7 +138,10 @@ def cmd_hist_todo(a):
                 for i in d['charts'].get(chart, [])[:n]:
                     first_top.setdefault(d['u'][i], d['date'])
         old_enough = lambda u: u in first_top and (today - dt.date.fromisoformat(first_top[u])).days >= HIST_MIN_AGE
-    missing = [u for u in dict.fromkeys(top) if u not in idx and meta.get(u, {}).get('pl') and old_enough(u)]
+    # "has history" means a rolimons/<u>.json file the site can publish: the index alone also lists games whose history
+    # lived only in the deleted claude.ai artifact (deleted 2026-11-15), and those must be fetched again
+    has = lambda u: u in idx and os.path.exists(os.path.join(ROLI, u + '.json'))
+    missing = [u for u in dict.fromkeys(top) if not has(u) and meta.get(u, {}).get('pl') and old_enough(u)]
     not_listed = set(load(os.path.join(ROLI, 'not_listed.json'), []))  # Grok records games Rolimons has no page for
     missing = [u for u in missing if u not in not_listed]
     listed = None if a.offline else get('https://api.rolimons.com/games/v1/gamelist', ua='roblox-tracker personal research')['games']
