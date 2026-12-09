@@ -1,0 +1,15 @@
+## Q46 · Gym Star Simulator 💪 (universe 6443367640)
+Charts today: Top Earning #450 | Age: 841 days | Genre: Simulation / Incremental Simulator | Max players: 18
+Creator: Group "Gym Simulator Club" | Visits 752.3M | Favorites 7.3M | Likes 92% of 283.0K votes | Updated 2026-12-09
+Game passes (31): SAM 6999; Steelman 6999; Ultra Lucky Hatch 799; Ultra Lucky Aura 799; Rock 599; Double Power 599; Super Lucky Aura 599; Magic Eggs 599; Double Stamina 499; Fast Competition 499; +1 Trainer Equip 499; +2 Bonus Hatch 499
+Developer products (292+): 1 Special Egg 149; 10 Special Eggs 1119; 3 Special Eggs 399; 20% off Spin 39; 30% off Spin 35; 40% off Spin 30; Essential Oil 49; Energy Drink 49; 40 Enchant crystal 99; 400 Enchant crystal 599
+Badges: 20 | Page media: 5 images, 0 videos
+Description: Train, Collect, & Compete in Gym Star Simulator – Roblox's ultimate bodybuilding simulator. Can you become the world’s BIGGEST bodybuilder? 💪 Train your way into a GYM STAR LEGEND 💪 Here's how you do it: 💪 Workout and Lift Weights to Build Muscle & Stamina 🏋️ Boost your Gains with Powerful & Unique Trainers 🐶 Hatch, Collect, and Upgrade 100s of Powerful Pets 🏋🏻‍♀️ Unlock New, Highly Thematic Gyms with Increasingly Powerful Equipment 🥇 Compete in Bodybuilding Competitions to Win Rewards 🚀 Climb the Global Leaderboards and Become the Legend you were Meant to Be! Are you up to the challenge? 📢 LATEST UPDATE 📢 🏷️🦃 NEW EVENT - Black Friday Sale 🦃🏷️ NEW FEATURE Loadouts | NEW Trainer of the Month - Togy | BALANCE Improvements for Stamina Requirements | Pet Collection Improvements | Giftable Auras | and more! 📌COMING DECEMBER 1ST 📌 🎁📅 SPECIAL EVENT - Advent Calendar 📅🎁 Claim free DAILY REWARDS all month long! 🖥️ Play on Desktop, Console, Mobile, and Tablet
+
+## Q47 · [⚔️UPD 6] Roll A Stickman! (universe 10765938934)
+Charts today: Top Earning #461 | Age: 90 days | Genre: Simulation / Incremental Simulator | Max players: 16
+Creator: Group "Ultrain Studios" (94.7K members) | Visits 21.0M | Favorites 82.4K | Likes 96% of 32.6K votes | Updated 2026-12-07
+Game passes (12): VIP 399; XP Boost 349; Gear Hunter 299; Lucky 249; Instant Rerolls 249; Dungeon Sweep 199; Auto Expedition 199; Quick Hands 199; Alchemist 199; Instant Reforge 199; War Drums 149; Auto Raid 149
+Developer products (205): 1 Crate 35; 5 Crates + 5 Pouches 149; 1 Chest + 5 Crates 349; 4 Chests 799; 3 Luck Potions 79; 3 Haste Potions 79; 3 Gilded Potions 99; 3 War Potions 79; 10 Moon Potions 99; 100 Moon Potions 799
+Badges: 0 | Page media: 3 images, 1 videos
+Description: Roll cards to build your ARMY! 🎲 Roll for rare cards ⚔️ Fight enemies 💤 Roll while AFK 🏰 Beat bosses with friends Can you get a VOID card? Codes: RELEASE: 300 rolls, 2 luck potions, 1 haste potion, 1 crate, 5 tomes and 2 trait rerolls. BREW: 3 luck potions, 2 haste potions, 1 gilded potion and 50 rolls. RANKED: 400 rolls, 2 Crates, 8 potions, 10 tomes and 5 trait rerolls . ⭐NEW CODE AT 35000 LIKES! Join community server for updates and rest of the codes!
