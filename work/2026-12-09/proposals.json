@@ -1,0 +1,27 @@
+{
+  "new": [
+    {"chart": "te", "statement": "Racing and driving loops earn a higher Top Earning position for their CCU than other games",
+     "action": "Build a driving or racing game",
+     "test": {"feature": "loop=racing_driving", "metric": "te_eff", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Idle-income tycoon loops rank higher on Up-and-Coming among games of the same age",
+     "test": {"feature": "loop=idle_income_tycoon", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Single-vehicle 'realistic crash' sandboxes (Realistic Train Crashing, Real Plane Damage, Realistic Bike Crashes) enter Up-and-Coming and Most Popular quickly on destruction thumbnails, but each wave fades within weeks (Realistic Plane Crashing fell off both charts today)",
+     "rationale": "Train Crashing (22d), Real Plane Damage (18d) and Realistic Bike Crashes (a Most Popular riser, 15d) are live; Realistic Plane Crashing [UPD 4] fell off Most Popular and Up-and-Coming. Confirmed if the three newer ones also drop within a month; refuted if they hold Most Popular beyond 6 weeks."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Regional-culture vehicle sims (Rojek Simulator for Indonesia, Taxi Sim Berlin, KRM Bike Faster for French mopeds, ARRANCADA for Brazilian drag cars) reach Top Trending or Top Earning with a local language page, local brands and a market or job loop, while English-only global copies are not needed",
+     "rationale": "Four profiled games today use a country-specific premise with localized text (Bahasa, German, French, Portuguese); three are on Top Earning at 305, 26 and 62 days old, one on Top Trending. Test by tagging more localized vehicle games and comparing their Monetization Score with generic vehicle sims."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "action": "Sell a ladder of boost multipliers",
+     "statement": "Products that sell one boost as a long multiplier ladder (Gym 2x to 100x, Speed Boost x2 to x1024) appear on young Top Earning entrants such as Dig to Empty the Desert and Find A Secret Room",
+     "rationale": "Both games carry 130+ developer products built from a doubling ladder; products_median_price and prod_* flags do not capture the ladder shape. A feature counting products that share a name stem would confirm or refute it."},
+    {"chart": "tt", "kind": "qualitative", "confidence": 20,
+     "statement": "Destruction-as-progression clickers (Burn Every Pixel, Dig to Empty the Desert, Fill Pools With Orbeez) pair a satisfying visual loop with simple upgrades and appear on Top Trending or Up-and-Coming in their first month",
+     "rationale": "Burn Every Pixel entered Top Trending (#56) and Up-and-Coming (#20) at 24 days; Orbeez (9d) and the desert digger (17d) followed on other charts. Needs the owner-side retention to see if they last past month two."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-078", "confidence": 52, "note": "Today's 47 profiled games include at least ten with Christmas or winter content (Don't Get Tagged, Build a Brick Set, Mallard Creek, Operation Z-Day, Anime Dimensions, Mog Ascension, Pixel Shinobi, Throw Devil Fruits, Portal TD, Gym Star), across all four charts and games from 22 to 2000 days old."}
+  ],
+  "actions": [],
+  "retire": []
+}

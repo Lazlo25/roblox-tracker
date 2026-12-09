@@ -1,0 +1,87 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "98 games are on Most Popular today (11 new entries, 8 fell off). Steal An Egg (137 days), Brookhaven, Murder Mystery 2, 99 Nights in the Forest, RIVALS and Adopt Me! lead the pillar.",
+        "Games over a year old (n=34) sit at a median pillar percentile of 70, while the 15-42 day cohort (n=29) sits at 50: durability, not freshness, still defines Sustained Dominance.",
+        "Visits (rho +0.52 with days on chart) and favorites are the strongest associations but are outcome-linked, so they describe success rather than explain it. Staleness is the clearest non-outcome signal: days since last update goes with fewer days on the chart (rho -0.35, split near 53 days).",
+        "Hyper Realistic Ragdoll (170.9M visits, 41 days old) and Speed Draw! (1,978 days old, back on the chart) entered today. Realistic Plane Crashing [UPD 4] fell off, and Illegal Bikes, Fake Sick! and Jupiter Incident: 2011 lost 19 to 31 places."
+      ],
+      "patterns": [
+        "Video observations of 14 long-running hits show fast pacing, low HUD density (1-3) and mid polish (3-4) for the pure-gameplay leaders such as RIVALS, while social roleplay titles (Brookhaven, Berry Avenue, Warrior Cats) show almost no HUD at all. This may mean Most Popular rewards either a very clear core action or open-ended social play, with nothing in between.",
+        "Among profiled games, steal_defend_base (median percentile 90), sandbox_physics (81) and incremental_plus1 (81) rank highest, but each is only 2-3 games, so these are speculative.",
+        "Titles with bracket tags go with a shorter peak (r -0.20 with peak position), consistent with tags marking event-driven spikes rather than durable games."
+      ],
+      "outliers": [
+        {"name": "Hyper Realistic Ragdoll", "note": "A 41-day-old ragdoll sandbox with 26 game passes and 149 products that is on Most Popular and Top Earning at once (#16 and #54), contradicting the weak showing of physics sandboxes among young games; its sheer scale (171M visits) and a clean one-line premise are a likely reason."},
+        {"name": "Speed Draw!", "note": "A 1,978-day-old drawing game that re-entered Most Popular and Top Trending the same day, probably from a new-features update (bigger servers, fair voting) rather than a new audience; a likely update-driven return."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "467 games are on Top Earning; 14 are new entries and 15 fell off. The best efficiency belongs to event or donation venues (The Creator Awards 2026, Summer Donations, Simply DONATIONS) and a Club Penguin roleplay.",
+        "Pricier catalogues go with better efficiency: products median price vs Monetization Score rho +0.32 (split near 89 R$) and median pass price rho +0.25 (split near 400 R$).",
+        "Older, more complex and higher-capacity games do better (age rho +0.30, complexity +0.31, max players +0.28), while novelty runs the other way (rho -0.20). Young clones earn less per player than older proven games.",
+        "Big movers include Voxel Magic Battles +162, Bewitched +134, Roll a Username +104 and Pixel Shinobi +86, with Christmas banners on many of them; Phantom Forces fell 59 and Steal A Pet And Ride It! fell 52."
+      ],
+      "patterns": [
+        "RPG genre goes with strong efficiency (r +0.46) while Survival (r -0.38) and the horror_escape loop (r -0.43, median percentile 16) trail; horror games get on charts through novelty but do not monetize per player.",
+        "Today's new entries show three monetization shapes: doubling boost ladders (Dig to Empty the Desert, Find A Secret Room), market and tuning economies (Bike Faster, Arrancada, Taxi Sim Berlin) and weapon or limited-edition passes (Mallard Creek, Operation Z-Day). Ladders and limited items sell without pass-heavy catalogues.",
+        "Title words 'Steal' (r -0.51) and 'Animal' (r -0.32) go with worse efficiency, while 'Life' (+0.46) and 'Defense' (+0.36) go with better, which fits the steal template being a popularity rather than a revenue engine."
+      ],
+      "outliers": [
+        {"name": "Hyper Realistic Ragdoll", "note": "Listed among the weakest on efficiency despite 26 passes up to 1,999 R$ and 149 products: it earns at a high rank but only because its concurrent players are enormous."},
+        {"name": "Operation Z-Day", "note": "A 39-day-old co-op shooter at Top Earning #28 with 16.3M visits and 184 products, mostly operator and weapon unlocks of 49 to 449 R$; unusual for a young game and likely helped by its guild release and Christmas event."},
+        {"name": "Taxi Sim Berlin", "note": "At 305 days old it re-entered Top Earning with a 74% like ratio, so its draw is the realistic taxi loop and German market rather than reception."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "73 of 97 Top Trending games are 0-4 months old and scored. The best momentum belongs to [SEASON 1] Killstreak FFA (+25, 70% likes), Build an AI (+25), Seawater Purifier Tycoon (+24) and Survive the Liminal Train (+23).",
+        "Fifteen games entered today, including Rojek Simulator (40 days), Burn Every Pixel (24 days), Steal an Phone and Chop a Tree and Grow an Egg; eleven fell off.",
+        "Within the same age band, like ratio (+0.30 for position) and median pass price (+0.25) tend to go with higher positions, while descriptions that run long (-0.20) go with lower ones.",
+        "Games updated in the last day (15) moved a median +1 against -1 for the rest, a modest sign that fresh updates help."
+      ],
+      "patterns": [
+        "Ragdoll titles make up 8% of the chart and associate with worse momentum (r -0.26); the physics-sandbox loop (median percentile 34) trails idle_income_tycoon (75) and obby_platformer (70).",
+        "Collection-index mechanics go with lower positions (r -0.35, within-age -0.28), and storage passes with higher (r +0.34), though neither survives multiple-testing correction yet.",
+        "The newest entrants wrap one visual hook around a short loop: burning pixels, throwing devil fruits, hauling orbeez, hair that moves. This may mean novelty of presentation matters more than loop novelty."
+      ],
+      "outliers": [
+        {"name": "[SEASON 1] Killstreak FFA", "note": "Best momentum on the chart with only 70% likes, so momentum is not tied to reception; a new season banner probably drove the surge."},
+        {"name": "TTK Testing [GET THE HELMET]", "note": "Fell 44 places on Top Trending at 226 days old; as an older game its pillar scores are largely irrelevant and an event ending is the likely cause."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "98 games are on Up-and-Coming and 22 are new today, many of them from today's 47 profiled games (Realistic Train Crashing, Hair Sandbox, Build a Bike Park, +1 Cat Evolution, Jupiter Incident keys, 100 Miles down the Rails, Hyper Goal).",
+        "Update cadence is by far the strongest signal: updates per week vs position rho +0.61 (within-age +0.59, split near 2.6 a week). Days since update also goes with worse positions (rho -0.20).",
+        "Games updated in the last day (12) fell a median 10.5 places against 4.5 for the rest, so freshly updated games are not climbing the same day; the cadence effect is cumulative.",
+        "Biggest risers: Control Time +54, MudRider +36, Clean a Pool +35 and DONT SLIP +31; biggest fallers: Get Your First Car, Draw My Avatar and Decorate a Dorm Room (all -30 or worse)."
+      ],
+      "patterns": [
+        "Physics-sandbox games are the largest loop group (17 on the chart) but sit at a median percentile of 36, while wave_survival_coop (77) and idle_income_tycoon (86) rank much higher; the ragdoll and crash wave is crowded rather than strong.",
+        "Storage passes (r +0.42), revive products (+0.29) and a mixed thumbnail style (+0.34) go with higher positions within age, and heavy page galleries or collection-index mechanics go with lower ones.",
+        "Thumbnails today use big odds numbers (1 in 998 billion) on roll games and destruction art on crash sandboxes; gameplay screenshots remain the safer choice for beginners."
+      ],
+      "outliers": [
+        {"name": "MINI MINI.EXE PRISON RUN! (Obby)", "note": "A template obby (51 votes, 63% likes, last updated 15 days ago) at #53 on Up-and-Coming at 15 days old, likely driven by the mini.exe horror meme and a 50% off sale rather than gameplay depth."},
+        {"name": "Hyper Goal", "note": "A shrinking-arena soccer game at 61% likes with 47.7K favorites at 15 days old; the arena mechanic and daily updates may explain its position despite poor reception."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Visits, favorites and verified creators recur across charts but are outcome-linked; pricing splits again: pricey catalogues go with revenue (Top Earning products median rho +0.32) while Up-and-Coming rewards update cadence (rho +0.61).",
+      "Today's 47 gameplay profiles added six new hypotheses: two tested (racing and driving loops on Top Earning, idle-income loops on Up-and-Coming) and four qualitative (single-vehicle crash waves fading, regional-culture vehicle sims, boost-multiplier ladders, destruction-as-progression clickers).",
+      "Christmas and winter content appears in at least ten of today's 47 profiled games on all four charts, so entries and climbs remain partly seasonal (H-x-078 raised to 52%).",
+      "Physics-sandbox games dominate the new Up-and-Coming entries (ragdolls, train and plane crashes, hair, bike builds) yet rank low within the chart, suggesting a crowded template wave rather than a breakout engine; no new research file was found in analysis/research and the Oct 29 file stays ingested.",
+      "The four gameplay-video folders queued (Dragon Adventures and three more) still had no frames, so no videos were labeled today."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending 462 entries (median 2 days later); Top Trending to Most Popular 306 (2 days); Up-and-Coming to Top Earning 272 (5 days); Top Trending to Top Earning 247 (4 days); Up-and-Coming to Most Popular 229 (4 days).",
+      "Slower or rarer routes: Top Earning to Top Trending 124 (9 days), Most Popular to Top Earning 100 (3 days), Top Earning to Most Popular 88 (5 days), Most Popular to Top Trending 26 (11 days) and Top Earning to Up-and-Coming 26 (3 days).",
+      "Totals since tracking began: Most Popular 334 entries, Top Earning 741, Top Trending 804, Up-and-Coming 830."
+    ]
+  }
+}
