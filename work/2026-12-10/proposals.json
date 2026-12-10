@@ -1,0 +1,62 @@
+{
+ "new": [
+  {
+   "chart": "te",
+   "statement": "Games built around clans or teams earn a higher Top Earning position for their CCU than games without team mechanics",
+   "action": "Add clans or team play",
+   "test": {
+    "feature": "mech_clans_teams",
+    "metric": "te_eff",
+    "type": "binary",
+    "direction": "+"
+   }
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "Niche-hobby simulations built on a real pastime (waterfowl hunting in Mallard Creek, lowered cars with bass in Low & Loud Cars, Thai farming machinery in Baan Din Dee) reach Top Earning or Up-and-Coming within a month by selling hobby-specific gear, licences and limited editions",
+   "action": "Sell hobby-specific gear and limited editions",
+   "rationale": "Today's profiles: Mallard Creek (25d, #360 Top Earning, limited-edition timber pass 899 R$, ammo and licence products), Low & Loud Cars (28d, #471, hydraulics, bass and neon passes) and Baan Din Dee (26d, Up-and-Coming #96 with a single pass). Confirm if more hobby sims under 60 days enter Top Earning with 8+ gear passes; refute if they cluster at the bottom of Top Earning efficiency."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 20,
+   "statement": "Mobile and indie puzzle formats ported to Roblox (Fill The Glass, a Happy Glass clone) can enter Up-and-Coming despite like ratios under 40%, because visits arrive faster than the audience can judge the game",
+   "rationale": "Fill The Glass is 14 days old with 1.5M visits and 38% likes of 920 votes yet sits at Up-and-Coming #70; Count Your Steps (58%) and Make A Cookie! (58%) show the same pattern. Would be refuted if low-like-ratio young games drop off within a week; the like_ratio association with uc_pos (+0.27) points the other way within the chart."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Ragdoll and destruction sandboxes that add a progression layer (weapon tiers unlocked by kills, a daily leaderboard, 100 nights of survival, 20 unlockable gears) sell 80+ developer products and 14 to 28 passes, yet still rank low within Up-and-Coming",
+   "action": "Tie sandbox weapons to kill-based tiers",
+   "rationale": "Today's profiled sandboxes (Crazy Ragdoll Physics 25 passes, Ragdoll Crime City 28 passes and 141 products, Ragdoll Insanity 81 products, Ragdoll Spawner 100 products, Realistic Destruction Sandbox 13 badges) show heavy catalogues but Up-and-Coming positions between #44 and #96. Tracker data that would confirm it: product counts versus uc_pos among sandbox_physics games; the ragdoll title keyword stays at r -0.41."
+  }
+ ],
+ "qualitative_updates": [
+  {
+   "id": "H-x-033",
+   "confidence": 38,
+   "note": "Two more profiled games use the hourglass icon: CASER shows NOW and Burn Every Pixel shows SOON as thumbnail teasers."
+  },
+  {
+   "id": "H-x-030",
+   "confidence": 25,
+   "note": "Cubeyard Minigames (Skyblock/One Block, Up-and-Coming #56) and LifeSteal PVP (Minecraft-style, #84) are two more block-game recreations entering in the same week, still at mid-to-low positions."
+  },
+  {
+   "id": "H-x-039",
+   "confidence": 44,
+   "note": "Seven ragdoll or destruction sandboxes are among today's 38 new profiles, all between 14 and 30 days old, consistent with newest entrants replacing older clones."
+  },
+  {
+   "id": "H-x-091",
+   "confidence": 25,
+   "note": "Baan Din Dee (Thai farming and excavators, Up-and-Coming #96) and Moped Drag (Southeast Asian moped drag culture, Top Earning #272) add two regional-culture vehicle titles."
+  }
+ ],
+ "actions": [],
+ "retire": []
+}
