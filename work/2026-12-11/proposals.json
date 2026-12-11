@@ -1,0 +1,38 @@
+{
+ "new": [
+  {"chart": "te", "statement": "Games with more badges (deeper achievement and goal systems) earn a higher position for their CCU",
+   "test": {"feature": "badges_n", "metric": "te_eff", "type": "corr", "direction": "+"}},
+  {"chart": "uc", "statement": "Games with a page video rank higher on Up-and-Coming among games of the same age",
+   "test": {"feature": "has_video", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+  {"chart": "uc", "statement": "Thumbnails showing big numbers or reward amounts rank higher on Up-and-Coming among games of the same age",
+   "action": "Show a big reward number in the thumbnail",
+   "test": {"feature": "thumb_text_numbers", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+  {"chart": "tt", "statement": "Higher novelty scores go with faster Top Trending momentum among games of similar age",
+   "test": {"feature": "novelty", "metric": "tt_mom", "type": "corr", "direction": "+", "strata": "age"}},
+  {"chart": "x", "kind": "qualitative", "confidence": 35,
+   "statement": "Hands-on assembly of real machines, building a PC for AI training or an engine part by part, is a breakout theme that rewards complexity",
+   "action": "Let players assemble real machines",
+   "rationale": "Build an AI (27 days) is on Up-and-Coming, Top Trending and Top Earning (+119 today) and newly on Most Popular with 7.7M visits; Advanced Engine Simulator (13 days, 24 part slots, dyno leaderboards, 95% likes) entered Up-and-Coming at #80. Confirm if more build-a-machine games enter two or more charts within five weeks; refute if they stay on Up-and-Coming only. Complexity already tests positive on Top Earning."},
+  {"chart": "x", "kind": "qualitative", "confidence": 30,
+   "statement": "Anime summon-and-raid team RPGs in pixel art can reach all four charts within five weeks",
+   "rationale": "Anime Pixel Legends (36 days, 75.7M visits, 94% likes on 93.9K votes) is Top Earning #8, Top Trending #3 and Most Popular #59 today with gem packs up to 999 R$, bundles up to 1,499 R$ and a RPG genre that already tests well on Top Earning; Pixel Shinobi (55 days) shares the template at Top Earning #243. Confirm if a third pixel-gacha game enters Top Earning inside 60 days; refute if the template stays below #200."},
+  {"chart": "x", "kind": "qualitative", "confidence": 25,
+   "statement": "The egg-steal template survives by fusing with a meme or sport hook: Huss For Eggs adds basketball dribbling as a second currency loop and entered Up-and-Coming at #47",
+   "rationale": "Huss For Eggs (21 days, 1.4M visits, 135.6K favorites, 79% likes, 139 products) and Frost Evolution (27 days, 123.2K favorites, treadmill product ladder) enter Up-and-Coming despite H-uc-066 (steal mechanics rank lower). Confirm if fused clones outrank pure clones within age bands; refute if they fade within two weeks like earlier clones."},
+  {"chart": "x", "kind": "qualitative", "confidence": 25,
+   "statement": "Realistic sport-vehicle sims with a full career layer (dirt bikes, motocross) reach Up-and-Coming within ten days even with a poor like ratio",
+   "action": "Add a career mode to vehicle sims",
+   "rationale": "MX Zero (10 days, 32 tracks, 22 bikes, career and ranked, 1.2M visits) entered Up-and-Coming #66 at 50% likes with pass bundles up to 1,499 R$. Extends H-x-010. Confirm if it climbs on Top Earning within two weeks; refute if likes below 60% pull it off the chart."}
+ ],
+ "qualitative_updates": [
+  {"id": "H-x-092", "confidence": 28, "note": "Advanced Engine Simulator, Fishing Universe and Lifeguard Sim today are further hobby or job simulations that enter the breakout charts; Lifeguard Sim (33.4M visits) already left Top Trending but stays on Top Earning and Most Popular."},
+  {"id": "H-x-010", "confidence": 56, "note": "MX Zero (realistic dirt bikes, vehicle passes up to 1,499 R$) entered Up-and-Coming and Simple Drift (13.0M visits, 55 days) holds Top Earning #462, adding two more vehicle-sim examples."},
+  {"id": "H-x-043", "confidence": 45, "note": "Realistic Ragdoll Boxing (25 days, 95% likes on 16.3K votes, 2.6M visits) sits at Up-and-Coming #92 and holds up, while Ragdoll Track n Field (65% likes) sits #81; boxing keeps the more durable like ratio."},
+  {"id": "H-x-078", "confidence": 58, "note": "More than ten of today's 39 profiled games advertise Christmas or winter events or daily advent doors (Huss For Eggs, Simple Drift, Lifeguard Sim, Adopt Me, Gym Star, Mechs vs Kaiju, RUSH, Pixel Shinobi), so seasonal updates keep layering onto every chart."},
+  {"id": "H-x-004", "confidence": 40, "note": "Anime Pixel Legends at 36 days appears on Top Earning, Most Popular and Top Trending at once and Build an AI (27 days) is on all four charts, two more cases of a week 3-5 sweep."},
+  {"id": "H-x-093", "confidence": 24, "note": "Low like ratios keep appearing among young chart entrants (MX Zero 50%, Hyper Goal 64%, obby but you get tinier 62%), consistent with traffic outrunning reception."},
+  {"id": "H-x-011", "confidence": 48, "note": "Huss For Eggs and Frost Evolution still enter Up-and-Coming in their third and fourth weeks, so the fade is not yet visible for fused clones."}
+ ],
+ "actions": [],
+ "retire": []
+}
