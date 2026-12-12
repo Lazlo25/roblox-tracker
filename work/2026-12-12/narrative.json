@@ -1,0 +1,91 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "97 games are on Most Popular today (4 new entries, 5 fell off). Steal An Egg (140 days), Brookhaven, Murder Mystery 2, 99 Nights in the Forest, RIVALS and Snipe For Animals (28 days) lead the pillar.",
+        "The age curve is unchanged: games over a year old (n=32) sit at a median pillar percentile of 73 against 49 for the 15-42 day cohort (n=33), and the 123-365 day band is again the weakest at 31 (n=9), so the mid-life trough hypothesis (H-mp-009) still holds.",
+        "Days since update is the clearest cause-neutral signal: rho -0.40 against days on chart, with the best split near 55 days. Visits (+0.52) and group size (+0.36) are the strongest associations but are outcome-linked, and verified creators hold more days (r +0.29).",
+        "Roburbia (+27, Well-being update), Cross Country (+26), Dandy's World (+20, v1.1.0 Christmas) and Driving Empire (+19, Air update on Dec 11) rose most; Troll Grab Tower (-24), Stay the Night (-22) and Barber Empire (-19) fell most. Three of the four biggest risers shipped a major update within a day, but the seasonal layer (H-x-078) also explains part of this."
+      ],
+      "patterns": [
+        "Median game-pass price above 149 R$ (H-mp-001) is the best-supported tested hypothesis here at 80% and strengthened from 77%; all-caps titles (H-mp-002) weakened to 45%, so that one should be read as unproven.",
+        "Among profiled games steal_defend_base (median percentile 89, 3 games) and racing_driving (70, 3 games) rank highest, while horror_escape (30, 14 games) and obby_platformer (29, 5 games) rank lowest; only the horror figure has a usable sample.",
+        "The 14 video observations show low HUD density (1-2) for roleplay leaders such as Brookhaven and Berry Avenue and fast pacing for action leaders such as RIVALS and Evade, while progression games such as Blox Fruits carry a dense HUD (5). This may mean durable games have either one obvious action or open-ended social play; it is speculative with so few videos.",
+        "Today's four new entries are two job or town simulations (a Thai village sim and Clean a Pool), a liminal horror (DONT SLIP) and an AI fashion-judge roleplay that is already the weakest on the pillar (79% likes), consistent with H-uc-006 on like ratio."
+      ],
+      "outliers": [
+        {"name": "Steal An Egg", "note": "Leads the pillar at 140 days with 138 dev products and only 2 passes, so a template loop can hold the top without a high-priced pass, which cuts against the pass-price hypothesis."},
+        {"name": "Brookhaven", "note": "Roleplay with no visible HUD or goals in its trailer yet #2 on Most Popular at 2,426 days: a social-hub game sustained by community, a huge group (13.3M members) and constant updates (Kids update) rather than by progression."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "474 games are scored on Top Earning today with no new entries and 4 that fell off. The best monetization scores belong to The Creator Awards 2026 (seat tickets), donation hubs (Summer Donations, Simply DONATIONS, Just Donate) and Dinosaur Simulator, all small-CCU or very old games.",
+        "Median dev product price above 79 R$ remains the strongest cause-neutral association (rho +0.32 for efficiency, split at 79), followed by complexity (+0.30), age over about 45 days (+0.25) and server size of 50 (+0.24).",
+        "By loop, tower_defense (n=18, median percentile 76) and story_adventure (n=12, 86) lead, while horror_escape (n=26, 17), party_minigames (7, 23) and steal_defend_base (10, 24) trail. RPG as a genre is +0.47 and Survival -0.38, both tested hypotheses at high confidence.",
+        "Today's profiled earners cluster in three monetization shapes: tower defense with crate, gem and unit currency (Toilet Tower Defense #6, TDS #31, Garden Tower Defense #202), vehicle sandboxes with 290-749 R$ spawn-slot or pack passes, and RPGs with reroll or scroll products (Link Start #67, Pixel Shinobi #242, RENPO #258)."
+      ],
+      "patterns": [
+        "Gift twins of passes and products ([GIFT] versions) appear in Brookhaven, Southern Mudding, American Plains Mudding, Young Street and Fist Fight Arena, and limited-time or dated items (Shinobi Pack until Dec 21, the Jinchuriki banner until Dec 24, the Holiday Fastpass) appear in four earners. Both are speculative until a feature can test them.",
+        "Like-goal code ladders (next code at 12,500, 25K, 20K or 6,000 likes) show up on seven profiled games and fit H-te-009 on redeem codes at 95%, though the causal story runs through like ratio rather than revenue.",
+        "Complex, studio-scale games dominate the high end (RIVALS, Operation Z-Day, Driving Empire, Creatures of Sonaria all rate complexity 5), matching H-te-013 at 95%, and novelty stays negatively tied to efficiency (rho -0.19), so proven templates still monetize better than new ideas.",
+        "Licensed or meme IP earns beyond launch: Sonic Speed Simulator (an incremental simulator) holds #133 with a 300+ product catalog and Toilet Tower Defense is #6 at 1,274 days, so licensed or meme IP may soften the penalty on incremental templates seen in the '+1 titles earn less' hypothesis (H-te-004, 79%)."
+      ],
+      "outliers": [
+        {"name": "Fling Things and People", "note": "Weakest on the pillar: 2,005 days old, 409 days since its last update, only 6 products and a plain default look, so it draws players without a monetization layer."},
+        {"name": "Sonic Speed Simulator", "note": "An incremental simulator that might be expected to rank lower under the template penalty of H-te-004 but earns #133 thanks to licensed characters, 15 passes and Sonic bundles of 299 to 2,999 R$."},
+        {"name": "Road to Area 51", "note": "A 27-day co-op survival game that is strong on Up-and-Coming but weak on Top Earning efficiency, a typical case of reach arriving before spending, as in H-x-003."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "95 games are on Top Trending and 76 are scored on momentum (games up to 4 months old). Real Plane Damage (+27, 21 days, 50 passes), Build Your Dreams (+23), +1 Cat Evolution (+21) and Build a Bike Park (+13) rose most; Math Glass Bridge (-23, 46% likes) and Rojek Simulator (-24) fell most.",
+        "Fourteen games are new to the chart, including Ragdoll Soccer, Ragdoll Restaurant, Raise a Baby Christmas, Berry Avenue (1,800 days) and Make Anything! (96 days), so older roleplay games re-enter with seasonal or hot-trend updates, not only new launches.",
+        "Within-age associations remain modest: visits +0.54 on position (outcome-linked), like ratio +0.28 on momentum, updates per week +0.27 and median pass price +0.30 on position; most carry q around 0.44 and should be read as weak.",
+        "Daily rewards in the description go with weaker momentum (r -0.44, 12 games, q 0.44) and creature mechanics with stronger momentum (+0.42, 12 games), both small samples."
+      ],
+      "patterns": [
+        "The Build keyword has r +0.61 on this chart (5% share: Build Your Dreams, Build a Bike Park, Build a Queen) while Ragdoll (10% share) has r -0.33, so ragdoll volume crowds the chart without adding momentum.",
+        "Crash and destruction physics (Real Plane Damage at 50 passes) climb fastest among sandbox_physics games (9 games, median percentile 64), though this mixes with the Christmas update layer.",
+        "Reward-flex thumbnails (H-tt-006, 74%) and high like ratios (H-tt-004, 74%) remain the two supported creative levers; today's profiled +1 Kick a Ball and Grow Every Bite 2 both lean on big x1000 and +9.8B numbers and are strong on other charts.",
+        "Make Anything! at 95% likes sells hint packs to stuck players and ships new things every Friday, a combine-and-discover format that is speculative but new to the chart."
+      ],
+      "outliers": [
+        {"name": "Real Plane Damage [CRASH PHYSICS]", "note": "Best on the pillar with 50 game passes (against H-tt-081 that more than two passes launch lower); likely a mix of the crash-physics wave and heavy pass content for a 21-day-old game."},
+        {"name": "Math Glass Bridge 📚", "note": "Fell 23 places at 46% likes, the lowest like ratio in the cohort, which fits H-tt-004 and the earlier note that glass-bridge variants burn out fast."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "96 games are on Up-and-Coming with 21 new entries and 21 that fell off, the highest churn of any chart. Snipe For Animals, Road to Area 51, Clean a Pool!, DONT SLIP, Flood a House and Cross Country lead the pillar.",
+        "Ragdoll Restaurant (+86, 16 days, after a VEHICLES update), Advanced Engine Simulator (+51, 14 days), One Block Horrors [GUNS] (+38, 8 days) and Hammer Million Nails (+32) rose most; LETHAL APE MORPH (-59), Realistic Train Crashing (-39) and Unstable SMP FFA (-38) fell most.",
+        "Update cadence is the strongest cause-neutral signal at rho +0.50 within-age (+0.47), followed by survival mechanics (+0.45), like ratio (+0.29), weapons (+0.30, within-age +0.42) and double-reward passes (+0.27). Solo loops (-0.34) and update tags in the title (-0.31) trail.",
+        "Median pillar percentiles by loop: simulation_job 69 (12), horror_escape 71 (8), party_minigames 70 (7) and sandbox_physics 46 (16, the biggest group), while incremental_plus1 sits at 26 (6) and roleplay_social at 26 (4)."
+      ],
+      "patterns": [
+        "Newcomers include +1 Build a Queen (13 days), Eat 1 Million Cookies (32 days, 98% likes of 31.3K votes), Ragdoll Prison (10 days), Sneaky Thief, Decorate a Dorm Room and Fill Pools With Orbeez, a mix of everyday-job and theme-reskinned templates; H-uc-009 on job simulations strengthened to 69%.",
+        "Ragdoll titles are 12% of the chart yet carry r -0.24, so the ragdoll wave fills slots (Ragdoll Prison, Ragdoll Reactor, Ragdoll Streets, BRUTALIZE RAGDOLLS) without every entry climbing.",
+        "Achievement badges (H-uc-008, 83%) and high like ratios (H-uc-006, 85%) remain the best-supported tested hypotheses; today's profiles show Sneaky Thief with 30 badges and Eat 1 Million Cookies with 3 and 98% likes.",
+        "Videos on the page are rare: only a few young games carry one (Eat 1 Million Cookies, Bed Battles, Make Anything!, Voxel Element Arena), so this remains a speculative signal."
+      ],
+      "outliers": [
+        {"name": "Ragdoll Prison", "note": "At 10 days it sits at #61 with a 51% like ratio and a single-player loop, countering both the like-ratio and solo-penalty hypotheses; its physics hook may outweigh both for now (Confounder: launch-week traffic)."},
+        {"name": "Eat 1 Million Cookies", "note": "No game passes but 72 products and 98% likes of 31.3K votes at #55, so reach here is driven by a viral eating-growth hook plus a Christmas part 2, not by pass pricing."},
+        {"name": "+1 Build a Queen", "note": "A fashion reskin of the +1 gate runner at #38 after 13 days with 75% likes, against H-uc-003 that +1 incrementals rank lower; the fashion theme and rival-race twist may explain it."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Visits, favorites and like ratio recur across charts but are outcome-linked; pricing splits again, with pricier catalogues going with revenue efficiency (Top Earning product median rho +0.32) while update cadence leads Up-and-Coming (rho +0.50, within-age +0.47) and appears on Top Trending (+0.27).",
+      "Today's 55 gameplay profiles produced four new tested hypotheses (weekly update day on Most Popular, boss or raid games on Top Earning, codes on Top Trending, live events on Up-and-Coming), six new qualitative ideas (combine-and-discover crafting, dated shop items, spawn-slot passes with gift twins, fashion gate runners, like-goal code ladders, single-player ragdoll prison sims) and four moved ones.",
+      "23 of the 55 profiled games run Christmas or winter events, so the seasonal layer now spans all four charts (H-x-078 up to 62%).",
+      "No new file was found in analysis/research (the 2026-10-29 file remains ingested), and the four video folders (Dragon Adventures, Creatures of Sonaria, Sol's RNG, Basketball: Zero) still have no frames, so no videos were labeled today."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending 482 entries (median 2 days later); Top Trending to Most Popular 315 (3 days); Up-and-Coming to Top Earning 284 (5 days); Top Trending to Top Earning 255 (4 days); Up-and-Coming to Most Popular 238 (4 days).",
+      "Slower or rarer routes: Top Earning to Top Trending 126 (9 days), Most Popular to Top Earning 103 (2 days), Top Earning to Most Popular 90 (5 days), Most Popular to Top Trending 26 (11 days), Top Earning to Up-and-Coming 26 (3 days) and Top Trending to Up-and-Coming 1 (1 day).",
+      "Totals since tracking began: Most Popular 343 entries, Top Earning 764, Top Trending 833, Up-and-Coming 866."
+    ]
+  }
+}
