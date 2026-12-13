@@ -1,0 +1,94 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "97 games are on Most Popular. Today's snapshot lists no new entries, exits or risers, which probably reflects the snapshot-only data source on this run, so movement findings are skipped for this chart. Steal An Egg (141 days), Brookhaven, Murder Mystery 2, 99 Nights in the Forest, RIVALS and Snipe For Animals (29 days) lead the pillar.",
+        "The age curve holds: games over a year old (n=32) sit at a median pillar percentile of 73, the 15-42 day cohort (n=30) at 51, and the 85-122 and 123-365 day bands at 30 and 31, so the mid-life trough (H-mp-009) still looks real.",
+        "Days since update remains the clearest cause-neutral signal (rho -0.40 against days on chart, best split near 56 days); visits (+0.51) and group size (+0.35) are stronger but outcome-linked. Verified creators hold more days (r +0.28).",
+        "Two of today's profiled games are on this chart and both fit the pass-price hypothesis: Throw An Egg Into Space (#11, 33 days, median pass 199 R$) and Cross Country (#50, 23 days, median pass about 164 R$), both above the 149 R$ split (H-mp-001, 80%)."
+      ],
+      "patterns": [
+        "Among profiled games steal_defend_base (median percentile 89, 3 games), racing_driving (70, 3) and sports_competitive (65, 5) rank highest, while horror_escape (30, 14 games) is the only weak loop with a usable sample; a new tested hypothesis now checks the horror gap directly.",
+        "A high favorite rate per visit goes with lower positions (rho -0.35 on position), which fits big evergreens converting fewer visits into favorites; Throw An Egg Into Space is a counter-case with 1.7M favorites at 59.6M visits at only 33 days.",
+        "The 14 video observations show low HUD density (1) for Brookhaven and RIVALS, fast pacing for action leaders (RIVALS, The Strongest Battlegrounds), and a dense HUD (5) only for progression RPGs such as Blox Fruits; with so few videos this is speculative. The four video folders on the videos branch still have no frames, so no new videos were labeled today.",
+        "Median product price has a weak positive link with days on chart (rho +0.17, best split 350 R$); Most Popular is the least monetization-driven chart."
+      ],
+      "outliers": [
+        {"name": "Steal An Egg", "note": "Leads at 141 days with 138 dev products and only 2 passes, so a template loop can hold the top without a high pass price (cuts against H-mp-001)."},
+        {"name": "Brookhaven", "note": "A roleplay town with no visible HUD, goals or currency in its trailer; durable social play needs neither dense UI nor a progression bar."},
+        {"name": "Slay or Nay 💅 AI Fashion Judges", "note": "Weakest on the pillar at 52 days with 80% likes and 123 products, consistent with the like-ratio and mid-life findings."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "476 games are scored on Top Earning with 17 new entries and 15 that fell off. The best monetization scores belong to The Creator Awards 2026, donation hubs (Summer Donations, Simply DONATIONS, Just Donate) and Dinosaur Simulator, all small-CCU or very old games.",
+        "Survive the Killer (+133), LifeSteal PVP (+115, 17 days), Build a Bike Park (+90), Da Hood (+84) and World // Zero (+80) rose most; Break and Steal an Egg (-72), Dinosaur Simulator (-60) and KNIFE DUELS (-57) fell most.",
+        "Median product price (rho +0.29, split near 89 R$), complexity (+0.29), RPG genre (r +0.46) and bracket tags in the title (+0.26) are the strongest cause-neutral associations; Survival genre (-0.34) and horror_escape loops (-0.41) trail.",
+        "Today's new entries include SCASE (a CS2-style case-opening game, 36 days, 149 products), Start A Cheese Farm (56 days), Toilet Masters Tower Defense (55 days, 97% likes) and ANIMEMON, so young games do reach this chart in their second month."
+      ],
+      "patterns": [
+        "By loop, story_adventure (median percentile 75, n=11), roleplay_social (74, 52), tower_defense (73, 17) and racing_driving (72, 31) lead; horror_escape (16, 27), party_minigames (22, 7) and steal_defend_base (26, 11) trail.",
+        "Four profiled earners monetize almost entirely through developer products rather than passes: Steal an Anime Pack (0 passes, 299+ products, #127), Phantom Forces (0 passes, 300+ products, #376), Morph World (0 passes, 204 products, #317) and 13 Days to Escape (0 passes, 20 products, #139); this is consistent with the weak no-passes hypothesis (H-te-062, 41%) and a new product-catalog-size hypothesis tests it directly.",
+        "Premium catalog prices recur: West Malaysia Driving sells packs up to 6,579 R$, Anime Nexus RNG has 16 passes and 296+ products, and The Survival Games lists passes at 799 and 499; this lines up with the pricing hypotheses H-te-005 and H-te-025 at 95%.",
+        "Pet and egg games earn less per player in general (H-te-002), yet Throw An Egg Into Space is #30, Fish It #49 and Steal an Anime Pack #127; the egg template looks strong on reach and mixed on revenue, as H-x-002 says."
+      ],
+      "outliers": [
+        {"name": "Throw An Egg Into Space", "note": "A 33-day pet and egg game at #30 with 59.6M visits, against a 95% pet-egg penalty; huge visit volume rather than per-player spend probably explains the position."},
+        {"name": "99 Seconds To Survive", "note": "A survival-genre game (a 95% penalty) at #462 with only 10 products and three passes, probably held up by an asymmetric-horror audience rather than spending depth."},
+        {"name": "Phantom Forces", "note": "At 4,122 days with no passes, 300+ Robux-denominated products it shows that very old combat games earn through simple currency products."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "96 games are on Top Trending and 75 are scored on momentum (games up to 4 months old). Make Anything!, Real Plane Damage, Build Your Dreams, Ragdoll Restaurant, Think Fast! Word Duel and Build an AI lead the pillar; Pet Simulator 99 (+22, 1,772 days) and Make Anything! (+22) rose most.",
+        "Thirteen games are new to the chart, including Fisch (1,005 days), +1 Build a Queen, Technical Ragdoll MMA, Jujutsu Ragdoll and Be a Hitman (161 days, 43% likes), so older games re-enter on seasonal updates; Be a Hitman is older than the scored window and its 43% like ratio is the lowest among today's profiled games.",
+        "Within-age associations are modest: visits +0.67 (outcome-linked), like ratio +0.37 on position and +0.25 on momentum, favorites +0.44, update cadence +0.23; nearly all carry q around 0.28-0.48 and should be treated as weak.",
+        "Update tags in the title go with lower positions (r -0.35, within-age -0.52, 13 games) and the Build keyword has r +0.51 (6% share), while Ragdoll (12% share) has r -0.30, so ragdoll titles crowd the chart without adding momentum."
+      ],
+      "patterns": [
+        "By loop, idle_income_tycoon (median percentile 89, 3 games), merge_upgrade (100, 1) and simulation_job (75, 7) lead on small samples, while sports_competitive (8, 3) and roleplay_social (19, 1) trail.",
+        "Coop social play (r +0.34 on position, within-age +0.19) and creature mechanics (+0.35 on momentum, 15 games) lean positive and daily rewards (-0.35) and collection indexes (-0.35) lean negative; all have q near 0.48.",
+        "Today's profiled new entries (Technical Ragdoll MMA, Jujutsu Ragdoll, Be a Hitman) are combat or physics games with 43-74% likes, so Top Trending entry does not require a high like ratio even if momentum later does (H-tt-004, 74%).",
+        "Real Plane Damage (50 passes) and Ragdoll Restaurant lead among sandbox_physics games (10 games, median percentile 52), mixed with the Christmas update layer."
+      ],
+      "outliers": [
+        {"name": "Pet Simulator 99", "note": "Rose 22 places at 1,772 days with a Christmas update, so seasonal refreshes can beat the early-momentum pattern for old games."},
+        {"name": "Be a Hitman", "note": "A 161-day, 43% likes game that entered Top Trending at #71 with a bouncing-bullet puzzle hook; a likely one-off from a trending video rather than a pattern."},
+        {"name": "Make Anything!", "note": "Tied for the top riser at 97 days and 96% likes; this goes against the 'older than 6 weeks climbs more slowly' hypothesis (H-tt-001) and may rest on its Friday update cadence."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "97 games are on Up-and-Coming with 13 new entries and 12 that fell off. Snipe For Animals, Road to Area 51, DONT SLIP, Clean a Pool!, Ragdoll Restaurant and Throw An Egg Into Space (#6, 33 days) lead the pillar; Tentacle Monster Playground (#94) is the weakest.",
+        "+1 Build a Queen (+27, 14 days), Ragdoll Trampoline Park (+17), Ragdoll Reactor (+17) and Fill Pools With Orbeez (+14) rose most; Realistic Ragdoll Soccer (-14) and Skip School! (-21) fell most.",
+        "Update cadence is the strongest cause-neutral signal (rho +0.52, within-age +0.51, split near 5.6 updates a week), followed by verified creators (+0.40), like ratio (+0.26) and recency of update (-0.25 on days since update).",
+        "Eight of the 13 new entries were listed in today's report; three are horror (Do Not Fart, Ink., The Hob) and the rest are story, school-fire, Santa job, minigame and Frost Evolution egg games."
+      ],
+      "patterns": [
+        "Collection indexes (r -0.40), cosmetic passes (-0.38), character-art thumbnails (-0.30) and competitive-core loops (-0.33) trail; group-join calls to action (+0.43, 10 games, q 0.25) and weapons mechanics (+0.27) lean positive but are small samples.",
+        "By loop, idle_income_tycoon (91, 3 games), simulation_job (70, 12) and sandbox_physics (61, 13) lead, and incremental_plus1 (28, 5), roleplay_social (26, 4) and sports_competitive (10, 4) trail, matching the +1 and sports penalties (H-uc-003, H-uc-041).",
+        "Horror entries cluster in the 18-51 day range with mixed like ratios (Do Not Fart 63%, Ink. 85%, IT HELPS YOU CLEAN 92%, The Hob 94%); a new tested hypothesis checks whether horror raises position within age.",
+        "Seasonal Santa and winter entries (Santa's Little Helper at 92% likes, Frost Evolution, SCASE) overlap with the update-cadence signal, so part of the update effect may be the December event layer."
+      ],
+      "outliers": [
+        {"name": "Frost Evolution", "note": "285.3K favorites on 491 votes and 1.6M visits at 29 days, with admin-panel and infinite-money bait; favorites appear inflated, so favorite-rate features are unreliable for it."},
+        {"name": "Tentacle Monster Playground 👁️ VORAX", "note": "Weakest on the pillar (#94) despite 36 badges, 86% likes and a rich monster-growth loop, a counter to the badge hypothesis (H-uc-008), possibly due to a 5-player server cap."},
+        {"name": "Make a Story! [Puzzle]", "note": "Enters at #62 after 10 days with only 70% likes and 9 hint products; a single-player authored puzzle against the solo penalty (H-uc-007), likely helped by its indie-classic hook."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Visits, favorites and like ratio recur across charts but are outcome-linked; update cadence leads Up-and-Coming (rho +0.52, within-age +0.51) and appears on Top Trending (+0.31), while pricing leads Top Earning (product median rho +0.29).",
+      "Today's 39 gameplay profiles produced three new tested hypotheses (horror on Up-and-Coming, horror loops on Most Popular, developer-product catalog size on Top Earning), five new qualitative ideas (an indie-puzzle adaptation, inflated favorites on bait clones, regional games on Top Earning, CS2-style case opening, everyday-object comedy horror) and seven moved ones.",
+      "At least 14 of the 39 profiled games run Christmas or winter events, so the seasonal layer (H-x-078, now 63%) spans all four charts and partly confounds the update-cadence results.",
+      "Throw An Egg Into Space is on all four charts at once at 33 days (Top Earning #30, Most Popular #11, Top Trending #4, Up-and-Coming #6), the clearest example yet of a breakout touching every chart in weeks 3 to 5 (H-x-004).",
+      "No new file was found in analysis/research (the 2026-10-29 file remains ingested), and the four video folders still have no frames (0 frames in meta.json), so no videos were labeled today."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending 487 entries (median 2 days later); Top Trending to Most Popular 315 (3 days); Up-and-Coming to Top Earning 288 (5 days); Top Trending to Top Earning 257 (4 days); Up-and-Coming to Most Popular 238 (4 days).",
+      "Slower or rarer routes: Top Earning to Top Trending 127 (8 days), Most Popular to Top Earning 105 (2 days), Top Earning to Most Popular 90 (5 days), Most Popular to Top Trending 27 (11 days), Top Earning to Up-and-Coming 26 (3 days) and Top Trending to Up-and-Coming 1 (1 day).",
+      "Totals since tracking began: Most Popular 343 entries, Top Earning 774, Top Trending 842, Up-and-Coming 874."
+    ]
+  }
+}

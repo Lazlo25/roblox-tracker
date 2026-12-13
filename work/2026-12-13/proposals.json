@@ -1,0 +1,116 @@
+{
+ "new": [
+  {
+   "chart": "uc",
+   "statement": "Horror games rank higher on Up-and-Coming among games of the same age",
+   "action": "Pitch a horror premise to break out",
+   "test": {
+    "feature": "mech_horror",
+    "metric": "uc_pos",
+    "type": "binary",
+    "direction": "+",
+    "strata": "age"
+   }
+  },
+  {
+   "chart": "mp",
+   "statement": "Horror-escape loops hold lower Most Popular positions than other profiled loops",
+   "action": "Don't expect horror to hold Most Popular",
+   "test": {
+    "feature": "loop=horror_escape",
+    "metric": "mp_pos",
+    "type": "binary",
+    "direction": "-"
+   }
+  },
+  {
+   "chart": "te",
+   "statement": "Games with larger developer-product catalogs earn a higher Top Earning position for their CCU",
+   "action": "Build a deep developer-product catalog",
+   "test": {
+    "feature": "products_n",
+    "metric": "te_eff",
+    "type": "corr",
+    "direction": "+"
+   }
+  },
+  {
+   "chart": "uc",
+   "kind": "qualitative",
+   "confidence": 20,
+   "statement": "Authored narrative puzzle games adapted from indie classics (Make a Story!, a Storyteller-style game with 100 puzzles, 22 chapters and 40 secret endings) can reach Up-and-Coming within two weeks without any meme or template wave",
+   "action": "Adapt an indie puzzle classic",
+   "rationale": "Make a Story! [Puzzle] sits at Up-and-Coming #62 after 10 days with 1.5M visits, 20.3K favorites, 70% likes of 3.7K votes and 9 hint, solution and skip products (19 to 89 R$). Confirm if it stays on the chart past day 21 and a second authored puzzle or story game enters at 85%+ likes; refute if it drops off within two weeks (the 70% like ratio is low for H-uc-006)."
+  },
+  {
+   "chart": "uc",
+   "kind": "qualitative",
+   "confidence": 28,
+   "statement": "Favorite counts on admin-panel and infinite-money bait clones are inflated far above their vote counts (Frost Evolution shows 285.3K favorites on 491 votes and 1.6M visits), so favorites per thousand visits is unreliable for that family of games",
+   "rationale": "Frost Evolution carries about 178 favorites per thousand visits against about 28 for Throw An Egg Into Space (1.7M on 59.6M), 24 for Steal an Anime Pack and 54 for Drag An Egg, with an 'Admin Panel' pass, a 'Test' pass at 72 R$ and a thumbnail promising infinite money. This is a measurement caveat for H-te-020, H-mp-010 and H-tt-088. Confirm if other bait-title clones show favorites-to-votes ratios above 100; refute if the figure normalizes over the next two weeks."
+  },
+  {
+   "chart": "te",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "Regionally themed games (Thai-language River Hunter, West Malaysia Driving) earn on Top Earning with local-currency packs and local-language passes aimed at a home audience rather than the global kids market",
+   "action": "Build for a regional audience",
+   "rationale": "River Hunter (38 days, 17.9M visits, 15 passes with Thai names, 90% likes) is at Top Earning #407 and West Malaysia Driving (834 days, 113 products with MYR packs up to 6,579 R$) at #451. Confirm if two more region-specific games (Indonesia, Philippines, Brazil, Turkey) sit on Top Earning with product medians above 79 R$; refute if their efficiency percentiles fall below the chart median."
+  },
+  {
+   "chart": "te",
+   "kind": "qualitative",
+   "confidence": 20,
+   "statement": "Case-opening and skin-trading simulators that copy CS2 mechanics (cases, upgrader, trading, a skin bank that pays coins offline, community cases) enter Top Earning within five weeks on a 149-product catalog",
+   "action": "Port a case-opening loop with a skin bank",
+   "rationale": "SCASE (36 days, 627.5K visits, 88% likes) is a new Top Earning entry at #439 with 149 developer products (event keys, wheel spins, battle pass tiers) and only 7 passes. Confirm if it holds a Top Earning place for three more weeks at under 1M visits and a second case-battle game enters; refute if it drops off within two weeks."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Everyday-object comedy horror (a fart-noise meter, a creepy cleaning narrator, a school that you burn) reuses one simple rule per game and fills the lower half of Up-and-Coming within a few weeks, but its like ratios run low (Do Not Fart 63%)",
+   "action": "Build comedy horror on one gag rule",
+   "rationale": "Do Not Fart (#65, 51 days, 63% likes), IT HELPS YOU CLEAN (#83, 92% of 10.8K votes) and No More School! (#80, 90%) entered or held Up-and-Coming today. Confirm if the comedy-noise entries keep their places at similar like ratios across two more weeks; refute if the 63% game falls off first while the 90%+ entries stay."
+  }
+ ],
+ "qualitative_updates": [
+  {
+   "id": "H-x-045",
+   "confidence": 50,
+   "note": "Throw An Egg Into Space (33 days, 59.6M visits, 95% likes of 45K votes) now sits on all four charts at once: Top Earning #30, Most Popular #11, Top Trending #4 and Up-and-Coming #6, the strongest throw-for-luck result so far."
+  },
+  {
+   "id": "H-x-006",
+   "confidence": 62,
+   "note": "IT HELPS YOU CLEAN (18 days, #83 Up-and-Coming, 92% likes of 10.8K votes, 60.9K favorites) is another everyday-chore game with a creepy twist."
+  },
+  {
+   "id": "H-x-019",
+   "confidence": 66,
+   "note": "Do Not Fart (51 days, #65 Up-and-Coming) is a comedic noise-meter version of the sound-hunting rule, but at 63% likes it is the weakest of the group; confidence dips slightly."
+  },
+  {
+   "id": "H-x-043",
+   "confidence": 48,
+   "note": "Technical Ragdoll MMA (50 days, 54.6M visits, 74% likes) entered Top Trending at #78 and Jujutsu Ragdoll (30 days, 73% likes) entered at #69; ragdoll combat keeps reaching the breakout charts at modest like ratios."
+  },
+  {
+   "id": "H-x-078",
+   "confidence": 63,
+   "note": "At least 14 of today's 39 profiled games run Christmas or winter events, codes or art (SCASE, Santa's Little Helper, Ink, Jujutsu Ragdoll, Fish It, Ink Game, Drag An Egg, Toilet Masters, Pixel Shinobi)."
+  },
+  {
+   "id": "H-x-099",
+   "confidence": 28,
+   "note": "Make a Story! sells nine hint, solution and skip products (19 to 89 R$) at the stuck moment and reached Up-and-Coming #62 in 10 days."
+  },
+  {
+   "id": "H-x-011",
+   "confidence": 46,
+   "note": "Steal an Anime Pack (121 days, 96% likes, #127 Top Earning, no passes) and Drag An Egg (61 days, 99% likes, #366) show the egg and pack templates still earning, so the 'fading wave' reading applies to the Most Popular and Up-and-Coming clones more than to Top Earning."
+  }
+ ],
+ "actions": [],
+ "retire": []
+}
