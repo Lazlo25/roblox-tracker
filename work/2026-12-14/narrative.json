@@ -1,0 +1,130 @@
+{
+ "charts": {
+  "mp": {
+   "observations": [
+    "96 games are on Most Popular, with 9 new entries and 10 that fell off. Steal An Egg (142 days), Brookhaven, 99 Nights in the Forest, Snipe For Animals (30 days), RIVALS and Murder Mystery 2 lead the pillar.",
+    "Forsaken (+37, 869 days, update tag), Animal Hospital (+29) and Mukbang Game (+17) rose most; Find The Anomaly (-19), Clean The Ballpit! (-17) and Anime Pixel Legends (-17) fell most. Nineteen games updated in the last day moved a median +2 against 0 for the rest.",
+    "The age curve holds: games over a year old (n=31) sit at a median pillar percentile of 72, the 15-42 day cohort (n=34) at 43 and the 43-84 and 123-365 day bands at 43 and 48, which fits the mid-life trough (H-mp-009, 53%).",
+    "Visits (+0.52 on days on chart), recency of update (-0.39 on days; best split near 57 days) and verified creators (+0.30) are the clearest signals; the pass-price hypothesis H-mp-001 rose to 85% with Rideout Gang, Build a Bike Park and Can You Pass A Driving Test? as the counter-examples."
+   ],
+   "patterns": [
+    "By loop, steal_defend_base (median percentile 91, 3 games), collect_upgrade_rebirth (78, 3) and sports_competitive (70, 3) rank highest, while obby_platformer (19, 5), horror_escape (33, 13) and sandbox_physics (34, 5) trail, consistent with the horror hypothesis H-mp-036 (78%).",
+    "High favorites per thousand visits go with lower positions (rho -0.40 on position), which fits large evergreens converting fewer visits into favorites.",
+    "Today's 14 video observations show low HUD density (1) for Brookhaven and RIVALS and a dense HUD (5) only for progression RPGs such as Blox Fruits; the four video folders on the videos branch still have no frames, so nothing new was labeled and this remains speculative.",
+    "Titles with Ragdoll, Bike and Build appear on 4%, 2% and 4% of the chart and cluster among the newer, lower-ranked entries (Build a Bike Park, Rideout Gang), so a crowded physics and vehicle wave may be depressing individual positions."
+   ],
+   "outliers": [
+    {
+     "name": "Steal An Egg",
+     "note": "Leads at 142 days with 138 developer products and only 2 passes, so a template loop can hold the top without a high pass price (cuts against H-mp-001)."
+    },
+    {
+     "name": "Brookhaven",
+     "note": "A roleplay town with no visible HUD, goals or currency in its trailer, so durable social play seems to need neither dense UI nor a progression bar."
+    },
+    {
+     "name": "Build a Bike Park",
+     "note": "A new entry at 22 days with 79% likes and 178 products that is also among the weakest on the pillar and fell 32 on Up-and-Coming and 11 on Top Trending; entry through a trending hook did not translate into a lasting position."
+    }
+   ]
+  },
+  "te": {
+   "observations": [
+    "476 games are scored on Top Earning with 26 new entries and 26 that fell off. The best scores belong to donation hubs (Summer Donations, Simply DONATIONS, Just Donate), Dinosaur Simulator and Bloodlines, all either old or small-CCU games.",
+    "THA BRONX 3 (+210, 118 days), Clean a Pool! (+160, 41 days), Work at a Pizza Place (+141, 6,835 days) and Toilet World Roleplay 2 (+123) rose most; Superstellar (-107), Throw a Seed (-74) and Pixel Blade (-73) fell most. Several risers carry December or winter update tags.",
+    "Developer product median price (rho +0.28, split near 89 R$), complexity (+0.27), RPG genre (r +0.41) and bracket tags in the title (+0.26) remain the strongest cause-neutral associations; Ragdoll in the title is the weakest keyword (r -0.51).",
+    "New entries from today's profiled games include Anímon (264 days, 14 passes, 209 products, 96% likes), Sakura Stand (1,795 days), Project Intercept (49 days) and Evolve A Pet, so RPG and anime-action games with deep catalogs keep appearing."
+   ],
+   "patterns": [
+    "By loop, story_adventure (median percentile 78, 15 games), roleplay_social (76, 50), racing_driving (72, 29) and tower_defense (71, 17) lead; horror_escape (18, 27), party_minigames (24, 7) and steal_defend_base (25, 10) trail.",
+    "Steal an Anime Pack sells no passes and 299+ developer products (cash packs, server luck up to 999 R$) at #114 and 46.4M visits, in line with the weak no-pass pattern (H-te-062) and catalog-size hypothesis (H-te-075).",
+    "Premium pricing recurs among today's profiled earners: Anímon sells jewel packs up to 9,999 R$, Ragdoll Tycoon cash packs up to 10,399 R$ and Anime Pixel Defense limited bundles at 700 R$, supporting H-te-005 and H-te-006 (both 95%).",
+    "Pet and egg games earn less per player in general (H-te-002, 95%), yet Evolve A Pet and Roll for Cars hold chart positions; the loop reaches players more reliably than it earns."
+   ],
+   "outliers": [
+    {
+     "name": "Anime Pixel Defense",
+     "note": "A 30-day game at #471 with 99% likes, 182.6K favorites and 90 products; it earns on bundles and a battle pass rather than passes, so high loyalty may offset its modest CCU."
+    },
+    {
+     "name": "Sakura Stand",
+     "note": "A 1,795-day game with 79% likes that re-entered via a Bleach crossover update, a reminder that old games return on content collabs (confounded by the event layer)."
+    },
+    {
+     "name": "Superstellar: Next Generation",
+     "note": "Dropped 107 places at 73 days with 94% likes and no developer products, consistent with a catalog-size penalty."
+    }
+   ]
+  },
+  "tt": {
+   "observations": [
+    "96 games are on Top Trending and 74 are scored on momentum. Cubeyard Minigames, Build Your Dreams!, Make Anything!, Real Plane Damage, Jujutsu Ragdoll and Advanced Engine Simulator lead the pillar.",
+    "Cubeyard Minigames (+19, 24 days, 68% likes), Ink Game (+18), Horror One Block [GUNS] (+15) and Roll for Cars (+14) rose most; Be a Hitman (-16, 44% likes), Hair Sandbox (-13) and Build a Bike Park (-11) fell most.",
+    "Visits (+0.53), update cadence (+0.37 on position, split near 2.8 updates a week), like ratio (+0.35) and a maximum pass price near 800 R$ (+0.29) lead; mech_sports (-0.62, 8 games) and competitive-core loops (-0.41) trail, and most q-values are 0.07-0.3, so treat them as weak.",
+    "Sixteen games updated in the last day moved a median +5 against +2 for the rest, so freshness still helps, but 17 new entries include old games (Dandy's World, Piggy, obby but you shrink every stage at 1,448 days) re-entering on December updates."
+   ],
+   "patterns": [
+    "By loop, merge_upgrade (97, 1 game), incremental_plus1 (82, 3) and idle_income_tycoon (80, 2) lead on tiny samples, while sports_competitive (5, 4 games) is the clear laggard, which the new sports-momentum hypothesis tests.",
+    "Creature mechanics (+0.45 on momentum, 15 games) and storage passes (+0.53 on position, 14 games) lean positive; update tags in the title lean negative (-0.48, 11 games). These are small samples and storage passes may stand in for +1 template games.",
+    "Ragdoll titles are 14% of the chart (r -0.16) while Build titles (5%) show r +0.51; ragdoll crowding adds presence but little momentum.",
+    "Among today's profiled trending games, Ragdoll City (45 days, Physics Sim, 8 passes) and Ragdoll Sandbox (59 days) show that older physics sandboxes remain on the chart, while Roll for Cars is the rising roll-and-collect example at 66 days."
+   ],
+   "outliers": [
+    {
+     "name": "Cubeyard Minigames",
+     "note": "The top riser at 24 days with only 68% likes, so momentum does not require a high like ratio even though like ratio correlates with it overall (+0.26); a one-block theme wave probably helped."
+    },
+    {
+     "name": "Be a Hitman",
+     "note": "A 162-day puzzle game at 44% likes that fell 16 places; the weakest like ratio on the chart and probably a one-off from a trending video."
+    },
+    {
+     "name": "Roll for Cars",
+     "note": "99% likes on 107.6K votes at 66 days and Top Earning #127 too; it is rising +14 well past the usual 4-6 week momentum window, an exception to the age fade."
+    }
+   ]
+  },
+  "uc": {
+   "observations": [
+    "98 games are on Up-and-Coming with 13 new entries and 12 that fell off. Road to Area 51, Snipe For Animals, DONT SLIP, Real Plane Damage, Clean a Pool! and Horror One Block [GUNS] lead; Kidnap Your Favorite Streamer and the Arabic STOP word game are among the weakest.",
+    "One Block Horrors But Gun (+61, 10 days), Make a Story! [Puzzle] (+47, 11 days), Unstable SMP FFA (+42) and Ragdoll Prison (+39, 58% likes) rose most; Be a Soccer Star (-22), Steal with Spider Arms (-23) and Build a Bike Park (-32) fell most.",
+    "Visits (+0.50), update cadence (+0.46 on position, split near 5.6 a week), verified creators (+0.57), creature mechanics (+0.52) and mixed thumbnails (+0.47, 10 games) lead; collection indexes (-0.49) trail. The 0-14 day cohort (n=9) has a median percentile of 76, against 48 for 15-42 days.",
+    "Of today's 13 new entries, Bike Engine (11 days, 5.8M visits, 82% likes), Perfect Driveway (18 days, 31.2K favorites at 67% likes), TROLL Hug Stairs (10 days, 79.1K favorites at 93% likes) and Build a Ball stand out; most are Simulation games under 30 days."
+   ],
+   "patterns": [
+    "By loop, wave_survival_coop (91, 5 games), idle_income_tycoon (73, 5) and simulation_job (63, 13) lead, and party_minigames (19, 10), sports_competitive (18, 5) and roleplay_social (20, 1) trail; the two localized STOP word games and ChessBox sit at the bottom.",
+    "Thumbnail sets that mix gameplay and character art go with higher positions (within-age +0.53, 10 games) while earlier findings say pure gameplay (H-uc-040, 78%) also helps, so a clear view of play seems to matter more than the style.",
+    "Soft-body Bike Engine and the crash-physics line (H-x-059, H-x-061) show single-effect realism reaching the chart quickly, while Perfect Driveway and Clean a Pool! suggest repeated satisfying crafts as a second route.",
+    "December events overlap with the update-cadence signal (H-x-078, 64%), so part of the cadence effect may be seasonal rather than causal."
+   ],
+   "outliers": [
+    {
+     "name": "TROLL Hug Stairs",
+     "note": "Enters at #67 at 10 days with 79.1K favorites and 93% likes; a social grab-and-troll mechanic on a tower template seems to drive favorites, though Troll Grab Tower fell off Most Popular today."
+    },
+    {
+     "name": "Ragdoll Prison",
+     "note": "Rose 39 places with only 58% likes at 12 days, one of the lowest like ratios among risers (counter to like-ratio findings); probably riding the ragdoll wave."
+    },
+    {
+     "name": "اسم، مدينة، حيوان! [🇸🇦]",
+     "note": "92% likes and 7.9K favorites but #96, a good-reception game that stays low because the party word-game audience is small."
+    }
+   ]
+  }
+ },
+ "cross": {
+  "summary": [
+   "Visits, favorites and like ratio recur across charts but are outcome-linked; update cadence leads Up-and-Coming (rho +0.46) and appears on Top Trending (+0.31), while developer-product pricing leads Top Earning (+0.28).",
+   "Today's 40 gameplay profiles produced three new tested hypotheses (mixed thumbnails on Up-and-Coming, storage passes and sports momentum on Top Trending), four new qualitative ideas (grab-and-carry troll towers, chess games, localized STOP clones, satisfying-craft simulators) and five moved ones.",
+   "Bike Engine (soft-body motorcycles, 11 days, #25 Up-and-Coming) extends the realism-physics line (H-x-059, now 42%) from cars and planes to bikes, and its 23 passes and 32 products fit the bike-niche monetization idea (H-x-010).",
+   "At least 12 of the 40 profiled games run Christmas or winter events (Anime Pixel Defense, Climb and Jump Tower, Primal Pursuit, dogs, NFL Universe, FIFA, Sniper Duels), so the seasonal layer (H-x-078, 64%) again spans every chart and confounds the update-cadence results.",
+   "No new file was found in analysis/research (the 2026-10-29 file remains ingested), and the four video folders still have no frames (0 frames in meta.json), so no videos were labeled today."
+  ],
+  "progressions": [
+   "Up-and-Coming to Top Trending 494 entries (median 2 days later); Top Trending to Most Popular 319 (3 days); Up-and-Coming to Top Earning 297 (5 days); Top Trending to Top Earning 264 (4 days); Up-and-Coming to Most Popular 242 (4 days).",
+   "Slower or rarer routes: Top Earning to Top Trending 129 (8 days), Most Popular to Top Earning 108 (3 days), Top Earning to Most Popular 91 (5 days), Most Popular to Top Trending 28 (13 days), Top Earning to Up-and-Coming 26 (3 days) and Top Trending to Up-and-Coming 1 (1 day).",
+   "Totals since tracking began: Most Popular 347 entries, Top Earning 792, Top Trending 854, Up-and-Coming 883."
+  ]
+ }
+}

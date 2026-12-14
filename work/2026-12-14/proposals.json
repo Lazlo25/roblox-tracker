@@ -1,0 +1,100 @@
+{
+ "new": [
+  {
+   "chart": "uc",
+   "statement": "Thumbnail sets that mix gameplay shots with character art rank higher on Up-and-Coming among games of the same age",
+   "action": "Mix gameplay and character art in thumbnails",
+   "test": {
+    "feature": "thumb=mixed",
+    "metric": "uc_pos",
+    "type": "binary",
+    "direction": "+",
+    "strata": "age"
+   }
+  },
+  {
+   "chart": "tt",
+   "statement": "Young games that sell an extra-storage or inventory pass hold higher Top Trending positions among games of the same age",
+   "action": "Sell an extra storage pass",
+   "test": {
+    "feature": "pass_storage",
+    "metric": "tt_pos",
+    "type": "binary",
+    "direction": "+",
+    "strata": "age"
+   }
+  },
+  {
+   "chart": "tt",
+   "statement": "Young sports games gain momentum more slowly on Top Trending than other young games",
+   "action": "Skip sports for early momentum",
+   "test": {
+    "feature": "mech_sports",
+    "metric": "tt_mom",
+    "type": "binary",
+    "direction": "-"
+   }
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 30,
+   "statement": "Grab-and-carry troll towers (climb stairs, carry or jail other players, sell troll-all products) break out on Up-and-Coming within ten days",
+   "action": "Add grab-and-carry trolling to a tower",
+   "rationale": "TROLL Hug Stairs entered Up-and-Coming #67 at 10 days with 93% likes, 79.1K favorites and 17 passes plus 29 products, most of them troll effects (Jail All 59, Nuke All 99, Kill Everyone 9); Troll Grab Tower [FREE ESCAPE] fell off Most Popular today, so the wave may already be crowded. Confirm if two more grab-tower clones enter within two weeks and hold their positions beyond day 30."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "Chess-themed games are a small wave across charts: ChessBox [VR] sits on Up-and-Coming #97 with 6.1M visits at 23 days, and Chess Battlegrounds is on Top Earning #466 with 208.3K favorites at 29 days",
+   "action": "Theme a battleground or duel game on chess",
+   "rationale": "Both profiled chess games are under 30 days old and use two different loops (a streamer-style chess duel with cosmetic cutscene and taunt products, and a battlegrounds brawler with Elo packs). Confirm if a third chess game enters any chart and the two keep their positions into January; refute if both fall off within two weeks."
+  },
+  {
+   "chart": "uc",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Localized clones of a party word game (an Indonesian and an Arabic version of the same STOP template by one creator) sit at the bottom of Up-and-Coming",
+   "action": "",
+   "rationale": "Both entered at #94 and #96 at 15 days with 76% and 92% likes, 30 products each and identical templates; party_minigames has a median Up-and-Coming percentile of 19 among profiled games, so a regional port seems to reach the chart but not climb. Confirm if the two stay below #90 for another week."
+  },
+  {
+   "chart": "uc",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Satisfying-craft simulators (laying stones for a driveway, cleaning pools) enter Up-and-Coming with high favorite counts despite middling like ratios",
+   "action": "Build around one satisfying repeated craft",
+   "rationale": "Perfect Driveway has 31.2K favorites at 67% likes (18 days, #27) and Clean a Pool is a top-5 Up-and-Coming game at 84% likes; check whether favorites per vote stay above 10 for craft games while like ratios stay below 85%, and whether they climb Top Trending within a month."
+  }
+ ],
+ "qualitative_updates": [
+  {
+   "id": "H-x-059",
+   "confidence": 42,
+   "note": "Bike Engine (soft-body motorcycles, 11 days, #25 Up-and-Coming, 5.8M visits, 23 passes) extends the soft-body vehicle line from cars and planes to motorcycles."
+  },
+  {
+   "id": "H-x-010",
+   "confidence": 58,
+   "note": "Bike Engine monetizes like the bike niche: 23 passes up to 699 R$ and 32 products up to 799 R$ at 11 days."
+  },
+  {
+   "id": "H-x-078",
+   "confidence": 64,
+   "note": "Today's profiled games again carry December events (Anime Pixel Defense Christmas event, Climb and Jump Tower Christmas, Primal Pursuit, NFL Universe, FIFA Super Soccer), spanning Top Earning and all four charts."
+  },
+  {
+   "id": "H-x-096",
+   "confidence": 36,
+   "note": "Anime Pixel Defense (30 days, #471 Top Earning, 99% likes, 182.6K favorites) and Pixel Shinobi (58 days, #212 Top Earning, 4v4 ranked PvP) show pixel-art anime team games holding Top Earning positions."
+  },
+  {
+   "id": "H-x-021",
+   "confidence": 83,
+   "note": "Ragdoll physics sandboxes remain strong: Ragdoll City, Ragdoll Sandbox, For Glory and Ragdoll Tycoon all sit on Top Earning or Top Trending; no new data against it."
+  }
+ ],
+ "actions": [],
+ "retire": []
+}
