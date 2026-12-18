@@ -1,0 +1,94 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "99 games are on Most Popular with 11 new entries and 10 that fell off. Steal An Egg (146 days), Brookhaven, RIVALS, 99 Nights in the Forest, Murder Mystery 2 and Snipe For Animals (34 days) lead the pillar.",
+        "50 Player Musical Chairs (+44, 42 days), Bike Engine (+32, 15 days), DON'T TRUST YOUR FRIENDS [SKINWALKER] (+29) and Real Plane Damage (+24) rose most; Crash Engine (-23), In This World (-22) and Build Outdoor Houses! (-20) fell most. The 14 games updated in the last day moved a median +3 against 0 for the rest.",
+        "The age curve holds: games over 366 days (n=30) sit at a median pillar percentile of 74, the 15-42 day cohort (n=31) at 47 and the 43-84 day cohort (n=22) at 41, with only 5 games aged 85-122 days at 20, which fits the mid-life trough (H-mp-009, 53%).",
+        "Visits (+0.53 on days on chart), recency of update (-0.40; best split near 60 days) and verified creators (+0.29) are the clearest signals; the median pass price hypothesis H-mp-001 stays at 86%, with Name Them All and a dusty trip as the counter-examples."
+      ],
+      "patterns": [
+        "By loop, steal_defend_base (median percentile 91, 3 games), hatch_collect_pets (73, 3) and combat_pvp (70, 15) rank highest, while horror_escape (31, 16), sandbox_physics (32, 6) and obby_platformer (37, 6) trail, in line with the earlier finding that horror loops fade on the chart.",
+        "GOOF [HORROR] entered Most Popular at #88 at 20 days with 88% likes, 9 products and 4 passes, so a polished chapter-one horror game can reach the chart with a very thin catalog; whether it stays is the thing to watch given the horror trend.",
+        "A high favorite rate per thousand visits still goes with lower positions (rho -0.27 on days, H-mp-010 at 91%), which fits large evergreens converting a smaller share of visits into favorites; this is an association, not a recommendation to avoid favorites.",
+        "Video evidence is unchanged: the 14 long-running hits show a median HUD density near 1-2 for social and shooter games (Brookhaven, RIVALS) and 5 only for progression RPGs such as Blox Fruits; the four video folders on the videos branch still have no frames (0 frames in meta.json), so nothing new was labeled today."
+      ],
+      "outliers": [
+        {"name": "Steal An Egg", "note": "Leads at 146 days with 142 developer products and only 2 passes, so a template loop can hold the top without a high pass price (cuts against H-mp-001)."},
+        {"name": "Bike Engine [NEW]", "note": "Rose 32 places at 15 days with 77% likes but 23 passes and 32 products; a soft-body realism niche (H-x-059) seems to carry it despite a modest like ratio."},
+        {"name": "GOOF [HORROR]", "note": "A 20-day new entry at #88 with 66.0K favorites and 7.5M visits; its entry from Top Trending (#23) is the usual route (H-x-001) and horror loops tend to fade, so the next two weeks test it."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "474 games are scored on Top Earning with 39 new entries and 41 that fell off. The best scores belong to donation hubs (Just Donate), Voxel Gun, Fantasy Civilizations, Bloodlines and Enter Brainrot, all old or small-CCU games; the weakest include Road to Area 51, Horror One Block [GUNS] and Hyper Realistic Ragdoll.",
+        "Ascendia Online (+218, 97 days), [Fish Evolve] (+210, 39 days), Build a Ball (+172, 30 days), Real Plane Damage (+155, 27 days) and For Glory (+126) rose most; Kick for Footballers (-93), We Drive (-96), Anime Brawlers Simulator (-98), Wings Fight (-109) and JoJo Shenanigans (-110) fell most.",
+        "Developer product median price (rho +0.28, split near 89 R$), complexity (+0.29), vote density (+0.31, outcome-linked), RPG genre (r +0.38) and bracket tags in the title (+0.20) remain the leading associations; horror_escape (r -0.41), Ragdoll in the title (r -0.49) and Survival genre (r -0.36) are the weakest.",
+        "New entries include Shinobi Origins [RELEASE] (51 days, 91% likes, 133 products, Bloodline and luck consumables) and Five Nights TD Legacy at 4 days, so anime action RPGs with deep consumable catalogs and fresh tower-defense releases continue to appear."
+      ],
+      "patterns": [
+        "By loop, story_adventure (median percentile 75, 14 games), racing_driving (73, 24) and tower_defense (72, 15) lead; horror_escape (22, 28), sandbox_physics (27, 13) and steal_defend_base (22, 9) trail, consistent with H-te-032 and H-te-024 (both 95%).",
+        "Shinobi Origins sells one pass and 133 products, mostly luck and mastery boosts priced 49-999 R$, which matches the consumables idea (H-te-042) and the premium product pricing findings (H-te-005, H-te-006, both 95%).",
+        "Fish Evolve jumped 210 places with only 2 passes but 1,000+ skins and spin packs, a reminder that cosmetic catalogs and spins can lift efficiency quickly for a young creature game; it also sits among the weakest Top Trending entries, so earning rose as momentum faded (H-te-018, 55%).",
+        "Reverse Tower Defense (17 days) is on Top Earning at #356 with crates at 20-640 R$ and gift passes, a sign that role-inverted templates can monetize early through crate bundles."
+      ],
+      "outliers": [
+        {"name": "Fish Evolve", "note": "Jumped 210 places at 39 days even though Survival-genre games usually earn less per player (H-te-021, 95%); an advent calendar and spin packs probably pulled spending forward, and December seasonality confounds it."},
+        {"name": "Ascendia Online", "note": "The top riser at 97 days with 91% likes and 148 products, an RPG that fits the RPG advantage (H-te-011, 95%) more than a new-game effect."},
+        {"name": "Wings Fight", "note": "Fell 109 places at 44 days with 97% likes, 0 passes and 30 products; very high likes did not protect a game with no passes (cf. H-te-031 on pass count)."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "98 games are on Top Trending and 57 are scored on momentum (age 4 months or less). portal tag, Bed Battles, Ragdoll Prison, Build Your Dreams! and COVERFALL [FPS] lead the pillar; Fish Evolve, Huss For Eggs and Build a Bike Park are among the weakest.",
+        "Bed Battles (+42, 29 days), COVERFALL (+32, 39 days, 71% likes), portal tag (+28, 59% likes), Do Not Fart (+26, 65% likes) and Ragdoll Sandbox (+25) rose most; Make a Story! (-48), Evolve A Pet (-32), +1 Build a Queen (-28) and Huss For Eggs (-26) fell most. Three of the five biggest risers have like ratios of 71% or lower, so a high like ratio is not required for short-term momentum.",
+        "Visits (+0.52 on position, within-age +0.61), roleplay-life mechanics (r +0.48, 13 games, within-age +0.71), badges (+0.30), complexity (+0.29) and update cadence (+0.31) lead; luck products (r -0.48 on momentum, 14 games) and emoji in the title (-0.27) trail. Most q-values are 0.19-0.4, so these are weak.",
+        "37 new entries include Giftsplosion (4 days, #1), Siren Head: INVASION (14 days), GOOF [HORROR] (20 days), Flip for Profit [X-MAS] (28 days) and DON'T TRUST YOUR FRIENDS [SKINWALKER]; horror and holiday-tagged games dominate the new entries."
+      ],
+      "patterns": [
+        "By loop, simulation_job (median percentile 80, 6 games), sandbox_physics (71, 6) and wave_survival_coop (64, 4) lead; steal_defend_base (16, 5), collect_upgrade_rebirth (18, 4) and obby_platformer (2, 1) trail, matching the steal template fade (H-x-011).",
+        "Young games selling luck products or a luck pass hold lower positions (H-tt-025 at 72%, H-tt-039 at 79%), and prod_luck has the weakest momentum association today (r -0.48, within-age -0.41); luck-based monetization seems to come later than the first-week surge.",
+        "Destructible and physics games are rising together (COVERFALL's destructible walls, Real Physics Destruction, Ragdoll Sandbox, Ragdoll Giants, Half Blade), which fits H-tt-031 (64%) and mech_sandbox_physics (+0.42 on momentum, within-age +0.46).",
+        "Official and seasonal gifting is a new layer: Giftsplosion hit #1 with no passes or products, so its 21.1M visits come from the Roblox Presents audience rather than monetization or a title keyword."
+      ],
+      "outliers": [
+        {"name": "Giftsplosion", "note": "A 4-day Roblox-run event at #1 on Top Trending and Up-and-Coming with 72% likes and no products; its position comes from platform promotion, not a replicable game design."},
+        {"name": "portal tag", "note": "The top of the pillar at 36 days with only 59% likes and 10 passes, another low-like-ratio riser; probably carried by a short-lived tag-game wave."},
+        {"name": "Fish Evolve", "note": "Among the weakest on momentum (39 days) yet the second-biggest riser on Top Earning (+210); it shows revenue and trending momentum moving in opposite directions at the same age."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "97 games are on Up-and-Coming with 48 new entries and 48 that fell off, a high turnover. Giftsplosion, Siren Head: INVASION, Flip for Profit [X-MAS], Snipe For Animals, GOOF [HORROR] and The Last Train [Anomaly] lead; Street to Pro: Soccer Career, For Glory and Santa's Little Helper are among the weakest.",
+        "Tukang Parkir Simulator (+64, 27 days, 93% likes), Taqaqa Noura (+46, 53 days), Decorate a Cake (+43, 31 days), Bed Battles (+31) and Cookie Playground (+24) rose most; Hyper Realistic Ragdoll Animals (-44, 65% likes), Survive the Liminal Train (-48), TROLL Hug Stairs (-51) and the Jupiter Incident chapter 2 game (-53) fell most.",
+        "Competitive-core loops (r -0.45, 17 games, within-age -0.43), text-ad thumbnails (r -0.41, 9 games) and cosmetic passes (r -0.40, 13 games) are the clearest negatives; co-op wave survival (r +0.46, 8 games), solo social structure (+0.32, 19 games) and the new 0-14 day cohort (n=10, median percentile 80 against 44 for 15-42 days) are the positives. All have q-values near 0.35-0.58.",
+        "The 48 new entries are mostly Simulation games under 30 days: Flip for Profit, Feed a Million People, Survive Your Drawing in Area 51 (12 days, 239 products), Crash Down a Hill and The Last Train; nine games updated in the last day moved a median +0 against -10.5 for the rest."
+      ],
+      "patterns": [
+        "By loop, wave_survival_coop (median percentile 73, 8 games), obby_platformer (72, 4) and collect_upgrade_rebirth (71, 7) lead; party_minigames (34, 10), racing_driving (23, 2) and roleplay_social (24, 1) trail, which matches H-uc-044 (74%) on party loops.",
+        "Everyday-job and craft simulations dominate the risers and new entries: Tukang Parkir, Decorate a Cake, Clean The Sticky Notes, PowerWash Everything!, Shave the Giant and Ski Patrol Sim all repeat one satisfying action, supporting H-x-016 and H-uc-009 (62%).",
+        "Single-feature realism and inversion premises recur: Real Physics Destruction (structural collapse), Reverse Tower Defense, Be a Cheater (cheats as upgrades) and Survive Your Drawing (player-drawn monsters). These are one-line pitches with a clear thumbnail, consistent with the original-concept finding (H-uc-039, 68%).",
+        "Seasonal Christmas tags appear on at least 12 of today's 60 profiled games (Flip for Profit, Cookie Playground, Fish Evolve, Crash Course Laboratory, Ski Patrol), so December updates confound the update-cadence and new-entry signals (H-x-078)."
+      ],
+      "outliers": [
+        {"name": "Tukang Parkir Simulator", "note": "Rose 64 places at 27 days with 93% likes and 85.3K favorites in a localized Indonesian setting; an everyday job with cultural familiarity seems to pull a loyal audience, though a new code (PARKIRLIAR) may have helped."},
+        {"name": "Hyper Realistic Ragdoll Animals", "note": "Fell 44 places at 24 days with 65% likes while 13 passes and 137 products signaled heavy monetization; a low like ratio with a crowded ragdoll wave is a plausible cause."},
+        {"name": "Be a Cheater [FPS]", "note": "A 23-day game at #46 with 96% likes on 12.7K votes and 70.9K favorites that turns cheating into the upgrade tree; the high like ratio breaks the usual pattern for PvE shooters and suggests a joke premise can retain players."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Visits, favorites and badges recur across charts but are outcome-linked; update recency leads Most Popular (rho -0.40 on days), developer-product price leads Top Earning (+0.28), and visits lead Top Trending (+0.52, within-age +0.61).",
+      "Today's 60 gameplay profiles produced five new tested hypotheses (co-op wave survival, competitive core and cosmetic passes on Up-and-Coming; complexity and roleplay-life mechanics on Top Trending), three new qualitative ideas (role-inverted templates, creepypasta monsters, localized job games) and four moved ones.",
+      "Giftsplosion (Roblox Presents, 4 days) is #1 on Top Trending and Up-and-Coming with 21.1M visits and no products, extending the official-event line (H-x-020, now 50%) but confounding the age-based findings because its position comes from platform promotion.",
+      "Role-inverted and meme-premise games (Reverse TD, Be a Cheater, Survive Your Drawing, Real Physics Destruction) reach the charts on a single sentence of pitch with 79-96% like ratios; the sample is small and the three new qualitative ideas stay low until more games agree.",
+      "No new file was found in analysis/research (the 2026-10-29 file remains ingested), and the four video folders on the videos branch still have no frames (0 frames in meta.json), so no videos were labeled today."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending 516 entries (median 2 days later); Top Trending to Most Popular 327 (3 days); Up-and-Coming to Top Earning 308 (5 days); Top Trending to Top Earning 272 (4 days); Up-and-Coming to Most Popular 253 (4 days).",
+      "Slower or rarer routes: Top Earning to Top Trending 130 (8 days), Most Popular to Top Earning 112 (3 days), Top Earning to Most Popular 94 (5 days), Most Popular to Top Trending 28 (13 days), Top Earning to Up-and-Coming 28 (3 days) and Top Trending to Up-and-Coming 1 (1 day).",
+      "Totals since tracking began: Most Popular 359 entries, Top Earning 832, Top Trending 896, Up-and-Coming 958."
+    ]
+  }
+}

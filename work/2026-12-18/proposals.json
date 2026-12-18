@@ -1,0 +1,35 @@
+{
+  "new": [
+    {"chart": "uc", "statement": "Young co-op wave-survival loops (base defense, rescue runs, train defense) hold higher Up-and-Coming positions than other loops",
+     "action": "Build a co-op wave-defense loop",
+     "test": {"feature": "loop=wave_survival_coop", "metric": "uc_pos", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Games with a skill-based competitive core rank lower on Up-and-Coming among games of the same age",
+     "action": "Favor casual loops over ranked skill play at launch",
+     "test": {"feature": "competitive_core", "metric": "uc_pos", "type": "binary", "direction": "-"}},
+    {"chart": "uc", "statement": "Games selling cosmetic passes (trails, skins, auras) rank lower on Up-and-Coming among games of the same age",
+     "test": {"feature": "pass_cosmetic", "metric": "uc_pos", "type": "binary", "direction": "-"}},
+    {"chart": "tt", "statement": "Higher build complexity goes with higher Top Trending positions among games of similar age",
+     "action": "Ship a more complex build at launch",
+     "test": {"feature": "complexity", "metric": "tt_pos", "type": "corr", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Young roleplay-life games (houses, family, city) hold higher Top Trending positions than other games of similar age",
+     "test": {"feature": "mech_roleplay_life", "metric": "tt_pos", "type": "binary", "direction": "+"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Role-inverted templates, where the player takes the side normally opposed (reverse tower defense, playing the monster, cheating as the progression system), reach the breakout charts fast on a one-line premise",
+     "action": "Invert a familiar template's player role",
+     "rationale": "Reverse TD (17 days, 7.7M visits, 91% likes, Top Earning #356), Be a Cheater (23 days, 96% likes, 70.9K favorites, #46 Up-and-Coming), Goof and Loot Monkeys (play-the-monster products and turns) and Siren Head (playable monster) all share the idea. Confirm if more inverted-role games enter within two weeks with like ratios above 85%; refute if they fade by week 6 like most one-line templates."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Public-domain creepypasta monsters (Siren Head, Goof-style creatures) drive asymmetric survivor-versus-monster games that enter Up-and-Coming and Top Trending within two weeks with unusually high favorites",
+     "rationale": "Siren Head: INVASION (14 days, 304K favorites on 4.7M visits, 8 passes up to 1,799 R$, 34 products) is #2 on Up-and-Coming and #20 on Top Trending; GOOF [HORROR] (20 days, 88% likes) is also on three charts. Tracker data that would confirm it: more creature-IP games with favorites per kilovisit above 30 reaching Up-and-Coming; refute if their Top Earning efficiency stays low, as H-te-032 predicts."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "Real-world job games with local identity (Indonesian parking attendant, Arabic folk horror, Gulf car crash sim) enter Up-and-Coming on cultural familiarity with very high like ratios and favorites",
+     "rationale": "Tukang Parkir Simulator (+64 places, 93% likes, 85.3K favorites), Taqaqa Noura (+46, 86% likes), the Arabic crash simulator (93% likes) and Drag Bike 201m Sunmori (201K favorites) all localize content. Confirm if these keep placing above their English-language peers of the same age; the like-ratio and favorites split by region is the check."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-021", "confidence": 80, "note": "Ragdoll sandboxes keep appearing (Ragdoll X, Half Blade, Ragdoll Giants at 218.6K favorites), but Hyper Realistic Ragdoll Animals fell 44 places on Up-and-Coming and ranks among the weakest Top Earning games, so momentum is slowing."},
+    {"id": "H-x-006", "confidence": 64, "note": "The Last Train [Anomaly] is #6 on Up-and-Coming at 25 days with 85 products, and Animal Hospital (Anomaly) re-entered Top Trending; the anomaly format still produces new entrants."},
+    {"id": "H-x-020", "confidence": 50, "note": "Giftsplosion (Roblox Presents, 4 days) is #1 on both Top Trending and Up-and-Coming with 21.1M visits and 52.7K favorites at 72% likes, and its partner-game decor quests are meant to route players to featured games."},
+    {"id": "H-x-029", "confidence": 30, "note": "Survive Your Drawing in Area 51 (12 days, #10 on Up-and-Coming, 239 products, 79% likes) turns player drawings into live monsters; One Line and Cookie Playground's draw-your-own-cookie add two more drawing hooks."}
+  ],
+  "actions": [],
+  "retire": []
+}
