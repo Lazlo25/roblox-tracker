@@ -1,0 +1,23 @@
+{
+  "new": [
+    {"chart": "mp", "statement": "Games not updated for more than about two months spend fewer days on Most Popular",
+     "action": "Update at least every two months",
+     "test": {"feature": "days_since_update", "metric": "mp_days", "type": "threshold", "cut": 61, "direction": "-"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 30,
+     "statement": "Career-ladder job sims where every player runs a private workplace and rank passes unlock new duties (Be a teacher!: 13 days, Top Trending #3, Up-and-Coming #1, Most Popular #87 at 13.1M visits; Become The Boss!; 911 operator simulator) break out on a one-line job premise and then enter Most Popular",
+     "action": "Sell rank-up passes in job sims",
+     "rationale": "Be a teacher! sells 11 passes led by Principal 399, Vice Principal 299 and Department Head 149 plus 63 products, and reached Most Popular within two weeks; Become The Boss! (11 days, UC #36) and 911 operator (44 days, TT #35, 94% likes) follow the same shape. Extends H-uc-009. Confirm by whether job sims with rank passes keep Most Popular beyond four weeks and earn above the median on Top Earning; refute if they fade like earlier craft-verb sims."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Hourglass or countdown badges on the icon (24 HOURS, 2 HOURS, NOW!, Soon) are a common thumbnail device on young breakouts and event updates: today six of 60 newly profiled games used one (Be a teacher!, Throw Huss Burgers for Animals!, +1 Huss Per Click, Anime Ball Fights, Bike Engine, Fantasy Civilizations)",
+     "rationale": "Counted from the icons on today's contact sheets. Timer badges signal a limited-time event or fresh update. Confirm by adding an icon-timer flag to the profile and checking whether those games hold higher Top Trending momentum than similar-age games without it; refute if they match the baseline."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "statement": "Early-access anime combat RPGs with only three passes but a 50 to 10,000 R$ donation ladder can jump hundreds of places on Top Earning: CALAMITY [EARLY ACCESS] rose 418 places to #54 at 61 days with 93% likes",
+     "rationale": "CALAMITY (Jujutsu Kaisen style) lists Early Access 400, Private Server 100 and nine donation products from 50 to 10,000 R$ plus a skill-tree reset. Related to Just Donate being best on the pillar. Confirm if other early-access fandom games with donation ladders show large Top Earning jumps; refute if CALAMITY falls back within a week."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-te-047", "confidence": 42, "note": "Ro:DXD (sacred gear spins, race change, clan reroll; best on the Top Earning pillar today at 129 days), Magic School RP (rerolls from 29 to 2,999 R$; #456, 44 days) and Hunters x Affinity (race, hatsu and nen rerolls; #471, 95 days) all sell rerolls of identity traits on modest player counts."},
+    {"id": "H-x-010", "confidence": 66, "note": "Bike Engine (soft-body motorcycles, 24 passes, 16 days) is on all four charts (Most Popular #26, Top Earning #337, Top Trending #22, Up-and-Coming #22) with 29.9M visits, and ProRiders (e-scooter tuning, 104 products, 67 days, 98% likes) sits at Top Earning #439."}
+  ],
+  "actions": [],
+  "retire": []
+}

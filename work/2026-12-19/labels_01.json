@@ -1,0 +1,646 @@
+[
+ {
+  "label": "Q01",
+  "loop": "run a classroom: register, teach lessons, tests, detention, fire alarm -> mark papers for pay -> rank up to HoD/Principal -> spend in staff shop",
+  "loop_archetype": "simulation_job",
+  "objectives": "rank up from teacher to principal",
+  "progression": "pay, ranks, staff shop items",
+  "instructions": "run a classroom and rank up",
+  "mechanics": [
+   "job roleplay tasks",
+   "ranks",
+   "per-player classroom",
+   "shop"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "teacher job sim with rank tiers unlocking radio/gate duty features"
+  ],
+  "themes": [
+   "school",
+   "teacher"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "job-sim"
+  ],
+  "monetization_signals": [
+   "rank game passes",
+   "2x pay",
+   "pay packs",
+   "starter pack"
+  ],
+  "update_signals": [
+   "recent update"
+  ],
+  "thumbnails": "bright cartoon scenes of teaching, register, detention; 24 hours hourglass hook",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "multiple role systems, UI-heavy, many tasks, shop",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q02",
+  "loop": "attempt a driving licence test, fail comically; skip stages with robux; troll tools",
+  "loop_archetype": "simulation_job",
+  "objectives": "pass driving exam",
+  "progression": "test stages",
+  "instructions": "description is a joke",
+  "mechanics": [
+   "driving test",
+   "troll powers"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "Kill All/Nuke All admin-style purchases"
+  ],
+  "themes": [
+   "car license",
+   "driving school"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "get-your-license"
+  ],
+  "monetization_signals": [
+   "skip purchases",
+   "kill all",
+   "nuke all"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "FAILED stamps, crashed car, driving school scene",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "driving physics, test area, simple",
+  "novelty": 1,
+  "confidence": 55
+ },
+ {
+  "label": "Q03",
+  "loop": "thrift for clothes at racks -> compete building the best outfit board in rounds -> win cash -> expand collection",
+  "loop_archetype": "party_minigames",
+  "objectives": "win rounds with best outfit board",
+  "progression": "cash, collection, lookbook slots",
+  "instructions": "thrift, compete, win",
+  "mechanics": [
+   "thrifting",
+   "outfit boards",
+   "round voting",
+   "themes"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "thrifting x fashion-board competition"
+  ],
+  "themes": [
+   "fashion",
+   "thrift"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "dress-up"
+  ],
+  "monetization_signals": [
+   "2x cash",
+   "dye kit",
+   "cash packs",
+   "VIP"
+  ],
+  "update_signals": [
+   "new styles every few days"
+  ],
+  "thumbnails": "glossy clothing racks, outfit boards, sparkle",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "many clothing assets, board UI, rounds",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q04",
+  "loop": "take emergency calls, decide on dispatching police/fire/ambulance, manage units and budget",
+  "loop_archetype": "simulation_job",
+  "objectives": "handle calls and budget well",
+  "progression": "money, unlocked days",
+  "instructions": "answer calls, send units",
+  "mechanics": [
+   "call dialogue choices",
+   "unit dispatch",
+   "budget",
+   "AI voices"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "AI-voiced 911 calls"
+  ],
+  "themes": [
+   "911",
+   "dispatcher"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "operator-sim"
+  ],
+  "monetization_signals": [
+   "cash packs",
+   "donations",
+   "unlock all days"
+  ],
+  "update_signals": [
+   "daily updates"
+  ],
+  "thumbnails": "headset operator emoji with call UI",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "voiced content, call UI, map",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q05",
+  "loop": "play a dinosaur and rampage through city: grab, chomp, throw ragdolls, smash cars -> unlock dinosaurs",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "rampage and unlock dinosaurs",
+  "progression": "unlocked dinosaurs and maps",
+  "instructions": "play as a T-Rex, rampage",
+  "mechanics": [
+   "ragdoll physics",
+   "creature control",
+   "destruction",
+   "sandbox controls"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "realistic dinosaur ragdoll sandbox"
+  ],
+  "themes": [
+   "dinosaurs",
+   "city"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "ragdoll-sandbox"
+  ],
+  "monetization_signals": [
+   "everything pass",
+   "dino products",
+   "sandbox controls"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "photoreal dinosaurs rampaging in suburbs",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "3 maps, many creatures, physics, animation",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "hide as mouse or hunt as cat in rounds",
+  "loop_archetype": "party_minigames",
+  "objectives": "survive or catch all mice",
+  "progression": "cheese currency, cosmetics",
+  "instructions": "hide/seek",
+  "mechanics": [
+   "hide and seek",
+   "asymmetric roles",
+   "cosmetics"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "cat and mouse asymmetric hide and seek"
+  ],
+  "themes": [
+   "cat",
+   "mouse"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "hide-and-seek"
+  ],
+  "monetization_signals": [
+   "cheese packs",
+   "cosmetic passes",
+   "laser cutters",
+   "invisibility"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "cat chasing mouse in 3D pink room",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "small maps, two roles",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q07",
+  "loop": "do office tasks (paper, mail, packing), get promoted daily, climb career ladder",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "become the boss",
+  "progression": "money, positions, upgrades",
+  "instructions": "complete office tasks",
+  "mechanics": [
+   "conveyor tasks",
+   "upgrade levels",
+   "promotions"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "office-job incremental with conveyors"
+  ],
+  "themes": [
+   "office",
+   "boss"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "become-the-x"
+  ],
+  "monetization_signals": [
+   "x2 money",
+   "level upgrade products",
+   "auto passes"
+  ],
+  "update_signals": [
+   "updated yesterday"
+  ],
+  "thumbnails": "day 1 to day 100 intern-to-boss transformation",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "has video",
+  "complexity": 2,
+  "complexity_notes": "office map, simple tasks, upgrades",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q08",
+  "loop": "pick gear, blast crash-test dummies, test every Roblox gear",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "try gears",
+  "progression": "none",
+  "instructions": "pick a gear, find dummy",
+  "mechanics": [
+   "gear testing",
+   "ragdoll",
+   "sandbox"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "all classic gears testbed"
+  ],
+  "themes": [
+   "gear",
+   "ragdolls"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "gears-sandbox"
+  ],
+  "monetization_signals": [
+   "emotes",
+   "early access",
+   "donations"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "gear icons grid and dummy being blasted",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "existing gear assets, one map",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q09",
+  "loop": "survive five days at an arctic research station against a creature in blizzards, co-op up to 4",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive until rescue",
+  "progression": "days survived",
+  "instructions": "survive until rescue",
+  "mechanics": [
+   "survival",
+   "creature stalker",
+   "cold management",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "arctic Wendigo-style stalker"
+  ],
+  "themes": [
+   "arctic",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "horror-survival"
+  ],
+  "monetization_signals": [
+   "snowmobile skins",
+   "revive",
+   "bird hunter"
+  ],
+  "update_signals": [
+   "UPD tag"
+  ],
+  "thumbnails": "moody blizzard with pale creature",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "atmospheric lighting, creature AI, multiple systems",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q10",
+  "loop": "clean and decorate rooms to client wishes -> earn stars/coins/styles -> unlock house rooms",
+  "loop_archetype": "simulation_job",
+  "objectives": "complete room requests",
+  "progression": "stars, coins, room unlocks",
+  "instructions": "decorate rooms",
+  "mechanics": [
+   "furniture placement",
+   "client requests",
+   "paint/floor"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "room design requests"
+  ],
+  "themes": [
+   "interior design",
+   "decor"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "decorate-room"
+  ],
+  "monetization_signals": [
+   "furniture products",
+   "paint"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "gorgeous room renders, house cutaway",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "placement system, many furniture assets",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q11",
+  "loop": "dig sand and sell for cash, upgrade, buy shovels, break through to ocean and unleash wave",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "connect river to ocean",
+  "progression": "tools, chapters, pearls",
+  "instructions": "dig and sell sand",
+  "mechanics": [
+   "digging",
+   "upgrade tree",
+   "round events",
+   "chapters"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "dig to release the wave"
+  ],
+  "themes": [
+   "river",
+   "beach"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "dig-a-hole"
+  ],
+  "monetization_signals": [
+   "tool chapter passes",
+   "2x cash",
+   "per-round boosts"
+  ],
+  "update_signals": [
+   "new chapters"
+  ],
+  "thumbnails": "shovel, lava and sea scenes",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "terrain digging",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q12",
+  "loop": "throw knives at animals, luck cards for mutations, pens earn offline, 19 areas",
+  "loop_archetype": "hatch_collect_pets",
+  "objectives": "collect all animals",
+  "progression": "range, areas, knives, animals",
+  "instructions": "throw at animals",
+  "mechanics": [
+   "throwing",
+   "luck cards",
+   "pen income",
+   "training",
+   "index"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "knife-throw animal catching"
+  ],
+  "themes": [
+   "knives",
+   "animals"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "throw-for-animals"
+  ],
+  "monetization_signals": [
+   "lucky",
+   "auto throw",
+   "scaled eggs",
+   "x2"
+  ],
+  "update_signals": [
+   "new knives areas"
+  ],
+  "thumbnails": "rainbow animal with knife and $7.2Qa/s",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "throw mechanic, animals",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q13",
+  "loop": "wrap burgers, throw to hatch animals, lift to throw farther, fuse mutations, trade",
+  "loop_archetype": "hatch_collect_pets",
+  "objectives": "catch rarest animals",
+  "progression": "strength, areas, mutations",
+  "instructions": "throw burgers",
+  "mechanics": [
+   "throw",
+   "strength lifting",
+   "mutations",
+   "fusing",
+   "trading"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "burger hatching variant of throw for animals"
+  ],
+  "themes": [
+   "burger",
+   "animals"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "throw-for-animals"
+  ],
+  "monetization_signals": [
+   "cash packs",
+   "lucky burgers",
+   "strength packs"
+  ],
+  "update_signals": [
+   "limited shop",
+   "24 hour event"
+  ],
+  "thumbnails": "burger throw with +$465B/s",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "throw mechanic, many animals",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q14",
+  "loop": "mind a Thai petrol pump at night, earn 1000 baht before dawn, light incense to survive ghosts",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive night and reach 1000 baht",
+  "progression": "night progress",
+  "instructions": "guard shop, pray",
+  "mechanics": [
+   "night shift",
+   "incense",
+   "Thai ghosts",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Thai folk horror with Isan voiceover"
+  ],
+  "themes": [
+   "Thai ghosts",
+   "petrol station"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "horror-shift"
+  ],
+  "monetization_signals": [
+   "shaman book",
+   "temple donations"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "dark shots with title overlay",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "voiced, creature models",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "break blocks for loot and guns to survive horrors at night",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "survive the night",
+  "progression": "gems, guns",
+  "instructions": "break blocks",
+  "mechanics": [
+   "block breaking",
+   "guns",
+   "airdrops",
+   "horrors"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "horrors with minecraft-like blocks"
+  ],
+  "themes": [
+   "horror",
+   "guns"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "drops-are-x"
+  ],
+  "monetization_signals": [
+   "gun passes",
+   "airdrops",
+   "nukes"
+  ],
+  "update_signals": [
+   "updated yesterday"
+  ],
+  "thumbnails": "horror with gun and blocks",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "voxel world, guns",
+  "novelty": 1,
+  "confidence": 65
+ }
+]
