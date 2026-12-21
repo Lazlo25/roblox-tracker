@@ -1,0 +1,27 @@
+{
+  "new": [
+    {"chart": "uc", "statement": "Games with daily or playtime reward systems hold higher Up-and-Coming positions among games of the same age",
+     "test": {"feature": "mech_daily_rewards", "metric": "uc_pos", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Solo loops hold higher Up-and-Coming positions than social ones among games of the same age",
+     "test": {"feature": "social=solo", "metric": "uc_pos", "type": "binary", "direction": "+"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Cut-to-fit block puzzles with faced blocks and a scissors or chainsaw twist are a one-premise wave: Make Them Fit! (12 days, Up-and-Coming #3, Top Trending #26, 3.2M visits, 63% likes) and [✂️] Cut To Fit (7 days, Up-and-Coming #13, Top Trending #52, 2.2M visits, 68% likes) entered within days of each other",
+     "rationale": "Both sell hints, skips and weapon-themed passes (cleaver, chainsaw, katana) on a plain drag-and-cut loop that a hobbyist can build, and both have like ratios under 70%. Confirm if a third clone or either game reaches Top Earning or Most Popular within two weeks; refute if both fall off Up-and-Coming within a week, as most puzzle ports have (H-x-093)."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 22,
+     "statement": "A seasonal horror launched days before its holiday can break out as a brand-new game: Santa Doesn't Knock (3 days old, 3.0M visits, Up-and-Coming #12, Top Trending #49, 88% likes) sells no passes and only six products, mostly a tip-Santa ladder from 15 to 500 R$",
+     "rationale": "It runs against H-tt-094, which says Christmas content works better as an update to a live hit. One game with a heavy creepy thumbnail and a jumpscare-gift ladder; confirm if it holds Up-and-Coming past December 25, refute if it drops out within a week of the holiday."},
+    {"chart": "te", "kind": "qualitative", "confidence": 22,
+     "statement": "Open-world three-role monster games can price permanent vehicle and loadout passes at 399 to 1,799 R$ and still climb: Siren: INVASION (17 days, 15.3M visits) rose 318 places to Top Earning #139 and sits on Most Popular #39 with a Super Soldier 1,799, permanent Jet 999 and Missile Helicopter 699, each with a gift twin product",
+     "rationale": "Fits the price findings H-te-006 and H-te-025, but it is one fast-rising game, and the Siren Head character is a free fan hook. Confirm if it holds Top Earning below 200 for two weeks; refute if the rise reverses as the launch spike fades."},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Fan-made asymmetric monster survival (THE BLEAK, an SCP-096 style 1 vs All with 39.4K favorites at 15 days, and Siren: INVASION at 17 days) reaches several charts within three weeks, with the monster role sold as a product (Be Next Monster 19 R$, Early Siren Entity 349 R$)",
+     "rationale": "H-x-105 was retired at 25% after the earlier cases faded; two more cases are on four charts today (THE BLEAK on Top Trending #36 and Up-and-Coming #6, Siren on all four). Confirm if both are still on two or more charts in two weeks; refute if THE BLEAK falls off within ten days."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-021", "confidence": 82, "note": "Real Plane Damage (30 days, 30.4M visits) is on Most Popular #33, Top Trending #14 and Top Earning #132; Real Physics Destruction entered Most Popular; Realistic Truck Crashing, Ragdoll Reactions and Ragdoll Superpowers sit on Up-and-Coming."},
+    {"id": "H-x-010", "confidence": 68, "note": "Ride an E-Scooter (57 days, Top Trending #63, 403K favorites) sells scooters up to 1,699 R$, and MXL (5 days, 5.3M visits, Top Earning #391) sells bike packs of 79 to 199 R$ on a two-product catalog."},
+    {"id": "H-x-006", "confidence": 66, "note": "The Last Train [Anomaly] (28 days, 10.0M visits) entered Most Popular and holds Top Trending #22 and Up-and-Coming #9, and Pump Lot Anomaly (62 days, 96% likes) is on Up-and-Coming #83, so the anomaly twist now spans a train, a gas station and job sims."}
+  ],
+  "actions": [],
+  "retire": []
+}

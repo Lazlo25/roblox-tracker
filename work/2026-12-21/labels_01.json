@@ -1,0 +1,701 @@
+[
+ {
+  "label": "Q01",
+  "loop": "drag block pieces into a board; cut oversize blocks with scissors/chainsaw -> complete puzzle -> next level",
+  "loop_archetype": "other",
+  "objectives": "fill the frame each level",
+  "progression": "levels, rewards at levels 1-50",
+  "instructions": "drag blocks onto the board, cut the ones too big",
+  "mechanics": [
+   "block puzzle",
+   "cutting",
+   "hints",
+   "levels"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "cute screaming blocks being cut (dark-humor twist on block puzzle)"
+  ],
+  "themes": [
+   "puzzle",
+   "blocks",
+   "scissors"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "cut-to-fit clone wave"
+  ],
+  "monetization_signals": [
+   "level rewards pass 499",
+   "extra tears/hints",
+   "skip level",
+   "weapon passes"
+  ],
+  "update_signals": [
+   "updated daily"
+  ],
+  "thumbnails": "cute faces crying blocks, chainsaw/scissors, bright blue bg",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "simple 2D-style board puzzle, drag/cut logic, level data",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q02",
+  "loop": "survivors close gates and evade a monster (SCP-096-like) while one player is the monster hunting them",
+  "loop_archetype": "horror_escape",
+  "objectives": "survivors contain the monster / monster kills all",
+  "progression": "coins, suits, monster skins",
+  "instructions": "survivors shut gates, don't get caught; monster kills everyone",
+  "mechanics": [
+   "asymmetric 1vsAll",
+   "gates",
+   "grab/throw",
+   "coins"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "SCP-096 'Shy Guy' asymmetric facility horror"
+  ],
+  "themes": [
+   "SCP",
+   "facility",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "SCP",
+   "asymmetric horror",
+   "1 vs all"
+  ],
+  "monetization_signals": [
+   "2x coins",
+   "2x monster chance",
+   "be next monster",
+   "coin bundles up to 999",
+   "monster skin"
+  ],
+  "update_signals": [
+   "updated today",
+   "18 languages"
+  ],
+  "thumbnails": "first-person grabbing hands, dark facility corridors, gas-mask logo",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "first-person animated arms, facility map, monster AI/player roles, multiplayer roles",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q03",
+  "loop": "babysit a boy, bake cookies, tuck him in, survive Santa knocking (horror)",
+  "loop_archetype": "horror_escape",
+  "objectives": "get the boy asleep before Santa arrives and survive",
+  "progression": "survive the night; cosmetic gifts via products",
+  "instructions": "bake cookies, put the boy to bed, avoid Santa",
+  "mechanics": [
+   "task horror",
+   "jumpscares",
+   "co-op 1-3"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Christmas Eve 1997 babysitter horror, seasonal"
+  ],
+  "themes": [
+   "Christmas",
+   "Santa",
+   "babysitter",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "christmas horror",
+   "jumpscare"
+  ],
+  "monetization_signals": [
+   "jumpscare product",
+   "scare the server",
+   "tip Santa products"
+  ],
+  "update_signals": [
+   "seasonal Christmas",
+   "updated today"
+  ],
+  "thumbnails": "creepy monster Santa, gore/horror art, dark",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "detailed monster models, animation, scripted scares, house map",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q04",
+  "loop": "drag blocks into frame; snip oversize blocks with scissors -> blender -> next level",
+  "loop_archetype": "other",
+  "objectives": "fill every square, endless levels",
+  "progression": "levels 4x4 to 7x7, hints, gifts",
+  "instructions": "fit blocks, cut those that are too big",
+  "mechanics": [
+   "block puzzle",
+   "cutting",
+   "hints",
+   "daily gifts",
+   "dark mode"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "blocks with faces, blender"
+  ],
+  "themes": [
+   "puzzle",
+   "scissors",
+   "blocks"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "cut-to-fit clone wave"
+  ],
+  "monetization_signals": [
+   "VIP 299",
+   "weapon cutters",
+   "hints",
+   "super scissors",
+   "mega pack"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "glossy 3D blocks with faces being snipped, scissors",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 1,
+  "complexity_notes": "simple board puzzle, glossy models",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q05",
+  "loop": "ride scooters, pull wheelies/tricks, earn cash, buy/tune scooters, escape police",
+  "loop_archetype": "simulation_job",
+  "objectives": "best trick score, collect scooters",
+  "progression": "cash, scooter tiers, tuning",
+  "instructions": "ride, wheelie, trick, earn money, tune, evade police",
+  "mechanics": [
+   "vehicle sim",
+   "tricks",
+   "tuning",
+   "police chase",
+   "leaderboard"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "scooter trick + police chase mix"
+  ],
+  "themes": [
+   "scooters",
+   "tricks",
+   "winter"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "vehicle sim",
+   "trick sim"
+  ],
+  "monetization_signals": [
+   "cash bundles 59-1699",
+   "exclusive scooters up to 1699",
+   "2x cash/xp",
+   "VIP"
+  ],
+  "update_signals": [
+   "winter update",
+   "updated today"
+  ],
+  "thumbnails": "characters doing wheelies on scooters/motorbikes and ramps, Santa hat",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "vehicle physics, large map, tuning/customisation, police AI",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q06",
+  "loop": "browse catalog, try faces/emotes/outfits on avatar, dance with 500+ emotes",
+  "loop_archetype": "roleplay_social",
+  "objectives": "create outfits, try emotes",
+  "progression": "emotes, titles, streak",
+  "instructions": "like for more emotes, try picks",
+  "mechanics": [
+   "avatar editor",
+   "emotes",
+   "catalog browsing",
+   "streaks"
+  ],
+  "social": "social_hub",
+  "competitive": "none",
+  "unique": [
+   "catalog-style avatar creator clone"
+  ],
+  "themes": [
+   "avatar",
+   "fashion",
+   "emotes"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "avatar editor",
+   "emote"
+  ],
+  "monetization_signals": [
+   "titles 19-59",
+   "effects 39-59",
+   "recover streak"
+  ],
+  "update_signals": [
+   "more emotes for likes"
+  ],
+  "thumbnails": "UI screenshots of avatar editor, classic faces",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "UI-heavy but no map; uses catalog APIs",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q07",
+  "loop": "place firecracker, light it, run; bangs earn money/XP; buy bigger crackers",
+  "loop_archetype": "simulation_job",
+  "objectives": "become the loudest pyro; level up",
+  "progression": "XP, cash, bigger firecrackers",
+  "instructions": "place, light, run",
+  "mechanics": [
+   "physics sim",
+   "explosions",
+   "props",
+   "daily missions"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "realistic firecracker brands/sounds, New Year timing"
+  ],
+  "themes": [
+   "firecrackers",
+   "New Year",
+   "explosions"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "new years",
+   "explosion sim"
+  ],
+  "monetization_signals": [
+   "VIP 299",
+   "no cooldown",
+   "2x cash",
+   "earplugs/igniters upgrades",
+   "nuke 149"
+  ],
+  "update_signals": [
+   "winter update",
+   "updated today"
+  ],
+  "thumbnails": "close-up firecrackers, sparks, exploding mailbox",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "physics explosions, sound design, simple map",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q08",
+  "loop": "wipe snow off ice with tools, earn cash, upgrade tools, ride bigger ice machines",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "clear every spot; go from sponge to ice machine",
+  "progression": "cash, shards, tool tiers, wins, rebirth-like classes",
+  "instructions": "wipe snow, earn, upgrade",
+  "mechanics": [
+   "cleaning sim",
+   "tools",
+   "incremental",
+   "luck/spins",
+   "co-op 4"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "ice rink cleaning (powerwash-sim variant) winter"
+  ],
+  "themes": [
+   "ice",
+   "snow",
+   "cleaning",
+   "winter"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "clean sim",
+   "powerwash-style"
+  ],
+  "monetization_signals": [
+   "many passes 49-899",
+   "permanent snowplow 899",
+   "2x luck/cash",
+   "shard packs",
+   "cash boosts"
+  ],
+  "update_signals": [
+   "winter theme",
+   "updated 12-19"
+  ],
+  "thumbnails": "snowy ice scrubbing, smiley face, squeegee, 'NOW' hourglass",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "single pond map, tools, simple loops",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q09",
+  "loop": "perform shows on your stage, earn cash, upgrade bus/stage and fans",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "grow from cardboard box to Galaxy Stage",
+  "progression": "12 stage tiers, cash, fans",
+  "instructions": "perform, upgrade stage, decorate",
+  "mechanics": [
+   "tycoon",
+   "performance",
+   "voice chat mic",
+   "plots",
+   "emotes"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "voice chat plays through stage speakers"
+  ],
+  "themes": [
+   "concert",
+   "rapper",
+   "music"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "grow-a-x"
+  ],
+  "monetization_signals": [
+   "mega stage 699",
+   "2x cash",
+   "auto passes",
+   "packs"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "rapper character art, crowd and stage lights",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "plots, crowd NPCs, tiers",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q10",
+  "loop": "parkour and fight, earn rolls to unlock gadgets/styles",
+  "loop_archetype": "combat_pvp",
+  "objectives": "fight and parkour with friends",
+  "progression": "rolls, gadgets, styles, crew",
+  "instructions": "run, jump, fight",
+  "mechanics": [
+   "parkour",
+   "fighting",
+   "gacha rolls",
+   "crews"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "parkour + melee combat mix"
+  ],
+  "themes": [
+   "parkour",
+   "fighting"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "parkour"
+  ],
+  "monetization_signals": [
+   "roll bundles up to 4750",
+   "VIP 500",
+   "spellbound case",
+   "black market 8000"
+  ],
+  "update_signals": [
+   "alpha updates"
+  ],
+  "thumbnails": "simple blocky characters 'drop kick someone' text",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "movement system and combat, alpha",
+  "novelty": 1,
+  "confidence": 65
+ },
+ {
+  "label": "Q11",
+  "loop": "escape flooded prison via obstacle stages, use items/batons",
+  "loop_archetype": "obby_platformer",
+  "objectives": "escape the prison",
+  "progression": "stages, items",
+  "instructions": "navigate obstacles, avoid guards, unlock items",
+  "mechanics": [
+   "obby",
+   "stage skip",
+   "item rentals",
+   "batons"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "ocean-themed prison escape obby"
+  ],
+  "themes": [
+   "prison",
+   "ocean",
+   "escape"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "prison escape obby",
+   "50% off sale"
+  ],
+  "monetization_signals": [
+   "35 passes, batons 250-1000",
+   "50% off sale",
+   "skip stage",
+   "rent items"
+  ],
+  "update_signals": [
+   "items update"
+  ],
+  "thumbnails": "underwater prison with guard",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "obby with items",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q12",
+  "loop": "use tools/vehicles/weapons on ragdoll dummies in sandbox",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "wreck dummies with physics",
+  "progression": "tool tiers, cash",
+  "instructions": "bonk, launch, watch them flop",
+  "mechanics": [
+   "ragdoll physics",
+   "sandbox",
+   "vehicles",
+   "slow-mo/rewind"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "T-rex arena, time rewind"
+  ],
+  "themes": [
+   "ragdoll",
+   "physics",
+   "winter"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "ragdoll",
+   "dummy sandbox"
+  ],
+  "monetization_signals": [
+   "30 passes up to 699",
+   "tool tiers",
+   "kill crate",
+   "vehicles"
+  ],
+  "update_signals": [
+   "winter update",
+   "updated today"
+  ],
+  "thumbnails": "ragdoll dummies hit by bat, tanks, truck",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "ragdoll physics, many tools and vehicles",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q13",
+  "loop": "build on pixel island, place 675 blocks, visit other islands",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "build anything",
+  "progression": "levels, blocks",
+  "instructions": "build, dig, TNT, visit friends' islands",
+  "mechanics": [
+   "building",
+   "blocks",
+   "TNT",
+   "save slots",
+   "daily rewards"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Minecraft-style voxel building on Roblox"
+  ],
+  "themes": [
+   "building",
+   "island",
+   "pixel"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "building sandbox"
+  ],
+  "monetization_signals": [
+   "admin commands 676",
+   "block packs",
+   "troll products (kill/jumpscare everyone)"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "pixel houses on islands",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "voxel placement and save system",
+  "novelty": 0,
+  "confidence": 75
+ },
+ {
+  "label": "Q14",
+  "loop": "co-op climb mountains as bunnies, ragdoll-jump over gaps, collect carrots",
+  "loop_archetype": "obby_platformer",
+  "objectives": "reach the summit with a friend",
+  "progression": "worlds, coins, hats",
+  "instructions": "jump gaps, help each other, find carrots",
+  "mechanics": [
+   "co-op climbing",
+   "ragdoll",
+   "checkpoints",
+   "revives"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Russian-language description, Gang-beasts-ish bunnies (Bunny-climb trend)"
+  ],
+  "themes": [
+   "bunnies",
+   "mountain",
+   "co-op"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "co-op climb",
+   "bunny"
+  ],
+  "monetization_signals": [
+   "unlimited revives 499",
+   "VIP",
+   "skips",
+   "coin bundles",
+   "auras"
+  ],
+  "update_signals": [
+   "new worlds",
+   "updated today"
+  ],
+  "thumbnails": "floppy bunnies over spikes",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "ragdoll physics, levels",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q15",
+  "loop": "design a base, collect rare pets, steal others' pets, defend",
+  "loop_archetype": "steal_defend_base",
+  "objectives": "collect rare pets and expand base",
+  "progression": "rebirths, pet rarity",
+  "instructions": "steal pets, defend yours",
+  "mechanics": [
+   "steal",
+   "base building",
+   "rebirth",
+   "pet collection"
+  ],
+  "social": "pvp",
+  "competitive": "none",
+  "unique": [
+   "steal-a-brainrot style with pets/doghouse build"
+  ],
+  "themes": [
+   "pets",
+   "stealing"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "steal-a-x"
+  ],
+  "monetization_signals": [
+   "ban hammer 999",
+   "x2 money",
+   "skip rebirths",
+   "forcefield",
+   "server luck"
+  ],
+  "update_signals": [
+   "still very new"
+  ],
+  "thumbnails": "thief with pets and lasers",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "base, lasers, pets",
+  "novelty": 0,
+  "confidence": 80
+ }
+]
