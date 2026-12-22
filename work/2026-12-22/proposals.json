@@ -1,0 +1,27 @@
+{
+  "new": [
+    {"chart": "tt", "statement": "Horror and escape loops hold higher Top Trending positions than other young games",
+     "action": "Launch a free-to-play horror game",
+     "test": {"feature": "loop=horror_escape", "metric": "tt_pos", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Games with more page images hold higher Up-and-Coming positions within the same age band",
+     "action": "Upload six or more page images",
+     "test": {"feature": "media_images", "metric": "uc_pos", "type": "corr", "direction": "+", "strata": "age"}},
+    {"chart": "te", "statement": "Story and adventure loops earn a higher Top Earning position for their CCU than other profiled loops",
+     "action": "Build a story-driven co-op loop",
+     "test": {"feature": "loop=story_adventure", "metric": "te_eff", "type": "binary", "direction": "+"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Gorilla Tag style hand-drag locomotion inside lab-horror maps (Brutal Ape at 31 days with 104 cosmetic products, Lethal Ape Experience, Fatal Baboons) is a durable sub-template: all three sit on Up-and-Coming, Most Popular or Top Earning at once, and sell skins, coins and a 'be the monster' or monster-chance product",
+     "rationale": "Brutal Ape entered Up-and-Coming #87 today at 92% likes, while the two older ape/baboon labs hold Top Earning #297 and #304. If a fourth young ape lab reaches Up-and-Coming within a month, or Brutal Ape reaches Top Earning, raise confidence; if it fades within three weeks like earlier monster waves, retire."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Single-uniform job sims with a rotating list of incident types (Mall Cop Sim, Lifeguard Sim, My Tattoo Shop) enter Up-and-Coming or Top Earning with rank ladders and sell 'early vehicle' or 'skip' products priced up to 499 R$",
+     "rationale": "Mall Cop Sim (19 days, 3 passes, 35 products) and My Tattoo Shop (22 days, 64 products) are on Up-and-Coming today and Lifeguard Sim (40 days) is on Top Earning and Most Popular. Confirm if profiled simulation_job games keep a higher Up-and-Coming percentile than other loops after the holidays; refute if they fall together once the December slot ends."},
+    {"chart": "x", "kind": "qualitative", "confidence": 18,
+     "statement": "Catalog-funnel games with no passes (Trending Emote Dance with 0 passes and donation-only products; Coded Fashion Show with 1 pass) can reach 1.8-1.9M visits in about two weeks by sending players to Roblox Marketplace items",
+     "rationale": "Both are on Up-and-Coming within 17 days at 79-89% likes while selling almost nothing in-game. Tracker data that would confirm it: whether either reaches Top Earning (unlikely if the revenue goes to catalog items) or stays on Up-and-Coming beyond 30 days."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-110", "confidence": 25, "note": "Brutal Ape (ape-physics Backrooms monster game, 31 days) adds a fourth fan-made monster survival title on Up-and-Coming; Anomaly Airlines (19 days, 11.8K votes at 96%) is the first one from this wave with a strong like ratio, but it sits low on the chart."}
+  ],
+  "actions": [],
+  "retire": []
+}
