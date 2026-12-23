@@ -1,0 +1,34 @@
+{
+  "new": [
+    {"chart": "uc", "statement": "Games advertising leaderboards rank lower on Up-and-Coming among games of the same age",
+     "action": "Lead with the loop, not leaderboards",
+     "test": {"feature": "mech_leaderboard", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Young games with lower player caps (small co-op servers) gain more Top Trending momentum than games of similar age with large servers",
+     "action": "Launch with small servers",
+     "test": {"feature": "max_players", "metric": "tt_mom", "type": "corr", "direction": "-", "strata": "age"}},
+    {"chart": "uc", "statement": "Games whose thumbnails lead with character art hold higher Up-and-Coming positions than games of the same age",
+     "action": "Lead the thumbnail with character art",
+     "test": {"feature": "thumb=character_art", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Official Roblox adaptations of viral PC or web co-op games (Fart Together: all players steer one boat, with a World 3 update at 49 days, 9.7M visits, 374K favorites, 92% likes) reach Top Trending with 55 developer products and only three passes, a licence-plus-physics template distinct from clones",
+     "action": "Adapt a viral co-op game officially",
+     "rationale": "Fart Together is on Top Trending #80 at 49 days with a revive/raft-prank product ladder; confirm if more licensed adaptations appear on Top Trending or Up-and-Coming and hold their like ratio above 90%, refute if they fade within three weeks like unlicensed copies."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Judgement-and-inspection loops with decoys (Is It Haunted?: study client photos and call HAUNTED or SAFE across 31 cases; Anomalies During The Test: proctor an exam and spot non-human students) cross the anomaly-spotting hook with a case-chain progression, and sell redo, skip and reveal products",
+     "rationale": "Is It Haunted? is on Top Trending #61 at 92 days with 111K favorites but only 71% likes, and Anomalies During The Test sits on Up-and-Coming #71 at 72 days with 65% likes; both are low-like-ratio games, so check whether such loops keep position after the first month or fade like curiosity hooks (H-x-009 was retired)."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Competitive social-deduction and compatibility quizzes (How Bestie Are We? at 32% likes on Up-and-Coming #53 within 9 days, 3 products priced 9 to 29 R$) can enter Up-and-Coming on a curiosity thumbnail alone but monetize almost nothing",
+     "rationale": "Pairs with H-x-009 (retired): data to confirm is whether low-like (below 40%) quiz games drop off Up-and-Coming within two weeks and never appear on Top Earning; refute if one holds position past day 21."},
+    {"chart": "x", "kind": "qualitative", "confidence": 24,
+     "statement": "Realistic hauling and vehicle sims with deformable terrain (Mud Sprinter: Offroad, Southern Mudding) keep rising by selling many limited-vehicle products (74 and 89 products, vehicles priced 299 to 799 R$) instead of a 2x pass, and Southern Mudding's Friday update cadence is a stated retention hook",
+     "action": "Sell limited vehicles on a weekly update cadence",
+     "rationale": "Southern Mudding (464 days, 544.7M visits) is on Top Earning #111 while Mud Sprinter (35 days, alpha) sits on Up-and-Coming #82; confirm if Mud Sprinter reaches Top Earning within 60 days, refute if its limited-vehicle sales do not lift its earning position."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-112", "confidence": 28, "note": "Be a teacher! (Report Cards update) is a rank-ladder job sim at 17 days that sits on all four charts (Most Popular #19, Top Earning #418, Top Trending #11, Up-and-Coming #26, 31.6M visits, 85% likes) with 11 passes and 75 products; Superhero Sim (10 days, Up-and-Coming #25, 28 passes) shows the same incident-list job-sim pattern, so the pattern strengthens."},
+    {"id": "H-x-021", "confidence": 82, "note": "Today's new profiles add 0 to 1000 mph, Ragdoll School and Realistic Ragdoll Accidents on Up-and-Coming (the last two sit near the bottom of the chart at 10 and 23 days, with Ragdoll School's 69.5K favorites at 10 days), so the wave persists but the newest entries rank low."},
+    {"id": "H-x-006", "confidence": 66, "note": "The Last Train [Anomaly] (30 days, 15.4M visits) now sits on Top Earning #345, Most Popular #67, Top Trending #16 and Up-and-Coming #11 with no passes and 103 gem products, so the anomaly twist still reaches every chart; confidence unchanged because its 76% like ratio is the weakest of the group."}
+  ],
+  "actions": [],
+  "retire": []
+}

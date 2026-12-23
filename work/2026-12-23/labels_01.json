@@ -1,0 +1,683 @@
+[
+ {
+  "label": "Q01",
+  "loop": "study photos from clients -> decide haunted or safe -> earn money -> upgrade shop and buy furniture -> unlock next case",
+  "loop_archetype": "story_adventure",
+  "objectives": "solve all 31 cases",
+  "progression": "cases unlocked, shop upgrades, money",
+  "instructions": "examine each photo and choose HAUNTED or SAFE; beware decoys",
+  "mechanics": [
+   "photo inspection",
+   "deduction",
+   "shop upgrades",
+   "furniture buying",
+   "case chain"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "Papers-Please-style judgement applied to horror photos",
+   "hidden-object spotting"
+  ],
+  "themes": [
+   "horror",
+   "investigation",
+   "photos",
+   "christmas"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "is-it-haunted",
+   "spot-the-anomaly"
+  ],
+  "monetization_signals": [
+   "premium furniture pass",
+   "x2 paycheck",
+   "money packs",
+   "redo/skip client products",
+   "starter packs"
+  ],
+  "update_signals": [
+   "Christmas night event",
+   "new clients on like/favorite"
+  ],
+  "thumbnails": "scary photo with night vision, haunted/safe buttons, CCTV-style title card; icon is a distorted dog face",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "yes",
+  "complexity": 2,
+  "complexity_notes": "single shop room, photo assets and UI, case scripting",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q02",
+  "loop": "push the shared boat with fart-powered thrust together -> clear obstacle courses -> reach finish -> earn coins/gems -> unlock worlds",
+  "loop_archetype": "obby_platformer",
+  "objectives": "reach the finish line together",
+  "progression": "worlds, coins, gems",
+  "instructions": "aim direction and time your blast; coordinate with crew",
+  "mechanics": [
+   "co-op physics",
+   "shared boat",
+   "obstacle courses",
+   "coins/gems",
+   "worlds"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "licensed adaptation of a viral PC co-op game",
+   "all players steer one vehicle"
+  ],
+  "themes": [
+   "hippos",
+   "farts",
+   "boat",
+   "co-op"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "fart-together",
+   "physics-coop"
+  ],
+  "monetization_signals": [
+   "VIP crew",
+   "double coins",
+   "infinite fart",
+   "coin/gem packs",
+   "revive",
+   "raft prank products"
+  ],
+  "update_signals": [
+   "WORLD 3 update"
+  ],
+  "thumbnails": "bright cartoon hippos on inflatable raft with fart clouds, spikes, hazards",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "yes",
+  "complexity": 3,
+  "complexity_notes": "physics-based shared boat, multiple worlds, many products",
+  "novelty": 1,
+  "confidence": 85
+ },
+ {
+  "label": "Q03",
+  "loop": "hit boost strip -> crash car into obstacles -> earn cash per crash -> open crates and buy vehicles/levels",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "maximize destruction and cash",
+  "progression": "cash, crates, vehicles, levels",
+  "instructions": "launch at up to 1000 mph into obstacles",
+  "mechanics": [
+   "crash physics",
+   "deformable cars",
+   "crates",
+   "daily quests",
+   "friend bonus"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "soft-body-like crash damage with avatar riding the car"
+  ],
+  "themes": [
+   "cars",
+   "crash",
+   "physics"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "crash-test",
+   "car-destruction"
+  ],
+  "monetization_signals": [
+   "crates",
+   "x2-x64 money",
+   "friend cash bonus"
+  ],
+  "update_signals": [
+   "new vehicles and levels"
+  ],
+  "thumbnails": "cars exploding with parts flying, avatar flung, shattered windshield",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "crash deformation, 38 vehicles, 19 levels, replay system",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q04",
+  "loop": "smash town to fill power bar -> evolve into next animal -> fight players/police -> rebirth",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "evolve through 68 animals",
+  "progression": "animal tier, points, rebirths, mutations",
+  "instructions": "click to attack, E special, R evolve",
+  "mechanics": [
+   "+1 evolution",
+   "smashing",
+   "pvp",
+   "mutations",
+   "rebirth"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "animal evolution chain combined with destruction"
+  ],
+  "themes": [
+   "animals",
+   "monsters",
+   "city smash"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "plus-one",
+   "evolve-an-animal"
+  ],
+  "monetization_signals": [
+   "giant ape pass",
+   "2x points",
+   "mutation rolls",
+   "skips",
+   "server 2x"
+  ],
+  "update_signals": [
+   "none"
+  ],
+  "thumbnails": "evolution lineup from bunny to gorilla to yeti, destroyed houses, police",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "animal models, destruction, evolve system",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q05",
+  "loop": "answer emergency calls -> rescue people with powers -> earn cash and reputation -> upgrade powers and unlock suits",
+  "loop_archetype": "simulation_job",
+  "objectives": "become the city's top hero",
+  "progression": "cash, reputation, power levels, suits",
+  "instructions": "jump twice to fly, punch, eye beams, grab and lift",
+  "mechanics": [
+   "flying",
+   "rescue missions",
+   "punching",
+   "upgrades",
+   "reputation"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "scripted cinematic rescues like lifting buses and trains"
+  ],
+  "themes": [
+   "superhero",
+   "rescue",
+   "city"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "superhero-sim"
+  ],
+  "monetization_signals": [
+   "28 game passes",
+   "hero bundles",
+   "reputation products",
+   "save packs"
+  ],
+  "update_signals": [
+   "new calls on like/favorite"
+  ],
+  "thumbnails": "hero lifting a bus, stopping a train, smashing a skyscraper",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "large city, many scripted set-piece events, flight and physics",
+  "novelty": 2,
+  "confidence": 80
+ },
+ {
+  "label": "Q06",
+  "loop": "ride realistic motorcycles through detailed environments",
+  "loop_archetype": "racing_driving",
+  "objectives": "free-ride",
+  "progression": "unclear",
+  "instructions": "none",
+  "mechanics": [
+   "motorcycle handling",
+   "free roam"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "realistic bike photography style"
+  ],
+  "themes": [
+   "motorcycles"
+  ],
+  "audience": "older",
+  "trend_hooks": [
+   "realistic-vehicle"
+  ],
+  "monetization_signals": [
+   "two premium bike passes"
+  ],
+  "update_signals": [
+   "update tag"
+  ],
+  "thumbnails": "photoreal dark moody motorcycle renders and logo",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "yes",
+  "complexity": 3,
+  "complexity_notes": "detailed bikes and environments",
+  "novelty": 1,
+  "confidence": 60
+ },
+ {
+  "label": "Q07",
+  "loop": "swing across pipes in dark halls -> stay quiet from blind monster -> throw items to distract -> escape 9 halls",
+  "loop_archetype": "horror_escape",
+  "objectives": "escape all 9 halls",
+  "progression": "hall progression, equipment slots, coins",
+  "instructions": "hang, throw rock to distract, rescue friends",
+  "mechanics": [
+   "hanging traversal",
+   "sound-based stealth",
+   "throwables",
+   "co-op rescue"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "blind monster hunted by sound while hanging on pipes"
+  ],
+  "themes": [
+   "monster",
+   "industrial",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "sound-stealth-horror"
+  ],
+  "monetization_signals": [
+   "slot passes",
+   "coin packs",
+   "throwable products",
+   "auras and trails"
+  ],
+  "update_signals": [
+   "none"
+  ],
+  "thumbnails": "spindly monster below, players hanging from pipes in warm tunnels",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "9 halls, monster AI, hanging mechanics, sound system",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q08",
+  "loop": "answer quiz questions with a friend -> compare answers -> reveal compatibility -> keep streak",
+  "loop_archetype": "party_minigames",
+  "objectives": "high compatibility score",
+  "progression": "bestie streak",
+  "instructions": "answer questions and compare",
+  "mechanics": [
+   "quiz",
+   "compatibility score",
+   "streak"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "friendship compatibility quiz"
+  ],
+  "themes": [
+   "besties",
+   "quiz"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "bestie-quiz"
+  ],
+  "monetization_signals": [
+   "skip products with 50 OFF"
+  ],
+  "update_signals": [
+   "none"
+  ],
+  "thumbnails": "bright pink bestie quiz graphics with emojis",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "UI-only quiz",
+  "novelty": 0,
+  "confidence": 75
+ },
+ {
+  "label": "Q09",
+  "loop": "click for +1 skill -> upgrade body and balls -> win penalty shootouts -> ascend",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "become like Ronaldo",
+  "progression": "skill, wins, ascensions",
+  "instructions": "shoot, save, fake shot",
+  "mechanics": [
+   "+1 clicking",
+   "penalty shootouts",
+   "pvp matches",
+   "ascend"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "+1 clicker with real shootout minigame"
+  ],
+  "themes": [
+   "football",
+   "penalties",
+   "christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "plus-one",
+   "football"
+  ],
+  "monetization_signals": [
+   "galaxy pitch",
+   "skill multipliers",
+   "rebirth skips",
+   "auto clicker"
+  ],
+  "update_signals": [
+   "Christmas update"
+  ],
+  "thumbnails": "+1 icons, soccer pitch, 1% to 100% comparison",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "stadium, shootout logic, click systems",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q10",
+  "loop": "observe students taking exams -> spot non-human ones -> survive when lights go out",
+  "loop_archetype": "horror_escape",
+  "objectives": "make it to the end",
+  "progression": "exam rounds, classes",
+  "instructions": "identify anomalous students and hide",
+  "mechanics": [
+   "observation",
+   "anomaly spotting",
+   "hide from creature",
+   "revive"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "teacher-observer role with anomaly students"
+  ],
+  "themes": [
+   "school",
+   "exam",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "spot-the-anomaly"
+  ],
+  "monetization_signals": [
+   "revive",
+   "reveal",
+   "hints",
+   "starter pack"
+  ],
+  "update_signals": [
+   "none"
+  ],
+  "thumbnails": "creepy students with stretching arms, classroom scene",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "classroom, NPC students, simple AI",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q11",
+  "loop": "break one block for loot -> craft gear and spin superpowers -> survive night monsters -> boss every 5 nights",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "survive as many nights as possible",
+  "progression": "powers, gear, nights, island",
+  "instructions": "break block, craft, spin powers, survive",
+  "mechanics": [
+   "one block",
+   "superpowers",
+   "gacha spins",
+   "bosses",
+   "hardcore mode"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "one-block survival fused with superhero powers and horror monsters"
+  ],
+  "themes": [
+   "superpowers",
+   "horror",
+   "minecraft-like",
+   "christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "one-block",
+   "superpowers"
+  ],
+  "monetization_signals": [
+   "24 passes up to 5000",
+   "luck",
+   "power runs",
+   "armor sets"
+  ],
+  "update_signals": [
+   "Christmas update Dec 20"
+  ],
+  "thumbnails": "laser eyes versus tall monster, anime-style beams, Santa-hatted icon",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "50 powers, 20+ monsters, bosses, crafting",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q12",
+  "loop": "start engine -> earn coins from rev speed -> buy bigger engines -> open crates -> race",
+  "loop_archetype": "merge_upgrade",
+  "objectives": "build bigger engines and top leaderboards",
+  "progression": "engines, coins, garage points, race career",
+  "instructions": "ignition, starter, throttle, shift",
+  "mechanics": [
+   "engine building",
+   "crates",
+   "racing",
+   "new garage rebirth",
+   "offline earnings"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "engine simulator with visible internals"
+  ],
+  "themes": [
+   "engines",
+   "cars"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "build-an-x"
+  ],
+  "monetization_signals": [
+   "2x passes",
+   "auto merge",
+   "crates",
+   "offline"
+  ],
+  "update_signals": [
+   "car shop update, controller support"
+  ],
+  "thumbnails": "engine diagrams and big power numbers",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "yes",
+  "complexity": 3,
+  "complexity_notes": "21 engines, simulation, race tracks",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q13",
+  "loop": "accept delivery jobs -> haul cargo through mud -> earn cash -> buy and tune rigs",
+  "loop_archetype": "simulation_job",
+  "objectives": "earn money to unlock heavy trucks",
+  "progression": "cash, XP, trucks",
+  "instructions": "run jobs, convoy, winch",
+  "mechanics": [
+   "cargo hauling",
+   "deformable mud",
+   "vehicle tuning",
+   "convoys"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "mud terrain deformation in a Roblox offroad hauler"
+  ],
+  "themes": [
+   "trucks",
+   "offroad",
+   "christmas"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "mudrunner-like"
+  ],
+  "monetization_signals": [
+   "VIP",
+   "cash packs",
+   "limited trucks",
+   "boosts"
+  ],
+  "update_signals": [
+   "Christmas, alpha"
+  ],
+  "thumbnails": "realistic trucks in mud and forests",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "large map, deformable terrain, many vehicles",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q14",
+  "loop": "catch Eleons -> train and battle turn-based -> follow story to beat the Nightmare",
+  "loop_archetype": "story_adventure",
+  "objectives": "catch all 140 Eleons",
+  "progression": "levels, Eleons collected, gems",
+  "instructions": "catch, train, battle",
+  "mechanics": [
+   "monster catching",
+   "turn-based battle",
+   "story",
+   "trading",
+   "gifting"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "Pokemon-like with huge product catalog"
+  ],
+  "themes": [
+   "monsters",
+   "creatures",
+   "rpg"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "pokemon-like"
+  ],
+  "monetization_signals": [
+   "295+ products gems and plates",
+   "gift versions"
+  ],
+  "update_signals": [
+   "BETA content updates"
+  ],
+  "thumbnails": "polished creature art and battle screens",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "yes",
+  "complexity": 5,
+  "complexity_notes": "140 creatures, turn-based engine, story",
+  "novelty": 1,
+  "confidence": 85
+ },
+ {
+  "label": "Q15",
+  "loop": "claim plot -> build house with blocks and furniture -> show off and prank others",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "build dream home",
+  "progression": "blocks, furniture, likes",
+  "instructions": "build, share, prank",
+  "mechanics": [
+   "building",
+   "furniture",
+   "pranks",
+   "likes"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "prank products like nukes and meteors"
+  ],
+  "themes": [
+   "houses",
+   "building"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "build-your-house"
+  ],
+  "monetization_signals": [
+   "16 passes",
+   "troll TNT",
+   "nuke all"
+  ],
+  "update_signals": [
+   "winter pack"
+  ],
+  "thumbnails": "secret base and hidden house clickbait thumbnails",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "900 blocks, plot saving",
+  "novelty": 1,
+  "confidence": 80
+ }
+]
