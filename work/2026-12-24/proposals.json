@@ -1,0 +1,29 @@
+{
+  "new": [
+    {"chart": "uc", "statement": "Games with an admin-commands game pass rank higher on Up-and-Coming among games of the same age",
+     "action": "Offer an admin-commands pass",
+     "test": {"feature": "pass_admin", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "tt", "statement": "Young games built around timed events or limited-time modes gain more Top Trending momentum than games without them",
+     "action": "Build in timed events",
+     "test": {"feature": "mech_event", "metric": "tt_mom", "type": "binary", "direction": "+"}},
+    {"chart": "uc", "statement": "Games selling server-wide boosts (global luck, nukes, events for everyone) rank higher on Up-and-Coming among games of the same age",
+     "action": "Sell server-wide boosts",
+     "test": {"feature": "prod_server_wide", "metric": "uc_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 28,
+     "statement": "Slow, weighty ragdoll combat adapted from a Steam hit (Half Ragdoll, inspired by Half Sword: 11 days, Up-and-Coming #3 and Top Trending #29 at 75% likes, 7 passes, gift twins of every pass) is a sub-wave of the ragdoll wave that sells identity items instead of boosts",
+     "rationale": "Half Ragdoll, Fight 100 Ragdolls (21 weapon passes up to 1,499 R$) and Jujutsu Ragdoll (15 passes, fighter packs up to 799 R$) all pair ragdoll physics with combat and sell weapons or fighters, unlike the pure sandboxes that earn poorly (H-te-045). Confirm if their Top Earning efficiency beats physics sandboxes over the next weeks; refute if they sit as low as the sandboxes."},
+    {"chart": "x", "kind": "qualitative", "confidence": 24,
+     "statement": "Two-seat tension duels with a physical punishment (Water Minigames: pour into one glass, overflow and you get slapped; Up-and-Coming #12 at 25 days, 88% likes, 171 products up to 599 R$) are a catalogue-heavy party template that can sell many small items from a very simple loop",
+     "rationale": "Water Minigames has 171 developer products and a 599 R$ admin pass on a one-lobby loop, and its thumbnails sell the slap payoff. Confirm if more slap or push-your-luck duel games enter Up-and-Coming; refute if it fades within two weeks like other party minigames."},
+    {"chart": "x", "kind": "qualitative", "confidence": 20,
+     "statement": "Regional-culture games with a native-language thumbnail (PipaX1, a Brazilian kite-cutting fight: 28 days, 237 developer products, 0 game passes, Up-and-Coming #77) can reach the charts with a cosmetics-only catalogue",
+     "rationale": "PipaX1 sells kite lines, wheelbarrows and skins as products, with Portuguese thumbnails and a Discord community. One game only; confirm if other local-culture titles (non-English thumbnails and titles) keep appearing on Up-and-Coming."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-021", "confidence": 82, "note": "Five more ragdoll titles arrived in today's queue (Half Ragdoll UC #3, Fight 100 Ragdolls #21, Realistic Ragdoll City #47, Ruin a Wedding #52, Jujutsu Ragdoll on Top Earning #309); the Ragdoll title keyword flipped to +0.27 on Up-and-Coming today (was -0.32 yesterday), so the wave keeps arriving but its position stays unstable."},
+    {"id": "H-x-114", "confidence": 28, "note": "Half Ragdoll (inspired by Half Sword) and THATS NOT AUNTIE (a That's Not My Neighbor-style creepy relative) both reached Up-and-Coming's top 10 within two weeks as adaptations of known PC horror and combat hits."},
+    {"id": "H-x-078", "confidence": 66, "note": "Of today's 60 profiled games roughly 25 carry Christmas or winter tags in the title, thumbnails, description or products (Krampus, Christmas Mail Call, Santa Doesn't Knock-style events), so the seasonal confounder is still strong."}
+  ],
+  "actions": [],
+  "retire": []
+}
