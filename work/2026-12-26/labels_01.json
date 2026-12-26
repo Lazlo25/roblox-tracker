@@ -1,0 +1,712 @@
+[
+ {
+  "label": "Q01",
+  "loop": "take delivery contracts -> load cargo -> drive realistic roads and weather -> earn money -> buy better trucks and fuel",
+  "loop_archetype": "simulation_job",
+  "objectives": "deliver cargo on time and safely",
+  "progression": "money, truck fleet, fuel capacity",
+  "instructions": "take contracts, load truck, deliver on time, keep cargo safe",
+  "mechanics": [
+   "contracts",
+   "driving",
+   "fuel management",
+   "truck purchase",
+   "towing"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "open-world road network with weather and towns, realistic cockpit view"
+  ],
+  "themes": [
+   "trucking",
+   "cargo",
+   "europe-style roads"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "driving-sim"
+  ],
+  "monetization_signals": [
+   "x2 money pass",
+   "x2 fuel tank",
+   "vehicle dev products (many trucks)",
+   "starter pack",
+   "custom plate"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "realistic road screenshots and cockpit interior views; no rewards or text",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "large driving map, vehicle physics, cockpit models, weather, many vehicle models",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q02",
+  "loop": "climb colour-coded stud jumps -> grab and carry or troll other players -> throw them in lava -> pay to skip",
+  "loop_archetype": "obby_platformer",
+  "objectives": "complete increasingly hard stud jumps (1 to 250 studs)",
+  "progression": "stud height tiers, cash, admin and carry animations",
+  "instructions": "do the jumps; be nice and help or be a troll and throw players in lava",
+  "mechanics": [
+   "stud jumps",
+   "grab and carry",
+   "throw",
+   "jail",
+   "slap",
+   "tap to escape"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "hug/carry social obby with trolling and escape mini-tap"
+  ],
+  "themes": [
+   "obby",
+   "troll",
+   "tower",
+   "hugging"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "troll-tower",
+   "grab-tower",
+   "stud-jumps"
+  ],
+  "monetization_signals": [
+   "admin gamepass 1499",
+   "animation passes",
+   "cash packs",
+   "skip timer",
+   "coils"
+  ],
+  "update_signals": [
+   "updated today",
+   "new game 21 days"
+  ],
+  "thumbnails": "rainbow stud staircase with a hugging avatar couple and +1 text",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "simple obby map, grab/carry animations, lava; template-level",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q03",
+  "loop": "throw ice to freeze the ocean -> earn cash -> upgrade skates, backpack, blaster -> rescue penguins and rebuild the city",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "freeze the whole ocean, rescue penguins, rebuild their city",
+  "progression": "cash, upgraded blaster and backpack, gems, penguin city",
+  "instructions": "throw ice to freeze water, earn cash, buy items",
+  "mechanics": [
+   "freezing water",
+   "cash collect",
+   "upgrades",
+   "penguin rescue",
+   "city rebuild",
+   "offline earnings"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "spray-freeze water mechanic that turns the ocean into collectible cash"
+  ],
+  "themes": [
+   "ice",
+   "penguins",
+   "ocean"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "freeze-x"
+  ],
+  "monetization_signals": [
+   "gem packs",
+   "ice blaster timed boosts",
+   "collect all permanent",
+   "2x cash",
+   "offline pass",
+   "blaster skins",
+   "void backpack"
+  ],
+  "update_signals": [
+   "updated today",
+   "like and favourite for updates"
+  ],
+  "thumbnails": "first-person spray can freezing dark water into ice patterns, no text",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 3,
+  "complexity_notes": "water-freezing effect, many tools, city rebuild; moderate scripting",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q04",
+  "loop": "pick a map and loadout -> fight in first-person with helmet-cam view, realistic gun handling and medical system -> earn cash -> buy packs",
+  "loop_archetype": "combat_pvp",
+  "objectives": "win firefights and survive",
+  "progression": "cash, weapons and packs, quests",
+  "instructions": "join the community server for dev news; game is in development",
+  "mechanics": [
+   "first-person shooting",
+   "ragdoll physics",
+   "medical system",
+   "mobile support",
+   "quests"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "helmet-camera perspective with REC overlay and realistic ragdoll/medical systems"
+  ],
+  "themes": [
+   "military",
+   "tactical shooter",
+   "helmet camera"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "realistic-fps",
+   "helmetcam"
+  ],
+  "monetization_signals": [
+   "tactical pack",
+   "shotgun pack",
+   "donation products",
+   "cash packs",
+   "gift packs"
+  ],
+  "update_signals": [
+   "new maps and mobile",
+   "version 1.6.0",
+   "in development"
+  ],
+  "thumbnails": "gritty realistic scope views, CCTV-style helmet cam, red weapon silhouette icon",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 5,
+  "complexity_notes": "realistic guns, ragdoll, medical system, custom maps; studio-level shooter",
+  "novelty": 1,
+  "confidence": 85
+ },
+ {
+  "label": "Q05",
+  "loop": "drive heavy machinery in an open dirt valley -> move dirt, dig for gold -> earn cash -> buy bigger machines",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "move dirt, dig gold, build ramps and jumps",
+  "progression": "cash, bigger machines, skins",
+  "instructions": "find a machine and start moving dirt; build what you want",
+  "mechanics": [
+   "heavy machinery",
+   "dirt digging",
+   "ramps",
+   "gold digging",
+   "open world"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "construction-vehicle sandbox with gold digging and dirt bike jumps"
+  ],
+  "themes": [
+   "construction",
+   "dozers",
+   "dirt"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "dirt-sim"
+  ],
+  "monetization_signals": [
+   "many expensive vehicle passes (up to 2499)",
+   "cash packs",
+   "starter pack",
+   "skins",
+   "wash plant"
+  ],
+  "update_signals": [
+   "weekly updates",
+   "new gold to dig"
+  ],
+  "thumbnails": "bright polished renders of dozers, dump truck and dirt-bike track, no text",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "large terrain, deformable dirt, many vehicle models",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q06",
+  "loop": "join stage lineup -> judge rates everyone 1-10 -> get sent to PASS or LEGEND zone -> earn cash and collect tables",
+  "loop_archetype": "party_minigames",
+  "objectives": "become the judge and a LEGEND, collect every table",
+  "progression": "cash, tables, VIP/PRO, luck",
+  "instructions": "step on stage and let the judge decide; spin wheel, daily rewards",
+  "mechanics": [
+   "rating",
+   "judge role",
+   "spin wheel",
+   "tables to collect",
+   "streak",
+   "actions on friends"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "avatar rating show with judge and 10/10 vs 1/10 buttons"
+  ],
+  "themes": [
+   "rating",
+   "avatars",
+   "judging"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "rate-avatars"
+  ],
+  "monetization_signals": [
+   "infinite 10/10s 999",
+   "VIP",
+   "2x cash",
+   "2x luck",
+   "tips products",
+   "skip all"
+  ],
+  "update_signals": [
+   "winter pass",
+   "updated today"
+  ],
+  "thumbnails": "avatars with 10 and 1 buttons plus RELEASE banner and cute girl icon",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": true,
+  "video": "video",
+  "complexity": 2,
+  "complexity_notes": "single stage, UI-heavy, light scripting",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q07",
+  "loop": "punch bag to get stronger -> buy better gear -> beat champions for belts -> fight players 1v1 -> grow fans and pets",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "win all 6 belts from ROOKIE to LEGEND, beat the King",
+  "progression": "strength, belts, cash multipliers, gyms, pets, fans, clubs",
+  "instructions": "train, fight, join clubs, claim daily gift",
+  "mechanics": [
+   "punching",
+   "training",
+   "belts",
+   "1v1 fights",
+   "clubs",
+   "pets",
+   "fans income"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "clubs with seasons and fan income"
+  ],
+  "themes": [
+   "boxing",
+   "gym"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "train-and-fight"
+  ],
+  "monetization_signals": [
+   "8x/16x/32x cash",
+   "2x speed",
+   "gym passes up to 2499",
+   "instant upgrade ladder",
+   "pets"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "flashy boxing renders with glowing bag upgrades, 1 VS 1 text",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "video",
+  "complexity": 3,
+  "complexity_notes": "training loop, boxing animations, rings, pets, clubs",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q08",
+  "loop": "build a camp with friends -> survive nightly dino attacks -> steal and hatch eggs for pet dinos -> survive 100 nights for helicopter rescue",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "survive 100 nights and escape by helicopter",
+  "progression": "nights survived, dino pets, gems, gear",
+  "instructions": "build camp, steal dino eggs, hatch them, survive",
+  "mechanics": [
+   "base building",
+   "night survival",
+   "egg stealing",
+   "dino pets",
+   "revives"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "100-nights survival with hatchable dino pets"
+  ],
+  "themes": [
+   "dinosaurs",
+   "survival",
+   "christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "100-nights",
+   "dino"
+  ],
+  "monetization_signals": [
+   "revive products",
+   "gems packs",
+   "5000 gems 7999"
+  ],
+  "update_signals": [
+   "christmas update",
+   "updated today"
+  ],
+  "thumbnails": "giant red T-rex over eggs and campfire, night sky",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 3,
+  "complexity_notes": "survival loop, dino AI, building",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q09",
+  "loop": "run forward shooting obstacles -> pick gates (+x2, -3) to grow your army -> fight enemy waves -> upgrade weapons",
+  "loop_archetype": "wave_survival_coop",
+  "objectives": "fight through waves and grow the army through gates",
+  "progression": "army size, weapon upgrades, gems",
+  "instructions": "fight waves, choose gates, shoot obstacles, collect coins",
+  "mechanics": [
+   "gate choice",
+   "army growth",
+   "auto-shooting",
+   "wave fights",
+   "upgrades"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "runner gate-choice mobile-ad style PvE shooter"
+  ],
+  "themes": [
+   "army",
+   "zombies",
+   "gates"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "gate-runner"
+  ],
+  "monetization_signals": [
+   "VIP pass",
+   "starter bundle",
+   "gem packs",
+   "special offers"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "mobile-ad style math gates with blue soldiers",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": true,
+  "video": "video",
+  "complexity": 2,
+  "complexity_notes": "lane runner, simple soldiers",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q10",
+  "loop": "surf giant open-ocean waves -> chain flips and spins -> earn cash -> unlock boards and stickers",
+  "loop_archetype": "sports_competitive",
+  "objectives": "chain tricks, ride giant tubes, win quests for stickers",
+  "progression": "cash, boards, stickers",
+  "instructions": "ride anywhere, trick in the air, finish quests",
+  "mechanics": [
+   "surfing",
+   "tricks",
+   "board customization",
+   "quests"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "huge surfable waves with trick system"
+  ],
+  "themes": [
+   "surfing",
+   "ocean",
+   "waves"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "surf"
+  ],
+  "monetization_signals": [
+   "boards products",
+   "apex sport 1999",
+   "cash packs",
+   "x2 cash"
+  ],
+  "update_signals": [
+   "new game 6 days"
+  ],
+  "thumbnails": "huge waves, shark board, first-person board view",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "video",
+  "complexity": 4,
+  "complexity_notes": "wave simulation, surf physics, tricks",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q11",
+  "loop": "board the plane -> cause chaos with items to fill mischief meter -> crash at one of 20 sites with mini-games -> rescue parts for upgrades",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "fill mischief to 100% and crash the plane, or land safely",
+  "progression": "parts, cabin upgrades, items",
+  "instructions": "grab items and cause chaos; pull the red lever",
+  "mechanics": [
+   "ragdoll physics",
+   "item pickups",
+   "crash sites",
+   "mini-games",
+   "cabin upgrades"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "20 crash sites chosen by how you wreck the plane"
+  ],
+  "themes": [
+   "airplane",
+   "ragdoll",
+   "chaos"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "ragdoll-chaos"
+  ],
+  "monetization_signals": [
+   "many 9-robux weapon passes"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "ragdoll pilot slipping on banana and punch effects, zombie pilot",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "physics ragdolls, plane interior, 20 crash sites",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q12",
+  "loop": "drive trucks into crashes -> earn cash by damage -> buy trucks -> events and races",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "crash hard to earn cash, complete events",
+  "progression": "cash, vehicles",
+  "instructions": "crash trucks, play events, redeem codes",
+  "mechanics": [
+   "crash physics",
+   "80 vehicles",
+   "races",
+   "police chases",
+   "events",
+   "codes"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "realistic cab deformation, cargo spill and tanker explosions"
+  ],
+  "themes": [
+   "trucks",
+   "crashes",
+   "christmas"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "crash-physics"
+  ],
+  "monetization_signals": [
+   "fleet pass",
+   "cash products up to 4999",
+   "test drive",
+   "2x cash"
+  ],
+  "update_signals": [
+   "christmas event until Jan 12",
+   "new vehicles"
+  ],
+  "thumbnails": "dramatic truck crashes with fire, bridge collapse",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "soft-body style damage, 80 vehicles, 5 maps",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q13",
+  "loop": "click to gain skill -> upgrade body and ball -> win 1v1 basketball battles -> ascend to world 2",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "climb leaderboard to become like LeBron",
+  "progression": "skill, wins, ascend, rebirth, prestige",
+  "instructions": "click for skill, upgrade, battle",
+  "mechanics": [
+   "+1 clicking",
+   "1v1 battles",
+   "ascend",
+   "rebirth",
+   "prestige"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "licensed-feel LeBron body and basketball 1v1"
+  ],
+  "themes": [
+   "basketball",
+   "lebron"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "plus-one"
+  ],
+  "monetization_signals": [
+   "hoop passes up to 4999",
+   "skip ascend/rebirth",
+   "offline x2",
+   "skill packs"
+  ],
+  "update_signals": [
+   "world 2 christmas update"
+  ],
+  "thumbnails": "LeBron James art, +1 popups, YOU arrow",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "video",
+  "complexity": 2,
+  "complexity_notes": "simple clicker, 1v1 court",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q14",
+  "loop": "bid how many answers you can name -> rival raises or yells PROVE IT -> win cash -> unlock thrones",
+  "loop_archetype": "party_minigames",
+  "objectives": "win bidding duels, unlock thrones",
+  "progression": "cash, thrones",
+  "instructions": "bid and name items",
+  "mechanics": [
+   "quiz",
+   "bidding",
+   "1v1 duels",
+   "bots"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "poker-like bidding on trivia"
+  ],
+  "themes": [
+   "quiz",
+   "trivia",
+   "bluff"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "quiz"
+  ],
+  "monetization_signals": [
+   "cash packs",
+   "money crates",
+   "thrones",
+   "VIP",
+   "free hints"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "avatars at table with I can name 20 and PROVE IT",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "simple duel arena, quiz data",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "one player throws cars while nine dodge -> earn cash -> open crates -> skins",
+  "loop_archetype": "party_minigames",
+  "objectives": "throw cars at players or survive",
+  "progression": "cash, crates, skins",
+  "instructions": "pick thrower or dodger",
+  "mechanics": [
+   "throwing",
+   "dodging",
+   "crates",
+   "daily goals",
+   "slow-motion replay"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "asymmetric 1-vs-9 car throwing"
+  ],
+  "themes": [
+   "cars",
+   "dodge"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "throw-at"
+  ],
+  "monetization_signals": [
+   "revives",
+   "skin crates",
+   "featured skins"
+  ],
+  "update_signals": [
+   "updated 11 days ago"
+  ],
+  "thumbnails": "avatar lifting cars, crushed cars",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "vehicle physics and damage",
+  "novelty": 2,
+  "confidence": 75
+ }
+]

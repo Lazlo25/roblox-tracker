@@ -1,0 +1,85 @@
+{
+ "new": [
+  {
+   "chart": "te",
+   "statement": "Story and adventure RPG loops earn a higher Top Earning position for their CCU than other loops",
+   "action": "Build a story or progression RPG",
+   "test": {
+    "feature": "loop=story_adventure",
+    "metric": "te_eff",
+    "type": "binary",
+    "direction": "+"
+   }
+  },
+  {
+   "chart": "te",
+   "statement": "Wave-survival co-op loops earn a lower Top Earning position for their CCU",
+   "action": "Don't rely on wave survival for revenue",
+   "test": {
+    "feature": "loop=wave_survival_coop",
+    "metric": "te_eff",
+    "type": "binary",
+    "direction": "-"
+   }
+  },
+  {
+   "chart": "uc",
+   "statement": "Games whose thumbnails show gameplay screenshots rank higher on Up-and-Coming than text-ad thumbnails among games of the same age",
+   "test": {
+    "feature": "thumb=text_ad",
+    "metric": "uc_pos",
+    "type": "binary",
+    "direction": "-",
+    "strata": "age"
+   }
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 25,
+   "statement": "Licensed-IP paid early access (Kaiju Impact: Godzilla x Kong, 4 days old, 99% likes, gift twins for every 399 to 1,200 R$ titan pass) can enter Top Earning at #98 before a free launch, because the payers are the fans who want the franchise first",
+   "action": "Sell paid early access to fans",
+   "rationale": "One game so far (Kaiju Impact, 444K visits, Top Earning #98 at day 4). Tracker data that would confirm it: a second paid-early-access title entering Top Earning within a week, and Kaiju Impact's Top Earning position after its mid-January free launch."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "Co-op tethered climbing games (Funny Bunny[1-4]: 25 days, 13.1M visits, Top Trending #44 and Up-and-Coming #29 at 76% likes) are a repeatable obby variant because they force a friend invite and sell revives and skips",
+   "rationale": "Funny Bunny is one game, carried by revive and skip products (125 to 349 R$). More co-op climbing titles entering Up-and-Coming, or this one holding after day 40, would confirm it."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 20,
+   "statement": "Spanish-language and other native-language clones of proven formats (Free Fire Zone MAX: 16.3M visits and 896K favorites at 35 days, Guerra de Palabras) can reach the charts on a regional audience that English-language games do not serve",
+   "rationale": "Two games with Spanish pages (one battle royale, one word duel) and Top Trending #88 versus Up-and-Coming #89. Confirms if more native-language titles appear across charts; refutes if they drop within two weeks."
+  },
+  {
+   "chart": "x",
+   "kind": "qualitative",
+   "confidence": 22,
+   "statement": "Vehicle-crash physics (TruckNg, Realistic Subway Crashing, Throw Cars at People, RagDoll Airplane) is the day's dominant new breakout theme on Up-and-Coming: four games between 10 and 18 days old reach the chart, each with 'crash earns cash' or throw-and-dodge hooks",
+   "rationale": "Extends the ragdoll wave in H-x-021 into vehicles. Physics sandboxes earn poorly per player (H-te-045), so tracker data that would confirm it is these games climbing Up-and-Coming but staying low on Top Earning over the next two weeks."
+  }
+ ],
+ "qualitative_updates": [
+  {
+   "id": "H-x-021",
+   "confidence": 82,
+   "note": "Ragdoll and physics theme keeps spreading: RagDoll Airplane, Ragdoll Guns, Cheese Pull Playground and TruckNg joined Up-and-Coming today, mostly at middling like ratios (33% to 82%)."
+  },
+  {
+   "id": "H-x-108",
+   "confidence": 28,
+   "note": "Hourglass or countdown badges appear on eight of today's 60 profiled games (+1 Basketball Battle, Clean the Driveway, Sneak Out With Friends, Realistic Subway Crashing, The Woods, Funny Bunny, Dead Road, Huss Valley)."
+  },
+  {
+   "id": "H-x-109",
+   "confidence": 30,
+   "note": "Cut To Fit (Top Trending #10, Up-and-Coming #10, 15.0M visits, 65% likes at 12 days) is now the largest of the cut-and-fit puzzle wave and ranks high despite the like ratio."
+  }
+ ],
+ "actions": [],
+ "retire": []
+}
