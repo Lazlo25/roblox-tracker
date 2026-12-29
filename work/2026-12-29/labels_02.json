@@ -1,0 +1,675 @@
+[
+ {
+  "label": "Q16",
+  "loop": "ride a ragdoll horse to gain +1 speed -> dodge T-Rexes, sandworms and traps -> earn wins and unlock horses -> rebirth to go faster",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "gain speed, earn wins, unlock horses",
+  "progression": "speed, wins, horses, rebirths, treadmills",
+  "instructions": "gain speed; escape hazards; rebirth",
+  "mechanics": [
+   "+1 speed",
+   "ragdoll physics",
+   "horse mounts",
+   "rebirth",
+   "hazard escape"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "ragdoll horse physics joke on the +1 template",
+   "giant monster chasers"
+  ],
+  "themes": [
+   "horse",
+   "ragdoll",
+   "dinosaurs"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "+1 speed",
+   "ragdoll"
+  ],
+  "monetization_signals": [
+   "treadmill passes",
+   "training multipliers x1.5-x32",
+   "horse products",
+   "auto pop"
+  ],
+  "update_signals": [
+   "updated Dec 25"
+  ],
+  "thumbnails": "funny ragdoll being nuzzled by horse, jaws of monster behind rider",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "ragdoll rigs, horses, hazards on a straight track",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q17",
+  "loop": "move to beach town -> adopt and raise a baby -> get job, build house, customize -> grow family",
+  "loop_archetype": "roleplay_social",
+  "objectives": "raise a family and build a dream life",
+  "progression": "money (Maré/Tide Coins), house builder, family size",
+  "instructions": "baby needs, jobs, house builder, phone",
+  "mechanics": [
+   "baby care",
+   "house builder",
+   "jobs",
+   "avatar creator",
+   "phone",
+   "voiced story intro"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "fully voiced cinematic start",
+   "house builder with baby care"
+  ],
+  "themes": [
+   "family",
+   "baby",
+   "beach town"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "adopt-me-like family RP"
+  ],
+  "monetization_signals": [
+   "VIP bundle",
+   "family size passes",
+   "currency packs",
+   "2x work"
+  ],
+  "update_signals": [
+   "new game, updated today"
+  ],
+  "thumbnails": "cute baby character art and soft-lit family scenes with UI previews",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "voiced cutscenes, house builder, baby needs, customization",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q18",
+  "loop": "climb a 10-floor difficulty chart tower -> avoid rising lava -> reach as high a difficulty as possible",
+  "loop_archetype": "obby_platformer",
+  "objectives": "outrun the lava through a hard tower",
+  "progression": "floors/difficulty tiers, badges",
+  "instructions": "platform up before lava arrives",
+  "mechanics": [
+   "difficulty chart",
+   "rising lava",
+   "coils",
+   "39 badges"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "difficulty-chart format with lava race"
+  ],
+  "themes": [
+   "lava",
+   "tower",
+   "hard obby"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "flood escape",
+   "difficulty chart"
+  ],
+  "monetization_signals": [
+   "coils",
+   "donations",
+   "revive"
+  ],
+  "update_signals": [
+   "new, updated today"
+  ],
+  "thumbnails": "bold LAVA text over purple tower, FE2-style frames",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "10 floors, lava script, many badges",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q19",
+  "loop": "ride French motorbikes -> wheelie and stunt -> earn money -> buy bikes/cars and customize",
+  "loop_archetype": "racing_driving",
+  "objectives": "explore France, collect bikes, perform tricks",
+  "progression": "money, bike garage, crew",
+  "instructions": "free roam riding, tricks, customization, crews",
+  "mechanics": [
+   "motorcycles",
+   "wheelies",
+   "open map",
+   "customization",
+   "crews"
+  ],
+  "social": "social_hub",
+  "competitive": "none",
+  "unique": [
+   "French-themed moto roleplay with real-brand-like bikes"
+  ],
+  "themes": [
+   "motorbike",
+   "France"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "moto roleplay"
+  ],
+  "monetization_signals": [
+   "huge vehicle product catalog (98 products)",
+   "2x money",
+   "VIP",
+   "cosmetic paint"
+  ],
+  "update_signals": [
+   "beta, regular updates"
+  ],
+  "thumbnails": "real-looking bike stunts on French roads, BLF logo, NOW hourglass",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "large map, many vehicle models, physics, customization",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q20",
+  "loop": "level shows a problem -> type anything to spawn a solution -> object obeys physics -> escape for 3 stars across 100 levels",
+  "loop_archetype": "obby_platformer",
+  "objectives": "solve each level by typing the right object",
+  "progression": "levels, stars, trails/auras",
+  "instructions": "type an item, use it to escape",
+  "mechanics": [
+   "text-to-object spawning",
+   "physics sandbox puzzles",
+   "vehicles",
+   "ghost builds in co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "type-anything creation as puzzle mechanic",
+   "multilingual input"
+  ],
+  "themes": [
+   "type",
+   "escape",
+   "puzzle"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "type-anything"
+  ],
+  "monetization_signals": [
+   "builder passes",
+   "skins",
+   "fling/freeze troll products",
+   "skip level"
+  ],
+  "update_signals": [
+   "Christmas update",
+   "codes"
+  ],
+  "thumbnails": "wings text box Make it! with EXIT door, helicopter, creative items",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "text-to-asset system, physics, 100 levels",
+  "novelty": 3,
+  "confidence": 80
+ },
+ {
+  "label": "Q21",
+  "loop": "drive Tesla-like cars with autopilot -> customize -> charge and use remote controls -> roam AI traffic",
+  "loop_archetype": "racing_driving",
+  "objectives": "experience self-driving and customize EVs",
+  "progression": "cash, vehicles, customization",
+  "instructions": "drive, autopilot, charge, customize",
+  "mechanics": [
+   "self-driving AI",
+   "charging",
+   "interior interaction",
+   "remote controls",
+   "AI traffic"
+  ],
+  "social": "social_hub",
+  "competitive": "none",
+  "unique": [
+   "autopilot and full self-driving simulation"
+  ],
+  "themes": [
+   "Tesla-like EVs",
+   "self-driving"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "Tesla"
+  ],
+  "monetization_signals": [
+   "Full Self-Driving pass",
+   "car passes",
+   "cash packs up to 2499"
+  ],
+  "update_signals": [
+   "early release beta updates"
+  ],
+  "thumbnails": "realistic night driving renders and UI of customization tool",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "detailed vehicles, AI traffic, autopilot logic",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q22",
+  "loop": "collect 16 cheese pieces in a maze -> avoid the rat -> escape",
+  "loop_archetype": "horror_escape",
+  "objectives": "collect cheese and escape the rat",
+  "progression": "cheese count, power-ups",
+  "instructions": "collect, avoid rat",
+  "mechanics": [
+   "maze",
+   "chaser",
+   "collect objectives"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Cheese Escape remake"
+  ],
+  "themes": [
+   "cheese",
+   "rat",
+   "maze"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "cheese escape"
+  ],
+  "monetization_signals": [
+   "become rat",
+   "coils",
+   "x-ray",
+   "donations"
+  ],
+  "update_signals": [
+   "updated Dec 27"
+  ],
+  "thumbnails": "dark cheese maze with a menacing rat",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "single maze map, rat AI",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q23",
+  "loop": "climb a lava tower -> shrink or grow with a size remote -> slap and troll others -> reach top",
+  "loop_archetype": "obby_platformer",
+  "objectives": "reach the top and troll others",
+  "progression": "tower progress, daily rewards, auras",
+  "instructions": "size remote, slap",
+  "mechanics": [
+   "size change",
+   "slap gloves",
+   "admin",
+   "daily rewards"
+  ],
+  "social": "pvp",
+  "competitive": "none",
+  "unique": [
+   "size shifting troll tower"
+  ],
+  "themes": [
+   "troll",
+   "size",
+   "tower"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "troll tower"
+  ],
+  "monetization_signals": [
+   "HD admin 1499",
+   "slap passes",
+   "auras",
+   "skip products"
+  ],
+  "update_signals": [
+   "updated Dec 28"
+  ],
+  "thumbnails": "SMALL tags, giant slap glove, troll face button",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "tower obby, size scripts",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q24",
+  "loop": "pick Marvel-style hero or villain -> fight NPCs and players -> use abilities -> unlock characters",
+  "loop_archetype": "combat_pvp",
+  "objectives": "dominate the battlefield with powers",
+  "progression": "characters, skins",
+  "instructions": "fight NPCs and players",
+  "mechanics": [
+   "superhero abilities",
+   "battleground",
+   "skins"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "fan-made Marvel IP"
+  ],
+  "themes": [
+   "marvel",
+   "superheroes"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "marvel fan game"
+  ],
+  "monetization_signals": [
+   "Thanos character",
+   "skin packs"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "realistic Spider-Man and Iron Man vs Cap shots",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "character abilities, city map",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q25",
+  "loop": "one player sits -> others slap in turn -> sitter guesses -> dodge to survive",
+  "loop_archetype": "party_minigames",
+  "objectives": "be last standing in a slap guessing game",
+  "progression": "wins, streaks",
+  "instructions": "guess slapper, dodge",
+  "mechanics": [
+   "slap game",
+   "guess",
+   "streak",
+   "slap effects"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "meme video based game"
+  ],
+  "themes": [
+   "slap",
+   "guess"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "slap meme"
+  ],
+  "monetization_signals": [
+   "slap move passes",
+   "wins packs",
+   "streak saves"
+  ],
+  "update_signals": [
+   "updated Dec 17"
+  ],
+  "thumbnails": "close-ups of slapped avatars and Santa outfits",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "simple arena and slap animations",
+  "novelty": 0,
+  "confidence": 85
+ },
+ {
+  "label": "Q26",
+  "loop": "snipe an anime character from far away -> keep them in base to earn money -> buy better guns -> train range -> reach new areas",
+  "loop_archetype": "steal_defend_base",
+  "objectives": "catch rarer anime characters at greater range",
+  "progression": "money, range, classes, areas",
+  "instructions": "sniping, base income",
+  "mechanics": [
+   "sniping",
+   "collect characters",
+   "range training",
+   "rolling classes"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "sniping to capture characters instead of stealing or hatching"
+  ],
+  "themes": [
+   "anime",
+   "sniper",
+   "characters"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "snipe-a-x",
+   "brainrot-like collection"
+  ],
+  "monetization_signals": [
+   "x2 cash",
+   "range packs",
+   "lucky snipes",
+   "auto roll",
+   "196 products"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "anime hero with sniper, 999m big numbers, scope shot",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "simple map, characters, shooting",
+  "novelty": 2,
+  "confidence": 80
+ },
+ {
+  "label": "Q27",
+  "loop": "mine crystals and gain energy -> upgrade tree -> beat bosses per layer -> rebirth and climb to heaven",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "climb to Heaven",
+  "progression": "energy, crystals, layers, contracts, titles",
+  "instructions": "mine, upgrades, bosses, rebirth",
+  "mechanics": [
+   "incremental",
+   "upgrade tree",
+   "bosses",
+   "contracts",
+   "rebirth"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "Act-based narrative incremental with deep systems"
+  ],
+  "themes": [
+   "heaven",
+   "angels",
+   "sins"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "incremental"
+  ],
+  "monetization_signals": [
+   "huge pass catalog (32)",
+   "contracts",
+   "auto buy",
+   "luck upgrades",
+   "Roblox Plus bonus"
+  ],
+  "update_signals": [
+   "weekly updates",
+   "Act 0"
+  ],
+  "thumbnails": "golden HI logo, eerie angel artwork, SINS stairs",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "multiple layers, upgrade tree, bosses",
+  "novelty": 2,
+  "confidence": 80
+ },
+ {
+  "label": "Q28",
+  "loop": "fly Santa's sleigh -> collect reindeer to go farther -> upgrade sleigh -> build tallest gingerbread tower",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "reach the North Pole",
+  "progression": "reindeer, sleigh tier",
+  "instructions": "fly distance, upgrade",
+  "mechanics": [
+   "flying",
+   "reindeer collection",
+   "sleigh upgrades",
+   "gingerbread tower"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "Christmas distance flight"
+  ],
+  "themes": [
+   "Christmas",
+   "Santa"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "fly-to"
+  ],
+  "monetization_signals": [
+   "reindeer products",
+   "sleigh upgrades up to 1499"
+  ],
+  "update_signals": [
+   "Christmas"
+  ],
+  "thumbnails": "giant reindeer lines pulling Santa with YOU arrows",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "straight path, simple upgrades",
+  "novelty": 0,
+  "confidence": 80
+ },
+ {
+  "label": "Q29",
+  "loop": "roll a character (race, traits) -> explore a roguelike MMORPG -> fight and risk permadeath -> climb ranks",
+  "loop_archetype": "other",
+  "objectives": "survive and rise among gods",
+  "progression": "race, rank, strength",
+  "instructions": "combat, rerolls",
+  "mechanics": [
+   "permadeath",
+   "race rolls",
+   "deep combat",
+   "PvP duels"
+  ],
+  "social": "mixed",
+  "competitive": "core",
+  "unique": [
+   "mythic roguelike MMO with consequences"
+  ],
+  "themes": [
+   "Greek myth"
+  ],
+  "audience": "older",
+  "trend_hooks": [
+   "roguelike RPG"
+  ],
+  "monetization_signals": [
+   "rerolls",
+   "fragments",
+   "revive 1000",
+   "slots"
+  ],
+  "update_signals": [
+   "playtest, updated Dec 28"
+  ],
+  "thumbnails": "dark painterly myth art",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 5,
+  "complexity_notes": "MMO systems, combat, large world",
+  "novelty": 3,
+  "confidence": 65
+ },
+ {
+  "label": "Q30",
+  "loop": "survive slippery floors and monsters -> use weapons -> get through levels",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive the monsters",
+  "progression": "wins",
+  "instructions": "avoid slip, shoot monsters",
+  "mechanics": [
+   "slippery floor",
+   "monster chase",
+   "FPS weapons"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "slip hazard with monsters"
+  ],
+  "themes": [
+   "monsters",
+   "slip"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "dont slip"
+  ],
+  "monetization_signals": [
+   "role passes (Become Worm)",
+   "weapons",
+   "tips",
+   "nuke all"
+  ],
+  "update_signals": [
+   "Santa limited gift"
+  ],
+  "thumbnails": "first-person AK vs spindly monster",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "simple map, monster AI",
+  "novelty": 1,
+  "confidence": 60
+ }
+]

@@ -1,0 +1,703 @@
+[
+ {
+  "label": "Q01",
+  "loop": "rent rooms to tenants after checking their ID -> collect rent -> fix room problems and upgrade -> hire staff and buy more plots to expand the boarding house",
+  "loop_archetype": "simulation_job",
+  "objectives": "run a growing Indonesian boarding house (kost) and catch thieves",
+  "progression": "money, room upgrades, staff, land plots",
+  "instructions": "description: screen tenants, collect rent, repair, upgrade, hire, chase thieves, host parties",
+  "mechanics": [
+   "tenant screening",
+   "rent collection",
+   "repairs",
+   "staff hiring",
+   "CCTV",
+   "thief chasing",
+   "3 save slots"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Indonesian local-life setting",
+   "tenant avatars can be players' friends",
+   "thief events layered on a tycoon"
+  ],
+  "themes": [
+   "boarding house",
+   "Indonesia",
+   "landlord"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "local-culture tycoon"
+  ],
+  "monetization_signals": [
+   "Pendapatan 2x pass",
+   "VIP",
+   "cosmetic Sultan style",
+   "employee pass"
+  ],
+  "update_signals": [
+   "recent update Dec 4"
+  ],
+  "thumbnails": "bright 3D renders of the kost building, protagonist with keys, masked thief stealing a TV at night; logo prominent",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "multi-floor building, tenant NPCs, repair events, CCTV, save slots",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q02",
+  "loop": "pick tools from a 40-tool arsenal -> shoot, smash and torture ragdolls in a yard -> earn KOs to unlock more tools -> climb global leaderboards",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "cause maximum ragdoll chaos and unlock all tools",
+  "progression": "KO count unlocks tools, wanted stars, leaderboards",
+  "instructions": "shoot, swing, throw, squash ragdolls; patch injuries",
+  "mechanics": [
+   "ragdoll physics",
+   "40 tools",
+   "wanted system",
+   "zombie gun",
+   "medical minigame",
+   "leaderboards"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "X-ray injury/healing loop",
+   "police wanted system in ragdoll sandbox",
+   "zombie gun"
+  ],
+  "themes": [
+   "ragdoll",
+   "weapons",
+   "sandbox"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "ragdoll sandbox"
+  ],
+  "monetization_signals": [
+   "tool skip products",
+   "weapon packs",
+   "hero/character passes",
+   "effect consumables (tornado, lightning)"
+  ],
+  "update_signals": [
+   "updated daily"
+  ],
+  "thumbnails": "white ragdoll in comedic peril from a plant and a taser; cartoon violence, simple icon",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "ragdoll physics, many tools, injury systems, police AI",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q03",
+  "loop": "crawl through a pillow fort -> explore eerie rooms in first person -> solve mystery with optional co-op partner",
+  "loop_archetype": "horror_escape",
+  "objectives": "explore the strange fort and find what is hiding",
+  "progression": "story chapters, coins, gear unlocks",
+  "instructions": "explore, listen with headphones, co-op supported",
+  "mechanics": [
+   "first-person exploration",
+   "atmospheric horror",
+   "co-op",
+   "coins"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "weirdcore/kidcore nostalgia horror",
+   "cozy-turned-creepy tone"
+  ],
+  "themes": [
+   "pillow fort",
+   "weirdcore",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "weirdcore"
+  ],
+  "monetization_signals": [
+   "flying pass",
+   "mech suit",
+   "weapon passes",
+   "2x coins",
+   "revive"
+  ],
+  "update_signals": [
+   "updated daily"
+  ],
+  "thumbnails": "dim first-person shots inside blanket tunnels, hands reaching, NEW badge",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "atmospheric first-person maps, sound design, modest scripting",
+  "novelty": 2,
+  "confidence": 65
+ },
+ {
+  "label": "Q04",
+  "loop": "line up a free kick or dive as goalie in 1v1 duels -> win matches and cups -> earn coins and cards -> upgrade stats and unlock stadiums/cosmetics",
+  "loop_archetype": "sports_competitive",
+  "objectives": "win 1v1 penalty/free-kick duels and the knockout cup",
+  "progression": "coins, card/stat upgrades, stadiums, matchday pass, weekly leaderboard",
+  "instructions": "swipe to bend kicks, dive to save, invite friends, redeem codes",
+  "mechanics": [
+   "swipe-aim free kicks",
+   "goalkeeping",
+   "1v1 duels",
+   "knockout cup",
+   "cards upgrades",
+   "codes",
+   "friend boost"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "swipe-to-bend mobile-first kicks",
+   "landscape mobile design"
+  ],
+  "themes": [
+   "soccer",
+   "free kick",
+   "penalty"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "soccer 1v1"
+  ],
+  "monetization_signals": [
+   "huge cosmetic product catalog (295+ products)",
+   "cash packs",
+   "VIP and XP passes",
+   "season pass"
+  ],
+  "update_signals": [
+   "weekly codes",
+   "holiday event",
+   "updated today"
+  ],
+  "thumbnails": "bright cartoon keeper dives and bending free kicks with BEND IT!/SAVE IT! callouts",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "stadiums, ball physics, matchmaking, progression, large cosmetic catalog",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q05",
+  "loop": "join a SWAT team via bodycam view -> breach doors and clear rooms -> shout suspects into surrendering, arrest them and rescue hostages -> earn ranks and unlock gear",
+  "loop_archetype": "combat_pvp",
+  "objectives": "clear missions and rescue hostages safely",
+  "progression": "levels 1-100 with police ranks, weapons, camos, outfits, workshop skins",
+  "instructions": "shout, arrest, rescue, breach; solo or up to 5 friends",
+  "mechanics": [
+   "first-person tactical shooter",
+   "bodycam aesthetic",
+   "arrest mechanic",
+   "hostage rescue",
+   "skin workshop"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "bodycam footage look as hook",
+   "arrest-first non-lethal play"
+  ],
+  "themes": [
+   "swat",
+   "police raid",
+   "bodycam"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "bodycam realism"
+  ],
+  "monetization_signals": [
+   "tiered role passes (SWAT, Marshal, Federal)",
+   "cash packs",
+   "double XP/cash",
+   "donations"
+  ],
+  "update_signals": [
+   "new missions coming",
+   "Christmas pass"
+  ],
+  "thumbnails": "photo-real first-person bodycam frames with timestamp overlay, suspects with hands up",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "4 detailed missions, firearms, NPC suspect AI, rank progression, workshop",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "ride an elevator with friends -> inspect people waiting outside -> let humans in and shut the door on anomalies -> reach the final floor",
+  "loop_archetype": "horror_escape",
+  "objectives": "spot anomalies, protect friends, reach the final floor",
+  "progression": "floors, coins, anomalies discovered, scanner charges",
+  "instructions": "decide who to let in; close doors on time",
+  "mechanics": [
+   "inspection/spot-the-difference",
+   "social deduction-lite",
+   "jumpscares",
+   "scanner"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "spot-the-anomaly elevator premise (Not-Your-Friend style)"
+  ],
+  "themes": [
+   "elevator",
+   "anomaly",
+   "horror"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "anomaly games"
+  ],
+  "monetization_signals": [
+   "coin packs",
+   "BE ANOMALY pass",
+   "golden minigun",
+   "revive"
+  ],
+  "update_signals": [
+   "new anomalies each update"
+  ],
+  "thumbnails": "creepy grinning anomaly gripping elevator bars, elevator panel",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "single elevator set, handful of anomaly models, doors/scripts",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q07",
+  "loop": "get a target colour -> mix nine paints with a palette knife -> submit and see match % -> aim for 100% across 1000+ shades",
+  "loop_archetype": "other",
+  "objectives": "mix paints to match target shades as closely as possible",
+  "progression": "accuracy %, shades cleared, swatch book",
+  "instructions": "mix, press Done, get percent score; 60-second rush and duels",
+  "mechanics": [
+   "colour mixing",
+   "accuracy score",
+   "60s rush",
+   "duels",
+   "hint/answer purchases"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "colour-match puzzle with percent scoring and live duels"
+  ],
+  "themes": [
+   "paint",
+   "colour mixing",
+   "puzzle"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "colour game viral"
+  ],
+  "monetization_signals": [
+   "hints",
+   "answers",
+   "mixer skins",
+   "VIP"
+  ],
+  "update_signals": [
+   "Christmas update",
+   "updated today"
+  ],
+  "thumbnails": "colourful swirls and big percentages (100%, 98%, 22.67%), paint knives",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "colour-blend maths, simple UI, duel sync",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q08",
+  "loop": "play chess -> land brilliant moves or sacrifices -> the board turns into a phonk edit with music -> win in style",
+  "loop_archetype": "party_minigames",
+  "objectives": "play chess and trigger cinematic phonk edits on big moments",
+  "progression": "hype, coins, unlocked edits and tracks",
+  "instructions": "play quick matches or challenge friends",
+  "mechanics": [
+   "chess",
+   "cinematic move edits",
+   "music packs",
+   "hype meter"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "chess fused with phonk meme-edit culture"
+  ],
+  "themes": [
+   "chess",
+   "phonk",
+   "meme edits"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "phonk edit memes"
+  ],
+  "monetization_signals": [
+   "phonk music bundles",
+   "hype gain",
+   "coin packs",
+   "entrance effects"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "edit-style frames with bold captions like HE SACRIFICES... THE ROOOK!!",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "chess rules engine, effect/camera sequences, audio bundles",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q09",
+  "loop": "start as an unpopular student -> do glow-ups, outfits and pranks -> gain popularity -> become the most popular girl",
+  "loop_archetype": "roleplay_social",
+  "objectives": "go from nobody to most popular girl in school",
+  "progression": "popularity, outfits, days unlocked",
+  "instructions": "glow up, unlock outfits, make friends",
+  "mechanics": [
+   "popularity",
+   "dress up",
+   "pranks",
+   "school roleplay",
+   "daily unlocks"
+  ],
+  "social": "mixed",
+  "competitive": "none",
+  "unique": [
+   "prank products against an NPC rival"
+  ],
+  "themes": [
+   "popular girl",
+   "school",
+   "glow up"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "become-the-x"
+  ],
+  "monetization_signals": [
+   "everything pass",
+   "prank products",
+   "outfit/closet passes",
+   "vehicles"
+  ],
+  "update_signals": [
+   "Christmas theme",
+   "updated Dec 28"
+  ],
+  "thumbnails": "before/after glow-up comparisons, pink lockers, Santa outfit variant",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "school map, avatar outfits, NPC interaction",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q10",
+  "loop": "climb a tower obby -> buy admin commands cheaply -> fling and troll other players -> reach the top",
+  "loop_archetype": "obby_platformer",
+  "objectives": "reach the top of the tower while trolling or avoiding trolls",
+  "progression": "tower height, cash, admin command ownership",
+  "instructions": "use admin commands on others, phonk music",
+  "mechanics": [
+   "tower obby",
+   "admin commands",
+   "trolling",
+   "fling"
+  ],
+  "social": "pvp",
+  "competitive": "none",
+  "unique": [
+   "8 Robux admin as the hook"
+  ],
+  "themes": [
+   "admin",
+   "troll",
+   "tower"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "admin troll"
+  ],
+  "monetization_signals": [
+   "admin command passes",
+   "fling/nuke products",
+   "skips",
+   "cash"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "slap action art, admin command chat bubble, generic HD logo icon",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "simple obby tower plus admin command scripts",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q11",
+  "loop": "become president -> build city and decide budgets -> sign laws and give speeches -> defend from attacks and keep people happy",
+  "loop_archetype": "simulation_job",
+  "objectives": "run a country without being overthrown",
+  "progression": "city growth, morale, buildings, military",
+  "instructions": "build, sign laws, speak, fight wars",
+  "mechanics": [
+   "city builder",
+   "laws",
+   "speeches",
+   "war",
+   "morale",
+   "autosave"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "president roleplay with kick-out riots"
+  ],
+  "themes": [
+   "president",
+   "country",
+   "white house"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "run-a-x"
+  ],
+  "monetization_signals": [
+   "all passes bundle",
+   "speed builders",
+   "instant build",
+   "army/nuke products"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "White House office, YES/NO buttons, Air Force One, polished 3D renders",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "city building, laws, war systems",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q12",
+  "loop": "get a theme -> pack the cutest bento -> everyone's lunch opened and rated 1-5 stars -> win rounds and climb leaderboard",
+  "loop_archetype": "party_minigames",
+  "objectives": "pack the best themed bento box",
+  "progression": "coins, chef ranks, bento book",
+  "instructions": "drag food into boxes, vote",
+  "mechanics": [
+   "drag-and-drop decorating",
+   "voting",
+   "themes",
+   "leaderboard"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "theme ticket lets players choose next theme"
+  ],
+  "themes": [
+   "bento",
+   "cute food",
+   "kawaii"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "decorate-and-vote"
+  ],
+  "monetization_signals": [
+   "table skins",
+   "VIP",
+   "coin packs",
+   "theme picks"
+  ],
+  "update_signals": [
+   "Christmas bundle",
+   "updated today"
+  ],
+  "thumbnails": "top-down photoreal bento boxes on picnic cloths",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "drag-drop UI, food assets, voting rounds",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q13",
+  "loop": "roll and jump through physics obstacle courses in a bunny suit -> avoid tumbles -> reach finish -> play mini games",
+  "loop_archetype": "obby_platformer",
+  "objectives": "cross obstacle courses and finish levels",
+  "progression": "levels, suits, cosmetics",
+  "instructions": "build momentum, time jumps, rotate",
+  "mechanics": [
+   "physics platformer",
+   "momentum",
+   "ragdoll tumbles",
+   "mini games"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "bunny-suit physics (Gang-Beasts/Human Fall Flat feel)"
+  ],
+  "themes": [
+   "bunny",
+   "physics platformer"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "bunny suit physics"
+  ],
+  "monetization_signals": [
+   "support robux tiers",
+   "suit pass",
+   "nuke product",
+   "skip level"
+  ],
+  "update_signals": [
+   "new mini games",
+   "winter levels"
+  ],
+  "thumbnails": "pink and yellow bunnies tumbling across snow/ice and grass; NOW hourglass icon",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "physics rigs, several themed courses",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q14",
+  "loop": "read a visual novel -> choose dialogue and clues -> reach one of four endings -> collect stickers and achievements",
+  "loop_archetype": "story_adventure",
+  "objectives": "uncover what happened to Zeke",
+  "progression": "chapters, clues, achievements, stickers",
+  "instructions": "make choices, vote with friends",
+  "mechanics": [
+   "visual novel",
+   "choices",
+   "phone texts",
+   "clues",
+   "voting",
+   "7 languages"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "anime-style visual novel with high-quality narrative on Roblox"
+  ],
+  "themes": [
+   "visual novel",
+   "mystery",
+   "anime"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "story-driven"
+  ],
+  "monetization_signals": [
+   "Night Owl pass",
+   "cosmetic gifts"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "anime art with MISSING poster in rain, melancholy tone",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "custom art, branching story, 7 languages, gallery",
+  "novelty": 3,
+  "confidence": 80
+ },
+ {
+  "label": "Q15",
+  "loop": "type what your weapon or power does -> AI-style generation of heroes -> win 1v1 and 2v2 -> earn coins and upgrade",
+  "loop_archetype": "combat_pvp",
+  "objectives": "build the strongest typed creation and win duels",
+  "progression": "coins, arenas, hero attributes",
+  "instructions": "type prompts, fight",
+  "mechanics": [
+   "text prompt generation",
+   "1v1",
+   "2v2",
+   "upgrades"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "typed prompts create guns or superpowers"
+  ],
+  "themes": [
+   "type to win",
+   "AI prompt",
+   "superheroes"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "type-anything"
+  ],
+  "monetization_signals": [
+   "coin packs",
+   "power add-ons",
+   "no passes"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "NUKE speech bubble, heroes and golems fighting",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "text-to-ability system, arenas, combat",
+  "novelty": 3,
+  "confidence": 65
+ }
+]

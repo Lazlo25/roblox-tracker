@@ -1,0 +1,40 @@
+{
+  "new": [
+    {"chart": "mp", "statement": "Games with a higher favorite rate per thousand visits spend fewer days on Most Popular",
+     "test": {"feature": "fav_per_kvisit", "metric": "mp_days", "type": "corr", "direction": "-"}},
+    {"chart": "te", "statement": "Games with a more novel loop (profiled novelty 2-3) earn a lower Top Earning position for their CCU than proven loops",
+     "action": "Monetize proven loops first",
+     "test": {"feature": "novelty", "metric": "te_eff", "type": "corr", "direction": "-"}},
+    {"chart": "tt", "statement": "Everyday job and household simulations hold higher Top Trending positions among young games of similar age",
+     "action": "Try an everyday-job sim",
+     "test": {"feature": "loop=simulation_job", "metric": "tt_pos", "type": "binary", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "statement": "Shorter titles go with higher Up-and-Coming positions among games of the same age",
+     "action": "Keep the title short",
+     "test": {"feature": "title_len", "metric": "uc_pos", "type": "threshold", "cut": 20, "direction": "-", "strata": "age"}},
+    {"chart": "x", "kind": "qualitative", "confidence": 25,
+     "statement": "Type-anything creation (type a word and the game spawns the object or power) is an emerging breakout hook: Type to Escape (22 days, 100 levels, Up-and-Coming #93, 12.2K favorites) and Type Any Gun to Win a 1v1 (26 days, Up-and-Coming #68) both reach the chart with text prompts as the core verb",
+     "action": "Build the loop around typed prompts",
+     "rationale": "Two unrelated studios use the same verb in a puzzle and a duel setting, each selling skip, fling and coin products; confirm if a third typed-prompt game enters a chart or these two hold their positions beyond a week."},
+    {"chart": "te", "kind": "qualitative", "confidence": 28,
+     "statement": "Realistic emergency and tactical roleplay (FIRE & EMS: Berkshire, SWAT Bodycam) sells division or role-tier passes at 359 to 2,999 R$ and ranks among the most efficient earners for its CCU",
+     "action": "Sell role-tier passes above 399 R$",
+     "rationale": "FIRE & EMS: Berkshire is third best on today's Top Earning efficiency list with only 641K visits and 15 passes up to 2,999 R$; SWAT Bodycam sells 1,349 and 629 R$ role passes at 10.6M visits. Confirm with more role-tier roleplay games and by tracking whether passes above 359 R$ keep predicting efficiency (see H-te-006)."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 22,
+     "statement": "Realism-branded titles ('Realistic Ragdoll Yard', 'Realistic Parkour', 'Realistic Basketball', 'Real Plane Damage') are a title wave: four of today's 60 newly profiled games use it, and Realistic is among the top Up-and-Coming title keywords at 4%",
+     "rationale": "The word signals physics or first-person fidelity rather than a theme; confirm if realism-titled games keep entering Up-and-Coming and Top Earning faster than similar unbranded games (Real Plane Damage: 51.1M visits at 38 days, Top Earning #230; Realistic Parkour: 66% likes, Top Trending #31)."},
+    {"chart": "x", "kind": "qualitative", "confidence": 22,
+     "statement": "Anime-art narrative games with very high like ratios (blue hour: visual novel, 99% likes on 31.7K votes, 101.5K favorites at 21 days, one 299 R$ pass) can hold a chart with almost no monetization pressure",
+     "rationale": "Single case; Up-and-Coming #66 with 4 players per server and chapter content. Confirm if a second story or visual-novel game reaches a chart or if blue hour climbs to Top Earning."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 28,
+     "statement": "Bunny-suit co-op physics platformers (Funny Bunny[1-4]: 22.0M visits and 239.7K favorites at 28 days; Jumping Bunny: 5.4M visits, +30 on Up-and-Coming at 20 days) are a repeatable obby variant from two separate studios, selling revives, skips and cosmetic auras",
+     "action": "Ship a co-op physics climber",
+     "rationale": "Extends the earlier tethered-climbing idea H-x-122 with a second studio; confirm if both stay on Up-and-Coming and if a third bunny or animal-suit climber appears."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-006", "confidence": 70, "note": "Anomaly Elevator (15 days, Up-and-Coming #23, 88% likes on 2.4K votes, 16 products, anomaly inspection premise) is another cute-job-meets-anomaly horror entry on a breakout chart."},
+    {"id": "H-x-125", "confidence": 28, "note": "Horror remains the largest group of Top Trending leaders (El Silbon, THATS NOT AUNTIE) and chapter drops keep appearing in titles; still no new Most Popular entry from this route today."},
+    {"id": "H-x-126", "confidence": 30, "note": "More discounted limited gifts seen today: DONT SLIP Monsters sells Santa-tagged passes at -50% and -67% and Skibidi Battle Simulator runs a 30% off plus x2 gems week."}
+  ],
+  "actions": [],
+  "retire": []
+}
