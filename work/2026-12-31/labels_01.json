@@ -1,0 +1,691 @@
+[
+ {
+  "label": "Q01",
+  "loop": "grab and troll other players (carry, lasso, handcuffs, throw off tower) while climbing a tower obby -> get kills for killstreak auras -> reach the top for cash",
+  "loop_archetype": "obby_platformer",
+  "objectives": "reach the top of the tower while trolling or escaping other players",
+  "progression": "kills/killstreak auras, gears, wings, cash",
+  "instructions": "grab, throw and climb; favorite for updates",
+  "mechanics": [
+   "tower obby",
+   "grabbing players",
+   "gears",
+   "killstreak",
+   "lava"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "obby combined with player-grabbing troll physics"
+  ],
+  "themes": [
+   "trolling",
+   "tower obby",
+   "lava"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "troll",
+   "tower obby"
+  ],
+  "monetization_signals": [
+   "admin passes",
+   "wings/gear passes",
+   "spins",
+   "skip stage",
+   "freeze all"
+  ],
+  "update_signals": [
+   "updated yesterday"
+  ],
+  "thumbnails": "cartoon character art being grabbed by a sandworm and plant; CRUSH/PUSH prompts show the troll actions",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "obby tower with grab/throw physics, gears; modest scripting",
+  "novelty": 1,
+  "confidence": 65
+ },
+ {
+  "label": "Q02",
+  "loop": "care for your horse and foal, ride lessons and competitions, decorate dorm -> earn trust and coins -> buy tack and new breeds",
+  "loop_archetype": "roleplay_social",
+  "objectives": "bond with your horse and foal, compete in riding events",
+  "progression": "horse trust, coins, breeds, tack",
+  "instructions": "care for horse, raise foals, join lessons and competitions, dress up",
+  "mechanics": [
+   "horse care",
+   "foal raising",
+   "riding competitions",
+   "dress-up",
+   "dorm decoration"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "foals with parent/breed choice; huge cosmetic dev-product catalogue (297+)"
+  ],
+  "themes": [
+   "horses",
+   "riding school",
+   "winter"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "horse sim"
+  ],
+  "monetization_signals": [
+   "breed/pack passes",
+   "coin packs",
+   "per-item tack products"
+  ],
+  "update_signals": [
+   "new foal update today",
+   "Christmas gifts"
+  ],
+  "thumbnails": "girl hugging a grey horse, snowy riding scene, gifts and competitions banner",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "present",
+  "complexity": 3,
+  "complexity_notes": "many horse models, riding mechanics, customization, foal systems",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q03",
+  "loop": "mow, wash, weed and scrub overgrown backyards -> earn acorns -> buy permanent upgrades in the lobby -> unlock new yards",
+  "loop_archetype": "simulation_job",
+  "objectives": "restore each overgrown yard to a pristine one, solo or in a party of up to 4",
+  "progression": "acorns, tool upgrades, yard unlocks",
+  "instructions": "play solo or with a party; join group for daily chest",
+  "mechanics": [
+   "cleaning",
+   "power washing",
+   "mowing",
+   "party play",
+   "upgrades"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "relaxing cleaning-sim (PowerWash style) with before/after yards"
+  ],
+  "themes": [
+   "cleaning",
+   "gardens",
+   "pools"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "cleaning sim",
+   "power wash"
+  ],
+  "monetization_signals": [
+   "acorn bundles",
+   "unlock yard",
+   "helper",
+   "cash boost",
+   "auto-sell"
+  ],
+  "update_signals": [
+   "updated today",
+   "more yards coming soon"
+  ],
+  "thumbnails": "first-person lawn mower in an overgrown yard turning into a pristine one; before/after payoff",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "present",
+  "complexity": 2,
+  "complexity_notes": "few yard maps with progressive-cleaning visuals, tool set",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q04",
+  "loop": "take client bookings -> replicate inspo nail sets step by step (acrylic, gel, art) -> get scored -> climb leaderboards and run salon",
+  "loop_archetype": "simulation_job",
+  "objectives": "get full marks on each client's nail set, or freestyle",
+  "progression": "scores, clients, sticker albums, salon",
+  "instructions": "follow each client's inspo, create sets",
+  "mechanics": [
+   "nail art",
+   "acrylic application",
+   "scoring",
+   "freestyle",
+   "leaderboards"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "realistic detailed nail-painting simulation with IRL-style visuals"
+  ],
+  "themes": [
+   "nails",
+   "beauty salon",
+   "fashion"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "beauty sim"
+  ],
+  "monetization_signals": [
+   "collection passes",
+   "photo studio",
+   "no dev products"
+  ],
+  "update_signals": [
+   "updated Dec 29",
+   "'only just getting started'"
+  ],
+  "thumbnails": "realistic glossy 3D renders of nails and client holding phone with inspo; 'detailed. realistic. satisfying.'",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "detailed nail models, painting tools, scoring system",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q05",
+  "loop": "play your instrument along with falling notes while a mean conductor walks the rows and throws chairs if you rush or drag -> earn tips -> unlock suits and skins",
+  "loop_archetype": "party_minigames",
+  "objectives": "hit notes in time, avoid the chair, win the solo",
+  "progression": "tips, difficulty tiers, cosmetics",
+  "instructions": "match the tempo; solo with computer band or up to 15 players",
+  "mechanics": [
+   "rhythm game",
+   "band instruments",
+   "conductor hazard",
+   "solo spotlight"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "jazz-band rhythm game with an angry conductor who throws chairs"
+  ],
+  "themes": [
+   "jazz",
+   "orchestra",
+   "meme conductor"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "rhythm game"
+  ],
+  "monetization_signals": [
+   "tip bundles",
+   "song request",
+   "enrage the conductor",
+   "pass skins"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "dark cinematic scenes of players on trumpet and drums with an angry conductor and flying chair",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "present",
+  "complexity": 2,
+  "complexity_notes": "one room, five instruments, rhythm chart system",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "build waterpark rides and pools -> serve guests via stands and staff -> earn cash and research -> unlock attractions",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "turn a rundown waterpark into a five-star destination",
+  "progression": "cash, research, rating, attractions",
+  "instructions": "build, hire employees, team up in co-op",
+  "mechanics": [
+   "tycoon",
+   "building",
+   "slide design",
+   "employees",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "rideable player-designed waterslides"
+  ],
+  "themes": [
+   "waterpark",
+   "summer",
+   "amusement park"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "park tycoon"
+  ],
+  "monetization_signals": [
+   "2x cash",
+   "research packs",
+   "hire staff products",
+   "paint/neon passes"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "bright logo art and slide building shots with cashier booth and green placement grid",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "building system, slide spline tools, employees AI",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q07",
+  "loop": "say yes to tenants who knock -> furnish rooms they love -> collect rent from the rent box -> upgrade the building",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "grow a shack into the best apartment building",
+  "progression": "rent, tenant rarity, building upgrades",
+  "instructions": "accept tenants, furnish, earn hearts for rent multiplier",
+  "mechanics": [
+   "tenants",
+   "furnishing",
+   "rent collection",
+   "timers",
+   "events"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "tenant-rarity gacha-like arrivals with day/night and events"
+  ],
+  "themes": [
+   "apartments",
+   "tenants",
+   "raccoon"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "building tycoon"
+  ],
+  "monetization_signals": [
+   "finish-now timers",
+   "coin packs",
+   "VIP",
+   "2x rent",
+   "offline rent"
+  ],
+  "update_signals": [
+   "BETA",
+   "frequent additions",
+   "December snow"
+  ],
+  "thumbnails": "bright cartoon building, famous tenants with limo, decorate rooms banners",
+  "thumbnail_style": "event_banner",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "modular rooms, tenant NPCs, timers",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q08",
+  "loop": "place and upgrade anime units to defend waves -> earn gems/coins -> summon and evolve stronger units",
+  "loop_archetype": "tower_defense",
+  "objectives": "clear waves and endless modes with strongest units",
+  "progression": "unit levels, evolutions, gems, coins",
+  "instructions": "like for free rewards and codes",
+  "mechanics": [
+   "tower defense",
+   "unit summon",
+   "evolve",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "long-lived anime TD with huge gem catalogue"
+  ],
+  "themes": [
+   "anime",
+   "tower defense"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "anime TD"
+  ],
+  "monetization_signals": [
+   "gem packs",
+   "shiny hunter",
+   "VIP",
+   "ascension bundle"
+  ],
+  "update_signals": [
+   "updated today",
+   "season branding"
+  ],
+  "thumbnails": "hourglass/event placeholder and dark anime unit art with UTD logo",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "many unit models, abilities and modes at scale",
+  "novelty": 0,
+  "confidence": 70
+ },
+ {
+  "label": "Q09",
+  "loop": "roll anime cards -> display them to earn cash/s -> fuse and grade -> unlock floors and dungeons",
+  "loop_archetype": "rng_roll_collect",
+  "objectives": "collect 500+ cards up to Almighty",
+  "progression": "cash/s, luck upgrades, card grades, floors",
+  "instructions": "roll, upgrade luck, display, fuse",
+  "mechanics": [
+   "card rolling",
+   "luck",
+   "fusion/grading",
+   "idle income",
+   "dungeons"
+  ],
+  "social": "solo",
+  "competitive": "light",
+  "unique": [
+   "card-collection RNG combined with dungeons"
+  ],
+  "themes": [
+   "anime cards",
+   "jujutsu"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "roll-x",
+   "anime"
+  ],
+  "monetization_signals": [
+   "dungeon speed/luck passes",
+   "crystals",
+   "time skips",
+   "auto buy"
+  ],
+  "update_signals": [
+   "updated today",
+   "dungeons update"
+  ],
+  "thumbnails": "UR RAINBOW Lv.99 card art with anime characters and lever",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "present",
+  "complexity": 2,
+  "complexity_notes": "card UI, roll/fuse systems, floors",
+  "novelty": 0,
+  "confidence": 75
+ },
+ {
+  "label": "Q10",
+  "loop": "open packs to sign players -> set lineup and train -> play live 5v5 matches -> climb leagues and trade on the market",
+  "loop_archetype": "simulation_job",
+  "objectives": "build a club from streetball to Legend League",
+  "progression": "fans, leagues, arenas, player rarity",
+  "instructions": "code TIPOFF; open packs and manage lineup",
+  "mechanics": [
+   "pack opening",
+   "team management",
+   "training",
+   "trading market",
+   "live matches"
+  ],
+  "social": "mixed",
+  "competitive": "core",
+  "unique": [
+   "sports-manager card game with live auto-played matches and market"
+  ],
+  "themes": [
+   "basketball",
+   "new year 2027"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "sports manager"
+  ],
+  "monetization_signals": [
+   "packs",
+   "icon tiers",
+   "VIP",
+   "autoplay",
+   "fast training"
+  ],
+  "update_signals": [
+   "updated today",
+   "season banners"
+  ],
+  "thumbnails": "manager in suit with cards, NEW ROOKIES, 2026 to 2027 and Rookie to Legend banners",
+  "thumbnail_style": "event_banner",
+  "thumb_text_numbers": true,
+  "video": "present",
+  "complexity": 3,
+  "complexity_notes": "packs, market, match simulation, many UIs",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q11",
+  "loop": "explore wilderness and track procedurally generated bucks -> hunt trophy racks -> build collection",
+  "loop_archetype": "simulation_job",
+  "objectives": "find the buck of a lifetime",
+  "progression": "trophies, ranches, gear",
+  "instructions": "hunt and collect rare variants",
+  "mechanics": [
+   "hunting",
+   "procedural antlers",
+   "fur variants",
+   "collection"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "infinite procedural antler combinations"
+  ],
+  "themes": [
+   "hunting",
+   "deer",
+   "winter"
+  ],
+  "audience": "older",
+  "trend_hooks": [
+   "hunting sim"
+  ],
+  "monetization_signals": [
+   "ranch passes at 800-1500",
+   "x2 money/XP"
+  ],
+  "update_signals": [
+   "15 days old"
+  ],
+  "thumbnails": "snowy landscape with deer and timbersight title",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "terrain, animals, procedural racks",
+  "novelty": 1,
+  "confidence": 55
+ },
+ {
+  "label": "Q12",
+  "loop": "drag blocks into the frame, cut the ones that don't fit -> clear levels -> unlock knives and hints",
+  "loop_archetype": "other",
+  "objectives": "fill the frame completely",
+  "progression": "levels, cutting tools",
+  "instructions": "drag and snip blocks to fit",
+  "mechanics": [
+   "block puzzle",
+   "cutting",
+   "hints",
+   "skins"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "cutting-to-fit twist on block puzzles, slime/cute styles"
+  ],
+  "themes": [
+   "slime",
+   "scissors",
+   "puzzle"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "satisfying puzzle"
+  ],
+  "monetization_signals": [
+   "hints",
+   "super scissors",
+   "cut-tool skins",
+   "VIP"
+  ],
+  "update_signals": [
+   "Christmas set",
+   "updated today"
+  ],
+  "thumbnails": "cute faced colorful blocks with scissors",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "2D-ish puzzle grid, level generation",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q13",
+  "loop": "explore open voxel world, fight bosses, level RPG skills -> progress through skill tree",
+  "loop_archetype": "story_adventure",
+  "objectives": "explore and defeat enemies in an open world voxel RPG",
+  "progression": "skill tree, levels",
+  "instructions": "none beyond description",
+  "mechanics": [
+   "open world",
+   "action RPG",
+   "skill tree",
+   "voxel"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "donation-based monetization via Robux donation products"
+  ],
+  "themes": [
+   "anime",
+   "voxel"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "anime rpg"
+  ],
+  "monetization_signals": [
+   "Robux donations",
+   "private server"
+  ],
+  "update_signals": [
+   "RELEASE label",
+   "updated today"
+  ],
+  "thumbnails": "anime sorcerer art with CALAMITY logo and purple energy",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "large voxel world, combat, skill tree; verified studio",
+  "novelty": 1,
+  "confidence": 60
+ },
+ {
+  "label": "Q14",
+  "loop": "fight zombies with combos, drag them home -> lock in pen for cash -> upgrade weapons -> rebirth",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "knock out and bring zombies to your pen for money",
+  "progression": "cash, weapons, pen slots, levels",
+  "instructions": "controls listed; weekly updates",
+  "mechanics": [
+   "combat",
+   "dragging zombies",
+   "pen",
+   "rebirth"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "drag-zombie-home loop with combo combat"
+  ],
+  "themes": [
+   "zombies",
+   "Christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "drag a x home"
+  ],
+  "monetization_signals": [
+   "x2 money",
+   "skip level",
+   "rebirth",
+   "gift passes"
+  ],
+  "update_signals": [
+   "new update every week",
+   "Lost Presents event"
+  ],
+  "thumbnails": "logo with Santa-hat zombies and $1,000/s popups",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": true,
+  "video": "present",
+  "complexity": 3,
+  "complexity_notes": "combat system, zombie AI, pens",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "place two portals and move through them in FPS duels -> win streaks -> unlock weapons",
+  "loop_archetype": "combat_pvp",
+  "objectives": "win duels with portal movement",
+  "progression": "wins, weapons, skins",
+  "instructions": "1v1 to 3v3 formats",
+  "mechanics": [
+   "FPS",
+   "portals",
+   "duels",
+   "unlockables"
+  ],
+  "social": "pvp",
+  "competitive": "core",
+  "unique": [
+   "portal gun movement mechanic in shooter"
+  ],
+  "themes": [
+   "portals",
+   "FPS"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "duels"
+  ],
+  "monetization_signals": [
+   "bundles",
+   "coins",
+   "boosts",
+   "unlock products"
+  ],
+  "update_signals": [
+   "Christmas bundle"
+  ],
+  "thumbnails": "first-person weapons in portal frames with Portals logo",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "present",
+  "complexity": 4,
+  "complexity_notes": "FPS netcode, portal rendering",
+  "novelty": 2,
+  "confidence": 75
+ }
+]
