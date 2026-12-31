@@ -1,0 +1,681 @@
+[
+ {
+  "label": "Q01",
+  "loop": "sit in class and do pranks (paper planes, pizza, chicken) while the teacher faces away, freeze when they turn -> earn chaos -> convert to money -> unlock 30+ pranks",
+  "loop_archetype": "party_minigames",
+  "objectives": "cause maximum chaos without getting kicked, top the MOST WANTED leaderboard",
+  "progression": "chaos->money, 30+ unlockable pranks, seat position",
+  "instructions": "throw things, stop when teacher turns, use code WELCOME",
+  "mechanics": [
+   "stealth timing",
+   "pranks",
+   "currency unlocks",
+   "leaderboard",
+   "codes"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "red-light-green-light style stop-when-watched loop in a classroom",
+   "seat closer to teacher for more chaos (risk/reward)"
+  ],
+  "themes": [
+   "school",
+   "teacher",
+   "pranks"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "school chaos",
+   "dont-get-caught"
+  ],
+  "monetization_signals": [
+   "prank dev products",
+   "wheel slots",
+   "cash for code"
+  ],
+  "update_signals": [
+   "updated today",
+   "new game 10 days"
+  ],
+  "thumbnails": "first-person classroom pranks, angry teacher, paper plane with target reticle",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "single classroom, simple interaction and teacher AI timer",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q02",
+  "loop": "two players in boxes press buttons hoping to find the exit while some trigger disasters -> win to gain streak/cash",
+  "loop_archetype": "party_minigames",
+  "objectives": "find the escape button before opponent, build win streaks",
+  "progression": "wins, streak, cash",
+  "instructions": "press buttons to discover your escape",
+  "mechanics": [
+   "luck buttons",
+   "1v1 duels",
+   "win streak",
+   "cash"
+  ],
+  "social": "pvp",
+  "competitive": "light",
+  "unique": [
+   "push-your-luck button trap rooms in duel form"
+  ],
+  "themes": [
+   "buttons",
+   "traps",
+   "duel"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "dont-press-the-button"
+  ],
+  "monetization_signals": [
+   "cash packs x97 products",
+   "double wins pass",
+   "VIP",
+   "double streak"
+  ],
+  "update_signals": [
+   "updated Dec 25"
+  ],
+  "thumbnails": "split colored rooms with crying vs smiling avatar and red/green buttons",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "small identical rooms, button triggers",
+  "novelty": 1,
+  "confidence": 65
+ },
+ {
+  "label": "Q03",
+  "loop": "ride bikes in open city -> do courier jobs or race rooms -> earn cash -> buy/tune bikes -> level up",
+  "loop_archetype": "racing_driving",
+  "objectives": "own and tune bikes, earn from jobs and races",
+  "progression": "levels, bikes, tuning, paint jobs",
+  "instructions": "WASD throttle, gear shift with clutch, camera switch, phone with GPS",
+  "mechanics": [
+   "6-speed manual gearbox",
+   "wheelies",
+   "courier jobs",
+   "race rooms",
+   "tuning",
+   "traffic"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "realistic manual gearbox/clutch bike sim with on-foot mode"
+  ],
+  "themes": [
+   "motorcycles",
+   "highway",
+   "city"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "bike sim",
+   "big update"
+  ],
+  "monetization_signals": [
+   "bike passes 230-450",
+   "limited bike",
+   "donations to 10000"
+  ],
+  "update_signals": [
+   "BIG UPDATE 1.0 today",
+   "wipe with purchases kept"
+  ],
+  "thumbnails": "realistic bike gameplay, dash speedometer, wheelies",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 4,
+  "complexity_notes": "open city, traffic, bike physics, gearbox, many vehicle models",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q04",
+  "loop": "draw a bodyguard -> bodyguards protect from crowds and tomatoes -> earn cash -> train/redraw for stronger protection",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "become most protected person",
+  "progression": "more bodyguards, training, cash multipliers",
+  "instructions": "draw bodyguard to protect yourself",
+  "mechanics": [
+   "drawing",
+   "wave defense",
+   "training",
+   "continues"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "player-drawn units as defenders"
+  ],
+  "themes": [
+   "bodyguard",
+   "drawing",
+   "crowd"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "draw-to-x"
+  ],
+  "monetization_signals": [
+   "continues",
+   "+1 bodyguard",
+   "2x cash",
+   "limited King"
+  ],
+  "update_signals": [
+   "updated Dec 27"
+  ],
+  "thumbnails": "drawing of suited sunglasses man on paper with pencil",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "drawing canvas plus simple waves",
+  "novelty": 2,
+  "confidence": 50
+ },
+ {
+  "label": "Q05",
+  "loop": "build and decorate secret room -> visitors use furniture and pay cash -> VIPs pay 3x -> unlock more rooms and visit others",
+  "loop_archetype": "idle_income_tycoon",
+  "objectives": "build the coolest base",
+  "progression": "cash, furniture, rooms inside rooms, VIP visitors",
+  "instructions": "build, customize, claim daily rewards, upvote bases",
+  "mechanics": [
+   "tycoon",
+   "furniture placement",
+   "visitors income",
+   "daily rewards",
+   "base voting"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "rooms inside rooms; visitors as income source"
+  ],
+  "themes": [
+   "bedroom",
+   "secret base",
+   "winter"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "secret room"
+  ],
+  "monetization_signals": [
+   "2x visitor cash",
+   "VIP host",
+   "winter sets",
+   "50 products"
+  ],
+  "update_signals": [
+   "Winter set",
+   "updated today"
+  ],
+  "thumbnails": "before/after cutaway rooms with arrows, pool slide, pink bedroom",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "placement system, visitor AI, many furniture models, multi-plot",
+  "novelty": 1,
+  "confidence": 75
+ },
+ {
+  "label": "Q06",
+  "loop": "fight zombies with combos -> knock out and drag home -> lock in pen -> earn cash/s -> buy weapons, pens, rebirth",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "capture zombies, expand pens, rebirth",
+  "progression": "levels, weapons, pen slots, rebirth",
+  "instructions": "attack, parry, dash, grab zombie, sell",
+  "mechanics": [
+   "action combat",
+   "parry",
+   "grab and drag",
+   "pens income",
+   "rebirth"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "capture-and-drag zombies to income pens"
+  ],
+  "themes": [
+   "zombies",
+   "Christmas"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "drag-a-x"
+  ],
+  "monetization_signals": [
+   "x2 money",
+   "early access",
+   "gift passes",
+   "rebirth product"
+  ],
+  "update_signals": [
+   "weekly updates",
+   "Christmas event"
+  ],
+  "thumbnails": "Santa fighter dragging zombie, $1000/s",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "1 video",
+  "complexity": 3,
+  "complexity_notes": "combat system, skills, NPC zombies, pens",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q07",
+  "loop": "story survival RPG: protect family, take jobs, fight in Fight Hall, enter Wilds free-for-all with drop-on-death",
+  "loop_archetype": "story_adventure",
+  "objectives": "get family out alive, chapter progression",
+  "progression": "chapters, gear, cash",
+  "instructions": "play chapter 1 solo or multiplayer, headphones",
+  "mechanics": [
+   "story chapters",
+   "jobs",
+   "PvP free-for-all with loot loss",
+   "ranked fight",
+   "15 badges"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "narrative post-apocalypse RPG with full-loot PvP zone"
+  ],
+  "themes": [
+   "apocalypse",
+   "horror",
+   "family"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "story horror"
+  ],
+  "monetization_signals": [
+   "Chapter 2 early access",
+   "cash packs to 1999",
+   "95 products",
+   "fast travel"
+  ],
+  "update_signals": [
+   "Chapter 2 coming",
+   "updated today"
+  ],
+  "thumbnails": "cinematic character art and ruins, high polish",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "1 video",
+  "complexity": 5,
+  "complexity_notes": "multiple districts, story, combat, high production",
+  "novelty": 2,
+  "confidence": 70
+ },
+ {
+  "label": "Q08",
+  "loop": "run through obby stages with cop/prisoner theme, buy batons and jump upgrades",
+  "loop_archetype": "obby_platformer",
+  "objectives": "finish stages",
+  "progression": "stages, batons",
+  "instructions": "50% off everything",
+  "mechanics": [
+   "obby",
+   "gear passes",
+   "skips"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [],
+  "themes": [
+   "Jupiter",
+   "cop",
+   "prison run"
+  ],
+  "audience": "young_kids",
+  "trend_hooks": [
+   "escape-prison obby",
+   "Jupiter incident"
+  ],
+  "monetization_signals": [
+   "35 passes",
+   "50% off sale",
+   "infinite jumps 1699"
+  ],
+  "update_signals": [
+   "updated Dec 29"
+  ],
+  "thumbnails": "cop and golden keys with PLAY button, clickbait",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 1,
+  "complexity_notes": "template obby, store passes",
+  "novelty": 0,
+  "confidence": 55
+ },
+ {
+  "label": "Q09",
+  "loop": "train for power -> collect DNA -> evolve from facehugger to xenomorph king -> fight soldiers and bosses -> rebirth",
+  "loop_archetype": "incremental_plus1",
+  "objectives": "become strongest xenomorph",
+  "progression": "power, DNA, evolution stages, rebirths, mutation slots",
+  "instructions": "train, collect DNA, rebirth, codes",
+  "mechanics": [
+   "+1 training",
+   "evolution stages",
+   "bosses",
+   "rebirth",
+   "friend boost"
+  ],
+  "social": "coop",
+  "competitive": "light",
+  "unique": [
+   "Alien franchise evolution skin over +1 template"
+  ],
+  "themes": [
+   "xenomorph",
+   "aliens",
+   "evolution"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "+1 simulator",
+   "evolution"
+  ],
+  "monetization_signals": [
+   "power trainers 799",
+   "2x DNA",
+   "next-xeno level skips"
+  ],
+  "update_signals": [
+   "UPD 2 today",
+   "codes"
+  ],
+  "thumbnails": "xenomorph close-ups with +1 and evolution stages",
+  "thumbnail_style": "reward_flex",
+  "thumb_text_numbers": true,
+  "video": "1 video",
+  "complexity": 2,
+  "complexity_notes": "template incremental with model swaps",
+  "novelty": 1,
+  "confidence": 80
+ },
+ {
+  "label": "Q10",
+  "loop": "earn coins -> buy and set off fireworks -> unlock bigger ones -> create shows",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "unlock 100+ fireworks",
+  "progression": "cash, fireworks, inventory",
+  "instructions": "like and favorite",
+  "mechanics": [
+   "fireworks purchase",
+   "explosions",
+   "sandbox",
+   "shop anywhere"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "firework brand-style items, shows with friends"
+  ],
+  "themes": [
+   "fireworks",
+   "new year"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "New Year fireworks"
+  ],
+  "monetization_signals": [
+   "147 products",
+   "infinite money 1499",
+   "missile launcher",
+   "cash packs"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "giant firecracker items with grinning avatar",
+  "thumbnail_style": "mixed",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "explosion/particle effects, many items",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q11",
+  "loop": "dig with a spoon under bed -> find treasures, sell -> buy tools, furniture, machines -> build rooms while dodging Mom checks -> endless floors",
+  "loop_archetype": "collect_upgrade_rebirth",
+  "objectives": "build the biggest secret base",
+  "progression": "tools, bag size, rooms, machines, endless floors",
+  "instructions": "dig, avoid Mom, build",
+  "mechanics": [
+   "digging",
+   "selling",
+   "Mom check lives",
+   "base building",
+   "machines",
+   "3 saves"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "hide-from-Mom stealth layered over dig-and-build"
+  ],
+  "themes": [
+   "bedroom",
+   "secret base",
+   "digging"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "secret base",
+   "dig"
+  ],
+  "monetization_signals": [
+   "22 passes mega bundle",
+   "2x cash",
+   "jackhammer"
+  ],
+  "update_signals": [
+   "updated today"
+  ],
+  "thumbnails": "cutaway of rooms under bed, Mom watching, spoon digger",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "digging terrain, base builder, saves",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q12",
+  "loop": "follow school routine, collect and hide items from staff, dig or find exit before day 13",
+  "loop_archetype": "horror_escape",
+  "objectives": "escape each school",
+  "progression": "harder schools, items, roles",
+  "instructions": "follow routine, dont get caught",
+  "mechanics": [
+   "routine schedule",
+   "stealth",
+   "hiding items",
+   "digging escape"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Prison-break style routine game set in school"
+  ],
+  "themes": [
+   "school",
+   "escape"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "13 days to escape"
+  ],
+  "monetization_signals": [
+   "map offer",
+   "limited shovel",
+   "detention skips",
+   "roles"
+  ],
+  "update_signals": [
+   "Release today"
+  ],
+  "thumbnails": "realistic school and wall escape scenes",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "NPC routine, multiple maps",
+  "novelty": 1,
+  "confidence": 70
+ },
+ {
+  "label": "Q13",
+  "loop": "help mouse escape cat(s): juke, slam doors, drop bananas, hide in wardrobes",
+  "loop_archetype": "horror_escape",
+  "objectives": "survive and escape with 4 difficulties",
+  "progression": "difficulty tiers",
+  "instructions": "headphones recommended",
+  "mechanics": [
+   "chase AI",
+   "hiding",
+   "traps",
+   "co-op"
+  ],
+  "social": "coop",
+  "competitive": "none",
+  "unique": [
+   "Tom and Jerry style reversed chase, cat hunts mouse"
+  ],
+  "themes": [
+   "cat and mouse",
+   "house"
+  ],
+  "audience": "kids",
+  "trend_hooks": [
+   "Tom and Jerry"
+  ],
+  "monetization_signals": [
+   "tools products",
+   "mallet pass"
+  ],
+  "update_signals": [
+   "release today"
+  ],
+  "thumbnails": "moody lit cat with yellow eyes",
+  "thumbnail_style": "character_art",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 3,
+  "complexity_notes": "AI chase, animations, rooms",
+  "novelty": 2,
+  "confidence": 65
+ },
+ {
+  "label": "Q14",
+  "loop": "mix paints to match target color; closest wins; earn coins for chairs/themes",
+  "loop_archetype": "party_minigames",
+  "objectives": "get 100% match",
+  "progression": "coins, chairs, themes, streak",
+  "instructions": "mix paint, claim daily reward",
+  "mechanics": [
+   "color mixing",
+   "multiplayer rounds",
+   "hints",
+   "streak",
+   "daily rewards"
+  ],
+  "social": "mixed",
+  "competitive": "light",
+  "unique": [
+   "color-matching mix as party game"
+  ],
+  "themes": [
+   "paint",
+   "colors"
+  ],
+  "audience": "broad",
+  "trend_hooks": [
+   "color mixing"
+  ],
+  "monetization_signals": [
+   "coin packs",
+   "hints",
+   "chairs passes",
+   "streak save"
+  ],
+  "update_signals": [
+   "updated Dec 26"
+  ],
+  "thumbnails": "swirling paint plates with 100%? target",
+  "thumbnail_style": "text_ad",
+  "thumb_text_numbers": true,
+  "video": "none",
+  "complexity": 2,
+  "complexity_notes": "color math and UI",
+  "novelty": 2,
+  "confidence": 75
+ },
+ {
+  "label": "Q15",
+  "loop": "enter submarine, wreck it with tools and weapons, watch flooding, dive to implosion, replay in slow motion",
+  "loop_archetype": "sandbox_physics",
+  "objectives": "destroy subs, survive disasters",
+  "progression": "unlock weapons/submarines via products",
+  "instructions": "sink 6 submarines, chaos mode",
+  "mechanics": [
+   "destruction physics",
+   "flooding",
+   "tools",
+   "weapons",
+   "X-ray replay"
+  ],
+  "social": "solo",
+  "competitive": "none",
+  "unique": [
+   "per-room flooding with deformable hulls"
+  ],
+  "themes": [
+   "submarine",
+   "disaster"
+  ],
+  "audience": "teens",
+  "trend_hooks": [
+   "realistic destruction"
+  ],
+  "monetization_signals": [
+   "weapons and subs products"
+  ],
+  "update_signals": [
+   "updated Dec 29"
+  ],
+  "thumbnails": "submarine explosions, wrecking ball",
+  "thumbnail_style": "gameplay",
+  "thumb_text_numbers": false,
+  "video": "none",
+  "complexity": 5,
+  "complexity_notes": "soft body physics and flooding sim",
+  "novelty": 3,
+  "confidence": 75
+ }
+]

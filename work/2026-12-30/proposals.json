@@ -1,0 +1,40 @@
+{
+ "new": [
+  {"chart":"uc","kind":"qualitative","confidence":32,
+   "statement":"Dig-and-build 'secret base' games form a copycat cluster on Up-and-Coming: six games at 10 to 15 days old (Build a Secret Room x2, Secret Base Under My Bed, Build a Secret Base, Live In Your Friend's Wall, Build a Treehouse) sit between #24 and #92, each pairing a digging verb with a hide-from-Mom or hide-from-owner stealth twist",
+   "action":"Pair dig-and-build with a stealth twist",
+   "rationale":"Seen in today's 60 newly profiled games; confirm if at least two of them are still on Up-and-Coming at 30 days or a seventh clone appears; refute if all drop off within three weeks like the earlier steal-a-X wave."},
+  {"chart":"uc","kind":"qualitative","confidence":27,
+   "statement":"Stop-when-watched stealth loops (Don't Get Kicked!: 10 days, 96% likes on 19.2K votes, 0 game passes, Up-and-Coming #4 and Top Trending #19; 13 Days to Escape School; Live In Your Friend's Wall) break out with a one-sentence premise and no passes, monetizing through cheap prank or item products instead",
+   "action":"Build around one watcher who punishes noise",
+   "rationale":"Don't Get Kicked! is the strongest new entry on two charts at only 10 days; confirm if it holds 14 more days and if its 5 to 249 R$ product ladder shows up on Top Earning."},
+  {"chart":"te","kind":"qualitative","confidence":30,
+   "statement":"Vehicle and life roleplay games earn through tiered packs with gift twins rather than power boosts (Southern Mudding: 13 passes up to 490 R$ plus 91 products incl. 'Gift' versions; Brookhaven: 19 passes to 749 R$; LifeTogether: 749 R$ houses; Drag Drive Simulator: rupiah cash packs to 399 R$), and the vehicle-sim group sits above the median on Top Earning efficiency",
+   "action":"Sell vehicle or house packs with gift twins",
+   "rationale":"From today's profiled earners; confirm if racing_driving and roleplay_social keep median Top Earning percentiles above 60 (66 and 67 today) as more vehicle games are profiled."},
+  {"chart":"te","kind":"qualitative","confidence":24,
+   "statement":"Seasonal or ad-hoc donation hubs ('Actually Donate' with Christmas booths, 'earns offline' signage, 58 products up to 1,000,000 R$) reach the top of Top Earning efficiency from a small CCU because the product is the donation itself rather than gameplay value",
+   "rationale":"Actually Donate is 4th best on the pillar today at 169 days old with 72% likes; confirm if it stays in the top 10 on efficiency after the holiday booth theme ends; refute if its position falls with the season."},
+  {"chart":"tt","kind":"tested",
+   "statement":"Young games built around playing with friends gain more Top Trending places a day among games of similar age",
+   "action":"Give friends a reason to play together",
+   "test":{"feature":"mech_coop_friends","metric":"tt_mom","type":"binary","direction":"+"}},
+  {"chart":"tt","kind":"tested",
+   "statement":"Young games with a more novel loop (profiled novelty 2 to 3) hold higher Top Trending positions among games of similar age",
+   "action":"Pick a new twist on a loop",
+   "test":{"feature":"novelty","metric":"tt_pos","type":"corr","direction":"+","strata":"age"}},
+  {"chart":"uc","kind":"tested",
+   "statement":"Young games with more complex, studio-scale builds hold higher Up-and-Coming positions among games of the same age",
+   "test":{"feature":"complexity","metric":"uc_pos","type":"corr","direction":"+","strata":"age"}},
+  {"chart":"x","kind":"qualitative","confidence":26,
+   "statement":"Mechanic-level destruction sims with per-part physics and a single clear fantasy (Realistic Submarine Destruction: 8 days, 1.5M visits, 86% likes, Up-and-Coming #46, per-room flooding on six boats; Realistic Ragdoll Traps: 24.7M visits at 48 days; Car Crushers 2 at 3,609 days) are one of the few high-novelty, high-complexity niches that both break out and last",
+   "action":"Make destruction the one core verb",
+   "rationale":"Physics sims rank at the bottom of Top Earning (sandbox_physics median percentile 18) yet keep appearing at the top of Up-and-Coming and Top Trending; confirm if destruction games keep reaching Most Popular, and whether any monetize better than the ragdoll group."}
+ ],
+ "qualitative_updates": [
+  {"id":"H-x-006","confidence":72,"note":"Anomaly Elevator and Fruit Maternity [Anomaly] both entered Top Trending today, adding to the durable 'Anomaly' cute-job-with-horror-twist group."},
+  {"id":"H-x-002","confidence":59,"note":"Steal An Egg holds #2 on Most Popular while Tira For Eggs (the clone, 17 days, 74% likes) is among the weakest on Up-and-Coming today, matching reach-for-templates, weak-for-copies."}
+ ],
+ "actions": [],
+ "retire": []
+}

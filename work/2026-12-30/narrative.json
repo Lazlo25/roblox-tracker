@@ -1,0 +1,95 @@
+{
+ "charts": {
+  "mp": {
+   "observations": [
+    "99 games are on Most Popular with 5 new entries (CALAMITY [RELEASE], Fight 100 Ragdolls, Realistic Parkour, Hot Potato and Funny Bunny[1-4]) and 5 that fell off (including Build a Bakery and DONT SWIM), while Brookhaven, Steal An Egg, Blox Fruits, RIVALS, 99 Nights in the Forest and Murder Mystery 2 hold the top six.",
+    "Be the Worst Student! (+55 at 34 days), PorePop! Removes Blackheads ASMR (+52 at 15 days) and Surf Giant Wave (+44 at 10 days) rose most, while Native Southerner (-29), Giftsplosion (-20) and DONT SLIP (-16) fell most; every big riser is under five weeks old.",
+    "Visits (+0.54 against days present, outcome-linked), days since update (-0.39, best split near 68 days), favorites (+0.32), verified creators (+0.28) and median pass price above about 74 R$ (+0.21) lead the associations; a high favorite rate per thousand visits again goes with fewer days on the chart (-0.25), which tends to mean heavily favorited young games have not proven durable.",
+    "Games over a year old have a median pillar percentile of 71, against 36 for the 43 to 84 day band, so age remains the strongest confounder; H-mp-001 (pass price above 149 R$) strengthened to 86% as the newest games sell cheap passes.",
+    "The 14 games updated in the last day moved a median -4 against -1 for the rest, so a fresh update alone does not lift position; New Year content (Brookhaven's ball drop, Southern Mudding's snow bike) is visible across the oldest hits."
+   ],
+   "patterns": [
+    "Among profiled Most Popular games, steal_defend_base (median percentile 91, 3 games), idle_income_tycoon (92, 1), party_minigames (69, 9) and roleplay_social (65, 8) lead, while simulation_job (36, 12) and horror_escape (42, 18) trail; the horror group is large because it supplies most of the chart's churn.",
+    "Of the 14 long-running hits with video observations, Brookhaven, RIVALS, Adopt Me and Warrior-style roleplay show almost no HUD (1) while Blox Fruits shows 5; high-HUD progression games and near-empty-HUD social worlds both last, so HUD density alone does not separate durable games. The four video folders on the videos branch still have no frames, so no new video was labeled today.",
+    "Today's 60 newly profiled games add a Most Popular-adjacent signal in The Drift (story survival, 15 badges, 95 products, 1.7M visits at 44 days, 124K favorites): narrative RPGs with chapters tend to carry many badges, and badges_n is positively associated with peak position (+0.18).",
+    "The research file in analysis/research is already listed in ingested.txt, so no new research hypotheses were generated today."
+   ],
+   "outliers": [
+    {"name": "Surf Giant Wave", "note": "Rose 44 places at only 10 days old with 97% likes on 7 passes and 25 products; a launch spike with an unusually clean like ratio is the likely reason."},
+    {"name": "Hot Potato", "note": "Re-entered at 186 days old with the chart's lowest like ratio band (72%) and its last update 60 days ago, so it behaves like a returning evergreen party game rather than a fresh breakout."}
+   ]
+  },
+  "te": {
+   "observations": [
+    "485 games are on Top Earning with 14 new entries (CALAMITY [RELEASE], Fight 100 Ragdolls, 2 Player Army Tycoon, RPG Incremental [ALPHA], My Oil Tycoon, Pixel Savannah, Actually Donate and Defeat Anime X) and 13 that fell off, including My Anime Mine and Evolve A Pet.",
+    "Drag Drive Simulator (+90 on a big update with Christmas and New Year events), Trap and Bait (+83), Pull a Seed (+78) and Superhero Sim (+75) rose most, while Climb The Leaderboard (-71), Hood Customs (-61), Roll a Username (-57) and +1 Samurai Adventure (-52) fell most; again most risers shipped an update that day.",
+    "A median developer product price above about 99 R$ (+0.30, split at 99), votes per thousand visits (+0.29, outcome-linked), complexity (+0.26), age (+0.25, split near 36 days), passes median price (+0.22) and the RPG genre (+0.42) are favored, while Survival (-0.47) and horror_escape (-0.43) trail; novelty is again negative (-0.21), so unusual loops tend to earn less for their CCU.",
+    "By age, 15 to 42 day games sit at a median percentile of 28 (62 games), 43 to 84 days at 37 and games over a year old at 60, matching the first-weeks penalty in H-te-001 (81%).",
+    "The 67 games updated in the last day moved a median -1 against -2 for the rest, so updates alone do not shift efficiency."
+   ],
+   "patterns": [
+    "Among today's profiled earners the efficient ones sell tiered packs and access: Southern Mudding (13 passes to 490 R$ plus gift twins), Car Crushers 2 (207 products, money packs up to 590 R$), LifeTogether (house and vehicle products) and Drag Drive Simulator (local-currency cash packs); roleplay_social has a median percentile of 66 and racing_driving 67 across all earners.",
+    "Heavy-catalog hits (Pixel Blade, Jujutsu: Zero with 269 products, Anime Crusaders X with 126) mostly rank on price level and gacha-style rolls rather than catalog size; RPG and tower-defense games with trait rerolls and gem packs hold above-median efficiency (tower_defense 54).",
+    "Pet, egg and '+1' templates keep their penalty (H-te-002 at 95%, H-te-004 at 89%); sandbox_physics (median percentile 18), party_minigames (27) and horror_escape (24) are the weakest profiled loops, so ragdoll sandboxes and horror escapes tend to earn little per player.",
+    "Seasonal monetization is visible again: 50% off pass sales (Jujutsu: Zero), Christmas bundles (Build a Secret Room's Winter Set 399 R$) and limited serial-numbered vehicles (Southern Mudding), which confounds any comparison until January."
+   ],
+   "outliers": [
+    {"name": "Actually Donate", "note": "A 169-day-old Social hub with no game passes and 58 products up to 1,000,000 R$; 4th best on efficiency, because the product is the donation and the CCU is small, so it is not a replicable gameplay model."},
+    {"name": "Iron Man Battlegrounds", "note": "A 2,254-day-old action game best on the pillar with only 9 passes and 9 products; it is a long-lived licensed-feeling brawler with a loyal paying core, which sits against the idea that catalog size drives earnings."}
+   ]
+  },
+  "tt": {
+   "observations": [
+    "Top Trending lists 100 games, 71 of them young enough (4 months or less) to score; 20 are new entries today (including Don't Get Kicked!, Cut To Fit, Phonk Chess, Color Mix and Anomaly Elevator) and 19 fell off, including Fisch's Christmas event.",
+    "SNEAK OUT WITH FRIENDS! (+27 at 23 days), One Armed Drivers [ALPHA] (+22), Build Your House! (+20), Realistic Parkour (+17) and Keeper Clash (+12) climbed most, while +1 Basketball Battle Evolution (-31), Racing Legends (-30), Be a Boxing Legend (-29) and Can You Name More? (-20) fell most.",
+    "Visits (+0.54, within-age +0.68, outcome-linked), age (-0.35), novelty (+0.29, within-age +0.20), co-op friend mechanics (+0.42 for momentum, within-age +0.57) and days since update (-0.26) lead; none of these clears the usual q threshold except visits, so these tend to be suggestive.",
+    "Age bands: 0 to 14 days sit at a median percentile of 68 (4 games), 15 to 42 days at 54 (52 games) and 43 to 84 days at 28 (13 games), so H-tt-001 (momentum fades after about 6 weeks) strengthened to 63%.",
+    "Job simulations (simulation_job median percentile 75, 7 games), sports_competitive (90, 3) and roleplay_social (80, 2) are strongest, while +1 incrementals (25) and combat_pvp (30) trail among young games."
+   ],
+   "patterns": [
+    "Rng-luck mechanics (-0.53) and reward-flex thumbnails (-0.46) go with lower Top Trending positions among young games, and short titles do better (title length -0.26), which tends to match the brief, one-idea premises like Don't Get Kicked! and Cut To Fit.",
+    "Cut To Fit (28.7M visits in 16 days, 64% likes on 25.9K votes, 16 weapon-skin passes and 84 products) shows that a puzzle with sellable scissor skins can reach Top Trending #16 despite a weak like ratio; it fits the cosmetic-pass pattern from H-mp-021 more than a progression loop.",
+    "Realistic Ragdoll Traps (24.7M visits at 48 days, Top Trending #54, Marvel-style suit passes to 700 R$) and the many 'Realistic' titles show physics sandboxes still reaching the chart, although sandbox_physics sits at a median percentile of 39 here.",
+    "Thumbnails on the leading new games are mostly character art with an exaggerated reaction or a single readable object (angry teacher, smiling blocks with scissors), not big-number reward screens."
+   ],
+   "outliers": [
+    {"name": "Cut To Fit", "note": "28.7M visits in 16 days with only 64% likes and sixteen pass skins; a viral puzzle format and cosmetic monetization explain the mismatch with the like-ratio pattern."},
+    {"name": "Keeper Clash ⚽ Soccer Free Kicks 1v1", "note": "Rose 12 places at 68 days despite 40% likes and 295 products; an update-day bump on a monetization-heavy 1v1 template is the likely reason, and its age is above the six-week fade point."}
+   ]
+  },
+  "uc": {
+   "observations": [
+    "99 games are on Up-and-Coming with 32 new entries (Don't Get Kicked!, Redline Rivals, Draw Your Bodyguard, Build a Secret Room, Drag a Zombie Home, The Drift, +1 Xenomorph Evolution and others) and 31 that fell off, including QuietRiders and Elf on the Shelf [HORROR]; this chart turns over about a third of its slots a day.",
+    "Lava Rising Difficulty Chart Tower (+49), Run a Country (+42), Phonk Chess (+31) and Type Any Gun to Win a 1v1 (+31) rose most, while Fight 100 Ragdolls (-66), Can You Name More? (-63), One Line (-56) and HORROR AT 3AM (-48) fell most.",
+    "Updates per week (+0.34, within-age +0.32), younger age (-0.28), novelty (+0.28), shorter descriptions (-0.27) and job-sim loops (+0.37) lead; auto-collect passes (-0.41) and skip products (-0.22) trail, and H-uc-045 (skips rank lower) strengthened to 78%.",
+    "Age bands: 0 to 14 days sit at a median percentile of 66 (24 games), 15 to 42 days at 44 (71 games), so H-uc-005 (newest games rank higher) stays at 63%.",
+    "The 12 games updated in the last day moved a median -18.5 against -11 for the rest, so, as elsewhere, a same-day update does not protect position."
+   ],
+   "patterns": [
+    "Six 'secret base' dig-and-build games (Build a Secret Room x2, Secret Base Under My Bed, Build a Secret Base, Live In Your Friend's Wall, plus Build a Treehouse) are the day's largest copycat cluster; 'Secret' is a 4% title keyword, and they share Christmas-timed content, daily rewards and cheap cash packs.",
+    "Among 60 newly profiled games, simulation_job (median percentile 74, 11 games) and incremental_plus1 (69, 5) lead Up-and-Coming while steal_defend_base (5, 2) trails, so the egg clone Tira For Eggs again sits near the bottom; this agrees with H-x-002.",
+    "Ragdoll titles (6%, r=-0.40) tend to rank lower than other young games, while 'Realistic' and 'Superhero' titles are common but not significant; titles with emoji and long titles also trend lower (-0.20).",
+    "Don't Get Kicked! (0 passes, 96% likes) and Redline Rivals (94% likes, 9 passes up to 450 R$, realistic manual-gearbox bikes) show that both a no-pass simple premise and a deep sim can enter at the top; the like ratio association (+0.19) and H-uc-006 (84%) hold."
+   ],
+   "outliers": [
+    {"name": "Don't Get Kicked!", "note": "10 days old, #4 here and Top Trending #19 with 96% likes and no game passes; a one-line stealth premise and cheap prank products are the likely drivers rather than pass monetization."},
+    {"name": "Realistic Submarine Destruction", "note": "A single-player game (max 1 player) at #46 with 1.5M visits in 8 days and novelty 3; per-room flooding and deformable hulls are the hook, which breaks the usual social-loop advantage."},
+    {"name": "Tira For Eggs", "note": "A 17-day-old steal-the-egg clone with 74% likes and no passes sits among the weakest on the chart, consistent with the steal/egg template pulling reach only for the original."}
+   ]
+  }
+ },
+ "cross": {
+  "summary": [
+   "Today added eight hypotheses (five qualitative: secret-base dig clones, stop-when-watched stealth, vehicle and life roleplay packs, donation hubs, destruction sims; three tested: friends mechanics on Top Trending momentum, novelty on Top Trending position, complexity on Up-and-Coming) and moved two qualitative ones (H-x-006 to 72%, H-x-002 to 59%).",
+   "Novelty is positive on both breakout charts (Top Trending +0.29, Up-and-Coming +0.28) but negative on Top Earning (-0.21), which tends to mean unusual loops win attention first and earn less per player, matching H-x-003; complexity is the opposite on Top Earning (+0.26).",
+   "Co-op friend mechanics, short titles and age matter across both young-game charts, while price level (products median above 99 R$, passes above 74 R$) matters on Most Popular and Top Earning; read together, the data points to launch with a novel one-line premise and price for revenue only after about six weeks.",
+   "Christmas and New Year tagging covers about half of the profiled games (Brookhaven's ball drop, Drag Drive's event, Jujutsu: Zero's 50% off passes), which confounds any month-to-month comparison until January.",
+   "The research file in analysis/research (2026-10-29-survival-and-monetization.md) was ingested earlier, so it produced no new hypotheses today; the four video folders on the videos branch still have no frames, so no video labels were written."
+  ],
+  "progressions": [
+   "Up-and-Coming to Top Trending 622 entries (median 2 days later); Top Trending to Most Popular 367 (3 days); Up-and-Coming to Top Earning 349 (5 days); Top Trending to Top Earning 303 (4 days); Up-and-Coming to Most Popular 288 (4 days).",
+   "Slower or rarer routes: Top Earning to Top Trending 143 (7 days), Most Popular to Top Earning 123 (3 days), Top Earning to Most Popular 99 (5 days), Top Earning to Up-and-Coming 30 (3 days), Most Popular to Top Trending 29 (11 days) and Top Trending to Up-and-Coming 1 (1 day).",
+   "Totals since tracking began: Most Popular 402 entries, Top Earning 954, Top Trending 1,040, Up-and-Coming 1,125."
+  ]
+ }
+}
