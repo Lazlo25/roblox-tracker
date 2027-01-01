@@ -1,0 +1,37 @@
+{
+  "new": [
+    {"chart": "mp", "statement": "Games built on survival mechanics stay on Most Popular for more days",
+     "action": "Build the loop around survival",
+     "test": {"feature": "mech_survival", "metric": "mp_days", "type": "binary", "direction": "+"}},
+    {"chart": "te", "statement": "Games that sell revive products earn a lower Top Earning position for their CCU",
+     "action": "Don't rely on revive sales",
+     "test": {"feature": "prod_revive", "metric": "te_eff", "type": "binary", "direction": "-"}},
+    {"chart": "uc", "statement": "Physics-sandbox mechanics go with lower Up-and-Coming positions within the same age band",
+     "test": {"feature": "mech_sandbox_physics", "metric": "uc_pos", "type": "binary", "direction": "-"}},
+    {"chart": "uc", "statement": "A high votes-per-visit rate goes with a higher Up-and-Coming position within the same age band",
+     "test": {"feature": "votes_per_kvisit", "metric": "uc_pos", "type": "corr", "direction": "+", "strata": "age"}},
+    {"chart": "uc", "kind": "qualitative", "confidence": 28,
+     "statement": "Step-by-step 'build a real thing' games that spell the number of steps out in the page text (Build a Stadium: 20 satisfying steps, 13 days, Up-and-Coming #44; Build A Pool!: dig, tile, slide, fill, 20 days, #67; Build a Waterpark earlier) form a repeatable template, but they enter in the middle of the chart, and the stadium's 73% likes sit well below the 90%+ games at the top",
+     "action": "Split the build into numbered steps",
+     "rationale": "Three build-a-site games with near-identical loops (dig, lay, finish, pay, upgrade tools, roll classes) are on the chart within three weeks; tracker data would confirm it if the next two entrants land above #40 or the cluster stays below the median position of single-verb games."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 25,
+     "statement": "Boss-per-level action missions built around one cinematic set piece (Hijack a Plane: jump onto a taking-off jet, punch to the cockpit, beat the boss, land it; 10 days, 3.2M visits, Up-and-Coming #34) gather visits fast but lose on like ratio (62% on 417 votes) despite 85 developer products, so the premise outruns the polish",
+     "rationale": "One game so far; tracker data would confirm it if similar mission-per-vehicle action games (train, bus, ship) show the same visits-up, likes-down profile, or refute it if Hijack a Plane's likes recover above 80%."},
+    {"chart": "x", "kind": "qualitative", "confidence": 24,
+     "statement": "Owner-shop egg clones that advertise free admin powers and 'OWNER EGG $oo/s' thumbnails (very awesome game: 445K favorites on 3.4M visits, 162 products, no passes; Hatch For Cash: 145K favorites, 'Admin Panel' passes) harvest favorites at about 130 per thousand visits but sit near the bottom of Up-and-Coming (#87 and #89)",
+     "rationale": "Fits the existing finding that a high favorites rate goes with fewer days on Most Popular (H-mp-010); tracker data would confirm it if both games leave the chart within two weeks without reaching Top Trending."},
+    {"chart": "uc", "kind": "qualitative", "confidence": 22,
+     "statement": "ASMR skin-care popping games are a two-game cluster: PorePop! (Most Popular entry, fell 12 places today at 71% likes) and Acne Simulator (Up-and-Coming #55, 76% likes), both with extreme close-up thumbnails, text overlays such as 'POP PIMPLES' and large product catalogues (137 and 104)",
+     "rationale": "Low like ratios tend to cap the position in Up-and-Coming (H-uc-006); tracker data would confirm the cluster if a third popper appears within two weeks, or refute the idea if Acne Simulator rises while keeping 76% likes."}
+  ],
+  "qualitative_updates": [
+    {"id": "H-x-006", "confidence": 74, "note": "Anomaly Elevator (18 days, 10.2M visits, 91% likes on 10.5K votes) now holds Up-and-Coming #8, Top Trending #18 and a Most Popular entry at #72, repeating the Up-and-Coming to Top Trending to Most Popular order for a spot-the-anomaly horror game."},
+    {"id": "H-uc-081", "confidence": 36, "note": "Salon Empire! (9 days, 99% likes on 12.5K votes, 34.9K favorites, 58 products, Up-and-Coming #38) pairs strand-level hairstyling with a 'go viral' before-and-after video hook and followers as a currency, the strongest new case for a rating or filming hook in a hands-on job sim."},
+    {"id": "H-x-078", "confidence": 68, "note": "New Year updates and countdown icons ('NOW' and '20 HOURS' hourglass icons, Midnight Countdown in Sonic Speed Simulator, Toilet Tower Defense, Garden Tower Defense and Square Up all shipping 2027 codes or crates) are stacked across games of every age today, so the Up-and-Coming and Top Earning movement is partly seasonal."},
+    {"id": "H-x-095", "confidence": 47, "note": "Build a Monster Engine (13 days, 2.2M visits, 86% likes, 149 products, Up-and-Coming #48) layers engine-part collection on a drag-and-pull contest; like the PC-assembly case it rewards a deep parts system, while its tug-of-war mode and Christmas event show it is updating weekly."},
+    {"id": "H-x-045", "confidence": 54, "note": "Throw Powers for Superheroes (21 days, 7.2M visits, 98% likes on 40.8K votes, 516K favorites, Top Earning #163, Top Trending #97) and Throw An Egg Into Space (52 days, Top Earning #27 and Most Popular #31, 96% likes on 145K votes) both pair a throw meter with 1-in-N rarity thumbnails, so the throw-for-luck template now reaches Top Earning at scale."},
+    {"id": "H-x-010", "confidence": 70, "note": "Project Throttle (12 days, 2.4M visits, 145K favorites, 91% likes, twelve vehicle passes up to 799 R$, Up-and-Coming #41) is another motorcycle-first traffic racer with police chases and pricey bike passes."}
+  ],
+  "actions": [],
+  "retire": []
+}

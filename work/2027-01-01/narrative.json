@@ -1,0 +1,94 @@
+{
+  "charts": {
+    "mp": {
+      "observations": [
+        "98 games are on Most Popular with 7 new entries (Anomaly Elevator, Run a Country, Realistic Parkour, Don't Get Kicked!, Raise a Baby, [REVAMP] Project Web and Hot Potato) and 8 that fell off (Half Punch, Fight 100 Ragdolls, Funny Bunny[1-4], Barber Empire, Bike Engine, RoChess!, Real Plane Damage and QuietRiders); Brookhaven, Steal An Egg, Blox Fruits, 99 Nights in the Forest, Murder Mystery 2 and RIVALS hold the top six.",
+        "One Armed Drivers [ALPHA] rose most (+38 at 20 days), followed by Color Mix (+16), Lucy Says! (+14) and Surf Giant Wave (+12); Clean a Pool!, Realistic Bike Crashes, HORROR AT 3AM and PorePop! fell 12 to 18 places, so the climbers are all under six weeks old and the drops include three 'realistic' or physics sims.",
+        "Visits (+0.54 against days present, outcome-linked), days since update (-0.39, best split near 70 days), favorites (+0.32) and verified creators (+0.29) lead the associations; a high favorite rate per thousand visits again goes with fewer days on the chart (-0.25), and median product price (+0.22, split near 349 R$) and median pass price (+0.22) tend to go with longer stays.",
+        "Games over a year old have a median pillar percentile of 65 against 33 for the 43 to 84 day band and 54 for the 15 to 42 day band, so age remains the strongest confounder; the 21 games updated in the last day moved a median -4 against -2 for the rest, so a fresh update alone does not lift position (H-mp-006 stays retired).",
+        "H-mp-001 (median pass above 149 R$) holds at 86%, while H-mp-002 (all-caps titles sit lower) recovered only to 43% with RIVALS, GOOF and THE BLEAK as counterexamples."
+      ],
+      "patterns": [
+        "Among profiled Most Popular games steal_defend_base (median percentile 89, 3 games), idle_income_tycoon (87, 1), other (81, 3) and combat_pvp (59, 11) lead, while rng_roll_collect (5, 1) and story_adventure (24, 1) trail; horror_escape is the largest group (18 games) and sits at 44, so it supplies churn more than winners, although Anomaly Elevator's entry at #72 shows a horror premise can still land.",
+        "Of the 14 long-running hits with video observations, Brookhaven, RIVALS and Adopt Me show a HUD density of 1 while Blox Fruits shows 5; near-empty-HUD social worlds and dense progression games both last, so HUD density alone does not separate durable games. The four video folders on the videos branch again contain only meta.json with no frames, so no new video was labeled today.",
+        "Survival mechanics go with more days on the chart (+0.25 across 97 games), which fits the holding power of 99 Nights in the Forest and Murder Mystery 2; today's newly proposed survival-mechanic hypothesis tests this directly.",
+        "Three of today's seven entries are low-price, low-friction premises (Don't Get Kicked!, Realistic Parkour, Run a Country), the six-to-twelve week hit group in H-mp-009 rather than evergreens; the research file in analysis/research is already listed in ingested.txt, so no new research hypotheses were generated."
+      ],
+      "outliers": [
+        {"name": "Anomaly Elevator", "note": "18 days old with 10.2M visits and 91% likes on 10.5K votes, it entered Most Popular at #72 while already at Up-and-Coming #8 and Top Trending #18; a spot-the-anomaly elevator loop with 40+ anomalies and co-op for four is the clearest fast climber from a horror premise, well ahead of the typical young horror game."},
+        {"name": "Real Plane Damage [CRASH PHYSICS]", "note": "Fell off Most Popular after a launch spike at about 40 days with 49 passes and 150 products; a broad catalogue drove visits fast but not a stable position."}
+      ]
+    },
+    "te": {
+      "observations": [
+        "485 games are on Top Earning with 9 new entries (Realistic Parkour, Don't Get Kicked!, Firecracker Mayhem, [RELEASE] Anime Legends, Realistic Ragdoll Traps, UNWANTED AFFECTION, [UPD!] the titan game and Sovereign - BETA among them) and 10 that fell off, including Roll a Username, Mine a Mountain 2 and several Christmas games.",
+        "Anime Guardians X (+124 at 981 days), Be the Worst Student! (+117 at 36 days), Roll Anime Cards! (+116) and Universal Tower Defense X (+95) rose most after updates, while Project Wheelie (-59), Storage Hunters (-50), Advanced Engine Simulator (-47) and Hood Customs (-41) fell most; 108 games updated in the last day moved a median +0.0 against -1 for the rest, a small lift.",
+        "Median product price above about 89 R$ (+0.32), votes per thousand visits (+0.29, outcome-linked), age (+0.28, split near 34 days), complexity (+0.27) and the RPG genre (+0.42) are favored, while Survival (-0.45), horror_escape (-0.39) and revive products (-0.26, 94 games) trail; novelty is again negative (-0.24), so unusual loops tend to earn less for their CCU.",
+        "By age, 15 to 42 day games sit at a median percentile of 26 (68 games), 43 to 84 days at 39 (96 games) and games over a year old at 61 (226 games), matching the early-weeks penalty in H-te-001 (80%).",
+        "Today's Top Earning newcomers split between licensed or event-driven games (Sonic Speed Simulator's 300+ products with an ALL SONIC bundle up to 2,999 R$, the titan game's 5,000 R$ founding-titan pass) and template collectors; high single-item prices are common among the earners."
+      ],
+      "patterns": [
+        "Newly profiled earners that do well sell ladders of high-priced one-time passes: the titan game sells eight permanent titan passes from 400 to 5,000 R$, Dirt Fest [Sandbox] sells machine passes up to 2,499 R$ and dev products up to 999, and Sovereign sells 599 to 699 R$ skin bundles on 10.0M visits, which fits the premium-pass hypothesis (H-te-006 at 95%).",
+        "Pet, egg and hatch templates keep their penalty (H-te-002 at 95%): Anime Legends (hatch_collect_pets, 99% likes) entered at #456 with gift twins for every pass and Hatch For Cash and very awesome game sell admin-style perks rather than progression, but throw-for-luck games rise above them, as Throw An Egg Into Space (Top Earning #27) and Throw Powers for Superheroes (#163) show.",
+        "Long-running animal and roleplay worlds earn through skins and coins rather than boosts: Savannah Life sells 26 skin passes up to 999 R$ and coin bundles to 14,999 R$, Feather Family sells six species passes and no developer products, and Creatures of Sonaria sells no passes at all but 294+ boost products (Top Earning #42 at 2,381 days).",
+        "Seasonal confounders are strong today: New Year codes, 30% sales and countdown icons appear on Toilet Tower Defense, Skibidi Battle Simulator, Sonic Speed Simulator and Garden Tower Defense, and these promotions will fade after the weekend."
+      ],
+      "outliers": [
+        {"name": "Creatures of Sonaria", "note": "Top Earning #42 at 2,381 days with no game passes, selling about 294 boost products instead; it contradicts the idea that a pass ladder is needed, and likely reflects a 2.4B-visit audience that buys event boosts repeatedly."},
+        {"name": "Feather Family", "note": "Top Earning #132 at 3,264 days with six species passes and no developer products; the flight recode shows a reliable update calendar (next update announced for Jan 22) carries monetization without a product catalogue."}
+      ]
+    },
+    "tt": {
+      "observations": [
+        "Top Trending lists 99 games, 77 young enough (4 months or less) to score; 8 are new entries (13 Days to Escape School, BikeLife France, CAT HEIST, Secretly Live In Your Friend's Wall, Viva La Vida RP, Secret Base Under My Bed, Turn Sand Into GLASS! and The Drift among them) and 8 fell off, including Crash Down a Hill and Color Panic Tower.",
+        "Build a Secret Room (+23 at 17 days), TROLL Traps Hug Tower (+21), Draw Your Bodyguard (+20), Realistic Submarine Destruction (+18) and the Lava Rising Difficulty Chart Tower (+15) climbed most, while Fruit Maternity [Anomaly] (-27), Become The Popular Girl! (-25), SNEAK OUT WITH FRIENDS! (-22), Funny Bunny[1-4] (-18) and Redline Rivals (-18) fell most.",
+        "Visits (+0.60 for position, within-age +0.69, outcome-linked), shorter titles (-0.43 for title length, split near 24 characters), shorter descriptions (-0.33), code mechanics (-0.60, only 8 games) and VIP passes (-0.38 for momentum) lead; only the visits and title-length results clear the usual q threshold, so the rest tend to be suggestive.",
+        "By age, 0 to 14 day games sit at a median percentile of 53 (10 games), 15 to 42 days at 55 (56 games) and 43 to 84 days at 34 (11 games), so momentum is strongest in the first six weeks and fades afterward (H-tt-001).",
+        "Bracket tags in titles go with weaker momentum (-0.47, within-age -0.36) even though they go with higher earning efficiency, and games with a 'double' pass also trail (-0.28), so the event-tag habit that helps earnings does not help early climbs."
+      ],
+      "patterns": [
+        "Among young games sandbox_physics (median percentile 44, 10 games), horror_escape (45, 11) and simulation_job (47, 10) fill most slots, while collect_upgrade_rebirth (73, 3), sports_competitive (79, 1) and other (66, 4) lead, so a small number of tycoon-like loops with a secret or hidden-space hook do best.",
+        "The dig-and-hide cluster keeps climbing: Build a Secret Room is today's best climber, and Secret Base Under My Bed and Secretly Live In Your Friend's Wall entered the chart, extending H-uc-123; Realistic Submarine Destruction repeats the single-effect physics showcase in H-x-131, and Draw Your Bodyguard shows a cheap incremental premise with 0 passes can climb 20 places.",
+        "Pull a Seed fell to the bottom of the pillar after a 75-place Top Earning rise yesterday, a split verdict for luck mechanics that mirrors the negative momentum result for roll loops.",
+        "Fruit Maternity [Anomaly] and Become The Popular Girl! both fell 25 or more places with like ratios of 72%, which fits the weaker momentum for games below 80% likes (H-tt-004)."
+      ],
+      "outliers": [
+        {"name": "TROLL Traps Hug Tower", "note": "Climbed 21 places at 74 days with only 58% likes and 23 passes; grab-and-carry trolling tends to draw visits from players who dislike it, so the climb reflects visit volume rather than approval (H-x-102)."},
+        {"name": "Draw Your Bodyguard", "note": "Up 20 on Top Trending and 66 on Up-and-Coming at 12 days with no passes and 35 products; an incremental premise with a simple drawing verb, and a reminder that monetization is not needed for an early climb."}
+      ]
+    },
+    "uc": {
+      "observations": [
+        "99 games are on Up-and-Coming with 21 new entries (Hijack a Plane, Salon Empire!, Project Throttle, Build a Stadium, Survive Purge Night, Build a Monster Engine, Escape the Police, 13 Days to Escape School and Acne Simulator among them) and 21 that fell off, including Pull a Seed, FNF Forever and Juragan Kost Simulator; the chart turned over nearly a quarter of its places today.",
+        "Giftsplosion (+90 at 18 days with no passes or products), Draw Your Bodyguard (+66), Horse University (+46, 297 products), The Drift (+34) and Realistic Submarine Destruction (+31) rose most, while Fruit Maternity [Anomaly] (-64), Ragdoll Clone Engine (-51), Become The Popular Girl! (-43), Mud Fishing (-42) and Redline Rivals (-41) fell most.",
+        "Visits (+0.39, within-age +0.43), votes per thousand visits (+0.31), like ratio (+0.30) and novelty (+0.29) lead, while skip-product sales (-0.33), sandbox-physics mechanics (-0.39, within-age -0.50), long titles (-0.26), many passes (-0.24) and many products (-0.21) trail; like ratio and novelty tend to matter within an age band.",
+        "By age, 0 to 14 day games sit at a median percentile of 58 (24 games), 15 to 42 days at 46 (68 games) and 43 to 84 days at 52 (6 games); the 16 games updated in the last day moved a median -5.5 against -3.5 for the rest, so an update did not lift position today.",
+        "Of the 21 new entries profiled, several sit in a 99% to 91% likes band (Salon Empire!, Project Throttle), several at 62% to 73% (Hijack a Plane, Build a Stadium, Survive Purge Night), so the chart admits both well-liked and polarizing newcomers."
+      ],
+      "patterns": [
+        "Hands-on, single-verb jobs with a visible finished result enter at the top: Salon Empire! (strand-level hairstyling, a viral before-and-after video that earns followers, 99% likes on 12.5K votes) and Build a Stadium / Build A Pool! (20 numbered construction steps) show satisfying-craft premises again, consistent with H-uc-126 and the new step-by-step build hypothesis.",
+        "Vehicle premises keep arriving: Project Throttle (traffic racer with motorcycles and police chases), Escape the Police (driver and tyre-shooter co-op), V7 Truck Simulator (trailer backing), Build a Monster Engine (drag and engine building) and One Armed Drivers rose on Most Popular; racing_driving holds a median percentile of 60 among young profiled games (9 games).",
+        "Thumbnails that show a single readable action win: Hijack a Plane (character punching across a wing, parachuting pilot), Build a Stadium (rolling turf, digging a pit), Acne Simulator (giant text POP PIMPLES), while Survive Purge Night's first-person rifle shots and Escape the Police's cockpit POV are generic shooter and racing shots; high-number flexes appear on the throw and egg games at the bottom of the chart.",
+        "Luck mechanics (-0.37, 8 games) and prod_spin_crate (-0.27) stay negative, while hatch_collect_pets holds the lowest profiled median (12, 4 games); the owner-shop egg clones at #87 and #89 show huge favorites (445K and 145K) but low positions."
+      ],
+      "outliers": [
+        {"name": "Giftsplosion", "note": "Up 90 places to the top of the chart at 18 days with 80% likes, no passes and no products; with nothing to buy, the result looks like a novelty-driven visit spike, not a lasting design."},
+        {"name": "very awesome game", "note": "445K favorites on 3.4M visits (about 130 favorites per thousand visits) and 162 developer products yet Up-and-Coming #89; favorites inflated by admin-power thumbnails do not convert into position, in line with the negative favorite-rate finding on Most Popular."}
+      ]
+    }
+  },
+  "cross": {
+    "summary": [
+      "Age still dominates every chart: Top Earning favors games over 34 days (+0.28), Most Popular games over a year old (percentile 65), and Top Trending and Up-and-Coming almost only games under six weeks old, so single-chart feature rankings need age strata.",
+      "Anomaly Elevator now holds Up-and-Coming #8, Top Trending #18 and Most Popular #72 at 18 days, repeating the order Up-and-Coming, then Top Trending, then Most Popular for a horror-anomaly premise (H-x-006 rose to 74).",
+      "Eight new hypotheses were proposed today: four tested (survival mechanics and Most Popular days, revive products and Top Earning, physics sandboxes and Up-and-Coming, votes per visit and Up-and-Coming) and four qualitative (numbered build steps, boss-per-level missions, owner-shop egg clones and ASMR popping), all 22 to 28 confidence except the tested ones, which the script scores from data; six existing hypotheses got a note.",
+      "The hands-on premises that rise fastest pair one verb with a visible finished result: hairstyling, turf rolling, pool tiling, engine assembly and submarine destruction, while the bottom of the charts holds egg, throw and admin-shop templates despite very high favorites.",
+      "Holiday sales, countdown icons and 2027 codes are stacked across games of every age today (Sonic, Toilet Tower Defense, Garden Tower Defense, Square Up), so many Top Earning and Up-and-Coming moves are partly seasonal (H-x-078).",
+      "Video labeling was skipped again: the four queued video folders contain only meta.json and no frames. The research file in analysis/research is already ingested, so no new research hypotheses were generated."
+    ],
+    "progressions": [
+      "Up-and-Coming to Top Trending is the commonest sequence (648 cases, median 2 days later), followed by Top Trending to Most Popular (375, 3 days), Up-and-Coming to Top Earning (358, 5 days) and Top Trending to Top Earning (312, 4 days).",
+      "Up-and-Coming to Most Popular (296, 4 days) and Top Earning to Top Trending (145, 7 days) are rarer; Most Popular to Top Trending (29, 11 days) and Top Trending to Up-and-Coming (1, 1 day) almost never happen, so the usual order runs Up-and-Coming, Top Trending, then Most Popular or Top Earning."
+    ]
+  }
+}
